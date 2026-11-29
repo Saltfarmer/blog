@@ -8,7 +8,7 @@ takeaways:
   - "Accumulating just 4 minutes of vigorous daily bursts is linked to a 49% lower risk of cardiovascular mortality and measurable gains in cardio fitness."
   - "Tying 60-second bodyweight movements to existing office triggers like finishing a meeting or brewing coffee beats relying on willpower."
 header:
-  teaser: /assets/images/exercise-snacks-for-office-workers/teaser.webp
+  teaser: https://lifestylemedicine.stanford.edu/wp-content/uploads/2024/07/Blog-Images-3.png
 comments: true
 share: true
 categories:
@@ -29,7 +29,7 @@ Not gonna lie, I used to think hitting the gym or working out after office hours
 
 ## 1. The "Active Couch Potato" Trap 🪑
 
-![]({{site.baseurl}}/assets/images/pasted-1795933318345.png)![]({{site.baseurl}}/assets/images/pasted-1795933403183.png)
+![]({{site.baseurl}}/assets/images/pasted-1795934523062.png)
 
 Researchers have a funny but slightly terrifying term for people who work out for an hour at night yet sit in a chair all day: the **Active Couch Potato**.
 

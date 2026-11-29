@@ -113,6 +113,14 @@ dialog.wide{width:min(780px,94vw)}
 .gi{display:block;text-align:left;width:100%;border:1px solid var(--border);background:var(--bg);border-radius:10px;padding:8px 10px;cursor:pointer;line-height:1.4}
 .gi:hover{background:var(--hover)}.gi b{margin-left:6px}.gi small{display:block;color:var(--muted);margin-top:3px;font-size:12px}
 </style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous" onload="window.bwMathReady&&bwMathReady()"></script>
+<style>
+#editor .math{cursor:pointer;border-radius:4px;padding:0 2px;white-space:nowrap}
+#editor .math:hover{background:rgba(48,127,226,.12);outline:1px dashed var(--sky)}
+#editor .math[data-display="1"]{display:block;text-align:center;margin:.6em 0;white-space:normal}
+#editor .math.err{color:#C32A08;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em}
+</style>
 </head>
 <body>
 <header class="top">
@@ -163,6 +171,7 @@ dialog.wide{width:min(780px,94vw)}
       </div>
       <div class="grp">
         <button class="tb" data-act="footnote" title="Footnote">Footnote</button>
+        <button class="tb" data-act="math" title="Insert a formula (LaTeX). You can also just type $x^2$ in the text">Math</button>
         <button class="tb" data-act="raw" title="Raw HTML / Liquid tag">Raw</button>
         <button class="tb" data-cmd="removeFormat" title="Clear formatting">Tx</button>
       </div>
@@ -256,9 +265,30 @@ const ed=$('#editor');
 
 /* ================= Markdown -> HTML ================= */
 const KNOWNTAGS=/^(a|abbr|address|b|br|button|cite|code|del|details|div|em|font|i|iframe|img|ins|kbd|mark|p|pre|q|s|small|span|strong|sub|summary|sup|u|center|table|thead|tbody|tr|td|th|figure|figcaption|li|ul|ol|h[1-6]|hr|blockquote|video|audio|source|label|input|dl|dt|dd|section|article|nav|aside|style|script)$/i;
+/* ---------- Math ($...$, $$...$$, \(...\)) rendered with KaTeX ---------- */
+function looksTex(t){return /[\\^_{}=]/.test(t)||/^[A-Za-z]$/.test(t.trim());}   // "$5 and $10" stays text
+function mathHtml(tex,delim,block){
+  const disp=block||delim==='\\[';
+  let inner;
+  try{inner=window.katex?katex.renderToString(tex,{displayMode:disp,throwOnError:true,strict:false}):esc(delim+tex+delim);}
+  catch(e){return '<span class="math err" contenteditable="false" data-tex="'+escA(tex)+'" data-delim="'+escA(delim)+'" title="'+escA(e.message)+'">'+esc(tex)+'</span>';}
+  return '<span class="math" contenteditable="false" data-tex="'+escA(tex)+'" data-delim="'+escA(delim)+'"'+(disp?' data-display="1"':'')+' title="Click to edit the formula">'+inner+'</span>';
+}
+const MATHRE=/\$\$([\s\S]+?)\$\$|\\\(([\s\S]+?)\\\)|\\\[([\s\S]+?)\\\]|(?<![\\$\w])\$(?!\s)([^$\n]+?)(?<!\s)\$(?![\w$])/g;
+function mathSwap(s,hold){
+  return s.replace(MATHRE,(m,a,b,c,d)=>{
+    if(a!==undefined)return hold(mathHtml(a.trim(),'$$',m.length===s.trim().length));   // $$...$$ alone in a paragraph = display math
+    if(b!==undefined)return hold(mathHtml(b.trim(),'\\('));
+    if(c!==undefined)return hold(mathHtml(c.trim(),'\\['));
+    return looksTex(d)?hold(mathHtml(d,'$')):m;
+  });
+}
 function inlineMd(src){
   const store=[];const hold=h=>{store.push(h);return '\u0000'+(store.length-1)+'\u0000';};
   let s=src;
+  const codes=[];s=s.replace(/(`+)([\s\S]*?[^`])\1(?!`)/g,m=>{codes.push(m);return '\u0002'+(codes.length-1)+'\u0002';});  // no math inside code
+  s=mathSwap(s,hold);
+  s=s.replace(/\u0002(\d+)\u0002/g,(m,i)=>codes[i]);
   s=s.replace(/\\([\\`*_{}\[\]()#+\-.!|<>~])/g,(m,c)=>hold(esc(c)));
   s=s.replace(/(`+)([\s\S]*?[^`])\1(?!`)/g,(m,t,c)=>hold('<code>'+esc(c.trim())+'</code>'));
   s=s.replace(/<(https?:\/\/[^>\s]+)>/g,(m,u)=>hold('<a href="'+escA(u)+'">'+esc(u)+'</a>'));
@@ -406,9 +436,18 @@ function inlineNode(n,inCell){
     case 'IMG':{const ti=n.getAttribute('title');return '!['+(n.getAttribute('alt')||'')+']('+imgSrc(n)+(ti?' "'+ti+'"':'')+')';}
     case 'A':{const h=n.getAttribute('href');const k=kids();if(!h)return k;const ti=n.getAttribute('title');return '['+k+']('+h+(ti?' "'+ti+'"':'')+')';}
     case 'U':case 'SUP':case 'SUB':case 'MARK':case 'KBD':case 'SMALL':case 'ABBR':{const tg=t.toLowerCase();return '<'+tg+'>'+kids()+'</'+tg+'>';}
-    case 'SPAN':{const c=n.getAttribute('class');return c?'<span class="'+c+'">'+kids()+'</span>':kids();}
+    case 'SPAN':{
+      if(n.classList.contains('math'))return mathMd(n);
+      const c=n.getAttribute('class');return c?'<span class="'+c+'">'+kids()+'</span>':kids();}
     default:return kids();
   }
+}
+function mathMd(n){
+  const tex=n.dataset.tex||'',d=n.dataset.delim||'$';
+  if(d==='\\(')return '\\('+tex+'\\)';
+  if(d==='\\[')return '\\['+tex+'\\]';
+  if(d==='$$')return n.dataset.display?'$$\n'+tex+'\n$$':'$$'+tex+'$$';
+  return '$'+tex+'$';
 }
 function blocks(parent){
   const out=[];let inl=[];
@@ -625,6 +664,10 @@ const safeName=n=>n.replace(/\s+/g,'-').replace(/[^\w.\-]/g,'');
 const imgTag=(src,alt,path,file)=>'<img src="'+escA(src)+'" alt="'+escA(alt||'')+'"'+(path?' data-path="'+escA(path)+'"':'')+(file?' data-file="'+escA(file)+'"':'')+'>';
 function localImg(src){return src.startsWith('/')&&!src.startsWith('//')?{src:SITE+src,path:src}:{src,path:''};}
 const actions={
+  math(){restoreSel();saveSel();
+    const tex=prompt('Formula in LaTeX, e.g.  \\frac{a}{b}  or  x^2 + y^2 = z^2\n(it is saved as $...$ in the post)');
+    if(!tex||!tex.trim())return;
+    restoreSel();document.execCommand('insertHTML',false,mathHtml(tex.trim(),'$')+'\u00a0');sync();},
   inlineCode(){const s=getSelection();if(!s.rangeCount)return;const el=curEl();const c=el&&el.closest('code');
     if(c&&!c.closest('pre')){c.replaceWith(document.createTextNode(c.textContent));}
     else if(!s.isCollapsed){const t=s.toString();document.execCommand('insertHTML',false,'<code>'+esc(t)+'</code>');}
@@ -732,6 +775,13 @@ document.addEventListener('selectionchange',()=>{
   ctxUpdate();
 });
 ed.addEventListener('click',e=>{
+  const mt=e.target.closest('.math');
+  if(mt){e.preventDefault();
+    const tex=prompt('Edit formula (LaTeX). Empty = delete.',mt.dataset.tex||'');
+    if(tex===null)return;
+    if(!tex.trim()){mt.remove();sync();return;}
+    const t=document.createElement('template');t.innerHTML=mathHtml(tex.trim(),mt.dataset.delim||'$',!!mt.dataset.display);
+    mt.replaceWith(t.content.firstChild);sync();return;}
   const f=e.target.closest('figure');
   if(selFig)selFig.classList.remove('sel');
   if(f&&!e.target.closest('figcaption')){selFig=f;f.classList.add('sel');ctxUpdate();}else selFig=null;
@@ -812,7 +862,38 @@ function autoFilename(){
   return ($('#date').value||new Date().toLocaleDateString('en-CA'))+'-'+slug+'.md';
 }
 let timer=null,mdFocus=false;
+// Turn typed $...$ / $$...$$ / \(...\) in the editor into rendered formulas (once the closing $ is typed)
+function liveMath(){
+  if(!window.katex)return;
+  const w=document.createTreeWalker(ed,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('pre,code,.raw,.math,a')?NodeFilter.FILTER_REJECT:(/\$|\\[(\[]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP)});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  const sel=getSelection();
+  nodes.forEach(n=>{
+    const txt=n.nodeValue,frag=document.createDocumentFragment();let pos=0,any=false,lastEl=null;
+    txt.replace(MATHRE,(m,A,B,C,Dd,off)=>{
+      let html=null;
+      if(A!==undefined)html=mathHtml(A.trim(),'$$',m.length===txt.trim().length);
+      else if(B!==undefined)html=mathHtml(B.trim(),'\\(');
+      else if(C!==undefined)html=mathHtml(C.trim(),'\\[');
+      else if(looksTex(Dd))html=mathHtml(Dd,'$');
+      if(!html)return m;
+      frag.appendChild(document.createTextNode(txt.slice(pos,off)));
+      const t=document.createElement('template');t.innerHTML=html;lastEl=t.content.firstChild;frag.appendChild(lastEl);
+      pos=off+m.length;any=true;return m;
+    });
+    if(!any)return;
+    const tail=document.createTextNode(txt.slice(pos)||'\u00a0');frag.appendChild(tail);
+    const caretHere=sel.rangeCount&&sel.anchorNode===n;
+    n.replaceWith(frag);
+    if(caretHere){const r=document.createRange();r.setStart(tail,0);r.collapse(true);sel.removeAllRanges();sel.addRange(r);}
+  });
+}
+window.bwMathReady=function(){
+  $$('#editor .math').forEach(m=>{const t=document.createElement('template');t.innerHTML=mathHtml(m.dataset.tex||'',m.dataset.delim||'$',!!m.dataset.display);m.replaceWith(t.content.firstChild);});
+  liveMath();
+};
 function sync(){
+  liveMath();
   ed.classList.toggle('empty',ed.textContent.trim()===''&&!ed.querySelector('img,table,hr,figure,pre,.raw'));
   clearTimeout(timer);timer=setTimeout(render,120);
 }

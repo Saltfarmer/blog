@@ -1810,7 +1810,7 @@ lm_no_outlier.summary()
    
    Nilai R-Squared merepresentasikan % variasi dari data yang berhasil dijelaskan oleh model. **Formula**:  
       
-   $R^2=1- \frac {∑ \limits_{i=1}^n (Y_i−\hat Y)^2}{∑ \limits_{i=1}^n(Y_i−\bar Y)^2}$
+   $$R^2=1- \frac {\sum \limits_{i=1}^n (Y_i-\hat Y)^2}{\sum \limits_{i=1}^n(Y_i-\bar Y)^2}$$
    
    - Semakin mendekati 1, mengindikasikan model semakin fit
    - Semakin mendekati 0, mengindikasikan model tidak fit

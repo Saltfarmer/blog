@@ -28,7 +28,7 @@ At test time, predictions are made by averaging the predictions of each decision
 
 # Random Subset
 
-The other main concept in the random forest is that only a subset of all the features are considered for splitting each node in each decision tree. Generally this is set to $\sqrt{(n\_features)}$ for classification meaning that if there are 16 features, at each node in each tree, only 4 random features will be considered for splitting the node. (The random forest can also be trained considering all the features at every node as is common in regression.
+The other main concept in the random forest is that only a subset of all the features are considered for splitting each node in each decision tree. Generally this is set to $$\sqrt{(n\_features)}$$ for classification meaning that if there are 16 features, at each node in each tree, only 4 random features will be considered for splitting the node. (The random forest can also be trained considering all the features at every node as is common in regression.
 
 # Conclusion
 

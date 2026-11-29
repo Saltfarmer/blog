@@ -465,3 +465,7 @@ html[data-theme="dark"] .greedy-nav .site-sig { background-color: #fff; } /* whi
   .sidebar-hidden #main:has(.side-sig-col) .page { padding-inline-end: 0; }
 }
 @media (min-width: 1280px) { .side-sig-col { width: 240px; } }   /* = $right-sidebar-width */
+
+/* ---- Math (KaTeX, loaded by assets/js/math.js only when a post has formulas) ---- */
+.page__content .math-block { overflow-x: auto; overflow-y: hidden; margin: 1em 0; padding: .25em 0; }
+.page__content .katex { font-size: 1.05em; }

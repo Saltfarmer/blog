@@ -39,7 +39,7 @@ Eigenvalue Decomposition and Singular Value Decomposition (SVD) from linear alge
 
 Mathematically, A vector is an eigenvector of a matrix any n*n square matrix **A** if it satisfies the following equation:
 
-$A . v =𝞴 . v$
+$A \cdot v = \lambda \cdot v$
 
 This is called the eigenvalue equation, where **A** is an n*n parent square matrix that we are decomposing, **v** is the eigenvector of the matrix, and 𝞴 represents the eigenvalue scalar. In simpler words, the linear transformation of a vector **v** by **A** has the same effect of scaling the vector by factor 𝞴.
 

@@ -32,7 +32,7 @@ So I did what any data analyst with too much curiosity would do: I read the rese
 
 My workday at the bank is not exactly calm. Requests come from everywhere: a "quick" data pull, a dashboard fix, *"bisa cek angka ini?"* ("can you check this number?"), plus meetings that could have been an email. Each one is small. Together, they eat the whole day.
 
-![An illustrated workday full of chats, meetings and small requests, with zero deep work](/assets/images/why-i-built-saltblock/busy-day.webp)
+![An illustrated workday full of chats, meetings and small requests, with zero deep work]({{ site.baseurl }}/assets/images/why-i-built-saltblock/busy-day.webp)
 *Not real data, but honestly not far from it either.*
 
 The problem wasn't laziness. My to-do list told me **what** to do, but never **when**. So whatever arrived last always won, and the big task (the one that needs two hours of real thinking) kept getting pushed to "later". Later never came.
@@ -43,7 +43,7 @@ The problem wasn't laziness. My to-do list told me **what** to do, but never **w
 
 **Time blocking** is simple: instead of keeping a list of tasks, you give each task its own slot on your calendar. 07:30–09:00 is "write the Q4 report". 09:00–09:30 is "reply to all chats at once". 11:30 is lunch. Done.
 
-![A messy to-do list next to the same tasks placed into time blocks](/assets/images/why-i-built-saltblock/todo-vs-block.webp)
+![A messy to-do list next to the same tasks placed into time blocks]({{ site.baseurl }}/assets/images/why-i-built-saltblock/todo-vs-block.webp)
 
 Cal Newport is probably the most famous fan of this method. After reading him, I tried the printable version: a daily sheet with "Top 3 Priorities", a "Task Dump" box and half-hour slots, plus a weekly sheet with Morning, Afternoon, Night and Notes rows.
 
@@ -55,7 +55,7 @@ Not gonna lie, it worked. My days felt way more under control. But paper has pro
 
 Before building anything, I wanted to know whether this is real or just productivity-influencer hype. The honest answer: there is no big randomized trial of time blocking itself. But the method is built from pieces that are well studied. Here's the snack-size version:
 
-![Six research findings behind time blocking, as cards with big numbers](/assets/images/why-i-built-saltblock/research-overview.webp)
+![Six research findings behind time blocking, as cards with big numbers]({{ site.baseurl }}/assets/images/why-i-built-saltblock/research-overview.webp)
 
 Now let's open each snack one by one.
 
@@ -63,7 +63,7 @@ Now let's open each snack one by one.
 
 Psychologists call "I will do X at time Y in place Z" an **implementation intention**. A [review by Sheeran](https://cancercontrol.cancer.gov/brp/research/constructs/goal_intent_attain.pdf) found that people act on their good intentions only about 53% of the time. Ouch.
 
-![A 10 by 10 grid: 53 squares became action, 47 stayed "nanti aja"](/assets/images/why-i-built-saltblock/intention-gap.webp)
+![A 10 by 10 grid: 53 squares became action, 47 stayed "nanti aja"]({{ site.baseurl }}/assets/images/why-i-built-saltblock/intention-gap.webp)
 
 The good news: a [meta-analysis by Gollwitzer and Sheeran (2006)](https://search.worldcat.org/title/Implementation-Intentions-and-Goal-Achievement:-A-Metaanalysis-of-Effects-and-Processes/oclc/4922448186) across 94 tests found that these when-and-where plans have a medium-to-large effect on actually reaching goals (d = 0.65). And a time block is literally a when-and-where plan.
 
@@ -71,7 +71,7 @@ The good news: a [meta-analysis by Gollwitzer and Sheeran (2006)](https://search
 
 You know how unfinished tasks pop into your head in the middle of a meeting? "Eh, udah bayar listrik belum ya?" ("Wait, did I pay the electricity bill?") [Masicampo and Baumeister (2011)](https://pubmed.ncbi.nlm.nih.gov/21688924/) showed that unfinished goals cause those intrusive thoughts, and that simply **making a specific plan** for them made the effect disappear.
 
-![Before: a brain with 10 open tabs. After: a Task Dump and one task in focus](/assets/images/why-i-built-saltblock/brain-tabs.webp)
+![Before: a brain with 10 open tabs. After: a Task Dump and one task in focus]({{ site.baseurl }}/assets/images/why-i-built-saltblock/brain-tabs.webp)
 
 That's exactly what the Task Dump plus time slots does. You don't have to finish the task to calm down. You just have to give it a place.
 
@@ -79,7 +79,7 @@ That's exactly what the Task Dump plus time slots does. You don't have to finish
 
 Professor [Sophie Leroy calls it **attention residue**](https://www.uwb.edu/business/faculty/sophie-leroy/attention-residue): when you jump from task A to task B, part of your attention stays stuck on A.
 
-![Task B still carries residue from task A; a fragmented day vs one 90-minute focus block](/assets/images/why-i-built-saltblock/attention-residue.webp)
+![Task B still carries residue from task A; a fragmented day vs one 90-minute focus block]({{ site.baseurl }}/assets/images/why-i-built-saltblock/attention-residue.webp)
 
 So bouncing between chats, Excel and meetings every ten minutes makes every task a bit worse. Longer single-task blocks, with small stuff batched together, help a lot.
 
@@ -87,7 +87,7 @@ So bouncing between chats, Excel and meetings every ten minutes makes every task
 
 Atlassian ran a [calendar redesign experiment](https://www.atlassian.com/blog/distributed-work/calendar-redesign-experiment) with their own employees. People who redesigned their calendars set aside 49% more time for specific types of work, declined 17% more meetings, and spent 13% (about 1.5 hours) less time in meetings.
 
-![Bar chart: +49% time blocked, +17% meetings declined, −13% time in meetings](/assets/images/why-i-built-saltblock/atlassian.webp)
+![Bar chart: +49% time blocked, +17% meetings declined, −13% time in meetings]({{ site.baseurl }}/assets/images/why-i-built-saltblock/atlassian.webp)
 
 It's a company study, not peer-reviewed, but still nice to see time blocking survive contact with a real office.
 
@@ -97,7 +97,7 @@ It's a company study, not peer-reviewed, but still nice to see time blocking sur
 
 This one hurt. In the [planning fallacy study by Buehler, Griffin and Ross (1994)](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf), 37 students estimated how long their thesis would take. On average they said 33.9 days. Even their "everything goes wrong" scenario was 48.6 days. The actual average? **55.5 days.** Only about 30% finished within their own estimate.
 
-![Bar chart: best case 27.4 days, estimate 33.9, worst case 48.6, actual 55.5](/assets/images/why-i-built-saltblock/planning-fallacy.webp)
+![Bar chart: best case 27.4 days, estimate 33.9, worst case 48.6, actual 55.5]({{ site.baseurl }}/assets/images/why-i-built-saltblock/planning-fallacy.webp)
 
 Holy molly, reality beat even the worst case. The bias did shrink when people connected their estimate to their past experience.
 
@@ -107,7 +107,7 @@ Holy molly, reality beat even the worst case. The bias did shrink when people co
 
 At some point I thought: why not combine the paper templates I liked with everything I just learned? So I built **SaltBlock**, a small web app that opens in the browser. No install, no account needed.
 
-![SaltBlock daily view, timeline with Google events, and weekly view](/assets/images/why-i-built-saltblock/screens.webp)
+![SaltBlock daily view, timeline with Google events, and weekly view]({{ site.baseurl }}/assets/images/why-i-built-saltblock/screens.webp)
 
 Here's what it does:
 
@@ -125,7 +125,7 @@ The whole UI is in Bahasa Indonesia, in my favourite blue palette.
 
 This part is mostly for future me, so I don't forget how it all came together.
 
-![Six steps: research, paper templates, design first, M1 app, M2 Dropbox, M3 Google Calendar](/assets/images/why-i-built-saltblock/build-journey.webp)
+![Six steps: research, paper templates, design first, M1 app, M2 Dropbox, M3 Google Calendar]({{ site.baseurl }}/assets/images/why-i-built-saltblock/build-journey.webp)
 
 Full disclosure: I built it together with Claude. I made the decisions, tested everything and reviewed every screen, and Claude wrote most of the code. Honestly, it felt like having a very fast junior dev who never complains about revisions, wkwk.
 
@@ -140,7 +140,7 @@ The steps, roughly:
 
 And here's what it looks like under the hood:
 
-![Phone and laptop sync through a Dropbox app folder; Google Calendar flows through a small Vercel function](/assets/images/why-i-built-saltblock/architecture.webp)
+![Phone and laptop sync through a Dropbox app folder; Google Calendar flows through a small Vercel function]({{ site.baseurl }}/assets/images/why-i-built-saltblock/architecture.webp)
 
 The tech is boring on purpose: plain HTML, CSS and JavaScript, no build step, no database, no monthly bill. My data lives on my device and in my own Dropbox. For a personal tool, boring is a feature.
 
@@ -153,7 +153,7 @@ I know myself. If an app feels like homework, I'll stop opening it after a week.
 - A 🔥 streak counts how many days in a row I finished all three.
 - Swipe left or right to change days, and blocks pop in when you drop them.
 
-![The celebration screen after finishing all 3 priorities](/assets/images/why-i-built-saltblock/celebrate.webp)
+![The celebration screen after finishing all 3 priorities]({{ site.baseurl }}/assets/images/why-i-built-saltblock/celebrate.webp)
 
 Is it childish? Kinda. Does it work on me? Yes, absolutely :v
 
@@ -161,7 +161,7 @@ Is it childish? Kinda. Does it work on me? Yes, absolutely :v
 
 Whether you use SaltBlock, Google Calendar or a piece of paper, this is the loop I follow now. It takes about ten minutes a day.
 
-![Four steps: Sunday night weekly plan, nightly 3 priorities, morning blocks, end-of-day review](/assets/images/why-i-built-saltblock/daily-loop.webp)
+![Four steps: Sunday night weekly plan, nightly 3 priorities, morning blocks, end-of-day review]({{ site.baseurl }}/assets/images/why-i-built-saltblock/daily-loop.webp)
 
 1. **Sunday night:** write down the big events of the week (meetings, deadlines, that pottery class).
 2. **Every night before sleep:** pick tomorrow's 3 priorities and dump every small task into the Task Dump. My brain gets quiet after this, thanks to Masicampo and Baumeister.

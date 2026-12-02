@@ -7,6 +7,8 @@ comments : true
 share : true
 categories:
     - Journal
+header:
+  teaser: /assets/images/teasers/new-year-new-me.webp
 ---
 # Back on Track: 2 Days of Good Habits and Counting!
 

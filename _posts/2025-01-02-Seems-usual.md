@@ -5,6 +5,8 @@ comments : true
 share : true
 categories:
     - Journal
+header:
+  teaser: /assets/images/teasers/seems-usual.webp
 ---
 Good evening, Another day, another chance to write for the sake of building habits. It’s starting to feel fun, not gonna lie. The thing is, I need a single reader—just one—to hold me accountable for writing regularly. But I’m unsure where to share my writing without feeling judged. Recently, I’ve been wanting to write about my daily life.
 

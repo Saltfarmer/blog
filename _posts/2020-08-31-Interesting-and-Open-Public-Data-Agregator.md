@@ -4,6 +4,7 @@ lang: en
 series: "Data Science Fundamentals"
 series_order: 5
 header:
+  teaser: /assets/images/teasers/interesting-and-open-public-data-agregator.webp
   teaser : https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9vBXpa0F3ms31k4Jd6_dz_gKz7Q5_SPaZKw&s
 comments : true
 share : true

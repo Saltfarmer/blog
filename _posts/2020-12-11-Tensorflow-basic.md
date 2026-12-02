@@ -5,6 +5,8 @@ header :
   teaser : /assets/images/tensorflow.png
 categories:
   - Deep Learning
+header:
+  teaser: /assets/images/teasers/tensorflow-basic.webp
 ---
 You can import the library:
 

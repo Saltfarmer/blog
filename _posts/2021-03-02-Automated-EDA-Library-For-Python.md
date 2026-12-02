@@ -5,6 +5,8 @@ header :
   teaser : /assets/images/python-head.jpg
 categories:
   - Python
+header:
+  teaser: "https://camo.githubusercontent.com/8a45c0936d6113b12b7b32942f448270eda8f714665ba8629f36c291f0ccd5fd/68747470733a2f2f70616e6461732d70726f66696c696e672e6769746875622e696f2f70616e6461732d70726f66696c696e672f646f63732f6173736574732f6c6f676f5f6865616465722e706e67"
 ---
 
 After I reviewed my knowledge of exploratory data analysis (EDA) [here](https://www.kaggle.com/pmarcelino/comprehensive-data-exploration-with-python), I am wondering if there is some way or a new way to understand your dataset more easily. Luckily, I stumbled on this [site](https://github.com/mstaniak/autoEDA-resources). 

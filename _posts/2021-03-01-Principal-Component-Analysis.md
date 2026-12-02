@@ -5,6 +5,8 @@ header :
   teaser : /assets/images/pca.jpeg
 categories:
   - Unsupervised Learning
+header:
+  teaser: "https://i.ibb.co/N3fK9rZ/nagesh-pca-6.png"
 ---
 
 Hello guys, it's been 3 months since my last post in Machine Learning. I'll admit that I am a little bit rusty nowadays. Because of my interviews in some company last week, I am trying to dig up again a lot of things about Principal Component Analysis (PCA). So what is PCA? PCA is the process of computing the principal components (Which is mostly Data Features) and using them to perform a change in the basis of the data (or you can say the dimension of the data). 

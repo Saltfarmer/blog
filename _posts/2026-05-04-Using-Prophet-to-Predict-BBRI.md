@@ -8,6 +8,8 @@ comments : true
 share : true  
 categories:
     - Forecasting
+header:
+  teaser: "https://i.ibb.co.com/qLy2R5Fd/bbri-next-year.png"
 ---
 The IHSG so shit recently not gonna lie/ Have you ever wondered how businesses predict future sales, how weather apps forecast the temperature, or how data scientists try to anticipate stock market trends? The magic behind these predictions often lies in Time Series Forecasting.
 

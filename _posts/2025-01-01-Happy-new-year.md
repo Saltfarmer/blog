@@ -5,6 +5,8 @@ comments : true
 share : true
 categories:
     - Journal
+header:
+  teaser: "https://i.ibb.co.com/9YpD3vg/2025-01-01-19-38-34-Whats-App.png"
 ---
 # Happy New Year from My Bedroom!
 

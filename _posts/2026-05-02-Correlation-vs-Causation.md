@@ -7,6 +7,8 @@ comments : true
 share : true  
 categories:
     - Journal
+header:
+  teaser: /assets/images/teasers/correlation-vs-causation.webp
 ---
 We’ve all seen the headlines:
 

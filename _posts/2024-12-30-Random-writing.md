@@ -3,7 +3,6 @@ title: "Long time not writing, lets start"
 lang: en
 header:
   teaser: /assets/images/teasers/random-writing.webp
-  image:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNXO5us6A4OAnECK9JeE5q9fTVndMmCZAgSQ&s
 comments : true
 share : true
 categories:

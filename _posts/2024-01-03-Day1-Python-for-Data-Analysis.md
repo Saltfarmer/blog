@@ -16,6 +16,7 @@ tags:
   - python
   - bootcamp
   - algorit.ma
+excerpt: "Day 1 of the Algorit.ma bootcamp: my notes on Python for data analysis."
 ---
 
 Day 1, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main

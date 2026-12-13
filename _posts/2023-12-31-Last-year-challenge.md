@@ -7,6 +7,7 @@ categories:
   - Journal
 tags:
   - journal
+excerpt: "My last year in the Netherlands: the winter break, moving to a new place and not extending my permit."
 ---
 Well, this post going to be my finaly year in the Netherlands. A bit of drama here and there but let;s see what happens.
 

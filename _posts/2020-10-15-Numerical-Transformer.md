@@ -13,6 +13,7 @@ tags:
   - data preprocessing
   - python
   - feature engineering
+excerpt: "Transforming the distribution of your data with power, quantile and custom functions in NumPy."
 ---
 
 After rescaling or normalize the data, there is another way to change the distribution of the data by transformation. There are 3 different ways to transform the data by using Power function, Quartile function, and custom function with Numpy.

@@ -13,6 +13,7 @@ categories:
 tags:
   - rust
   - data analysis
+excerpt: "Why I am learning Rust for data analysis: speed, type safety and memory safety, and what feels hard coming from Python, SQL and C++."
 ---
 
 Hey guys. It's maybe the opportunity to take a challenge on myself to try this one. I found it difficult really to understand Rust as a programming language. The syntax itself seems difference compared to Python, SQL, or C++. Compared to Go, it seems similar they say. I wanted to create a series while I am also learning Rust, I'd like to compare it on how we usually do it in Python. So I can learn a new thing while keep reviewing again my Python skills.

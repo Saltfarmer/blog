@@ -9,6 +9,7 @@ categories:
     - Journal
 tags:
   - journal
+excerpt: "A catch-up after a few busy days at work, written down so I can remember it."
 ---
 
 Hello everyone, long time no writing. The past few days have been quite busy for me. Honestly, I've been feeling a bit too lazy to write, but the main reason I’m posting today is that I need to record a lot of stuff so I can remember it properly.

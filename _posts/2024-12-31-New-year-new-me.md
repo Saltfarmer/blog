@@ -11,6 +11,7 @@ header:
   teaser: /assets/images/teasers/new-year-new-me.webp
 tags:
   - journal
+excerpt: "Two days into my new habits, and the list of habits I am trying to build."
 ---
 # Back on Track: 2 Days of Good Habits and Counting!
 

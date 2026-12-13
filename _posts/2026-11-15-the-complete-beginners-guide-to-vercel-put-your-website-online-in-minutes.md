@@ -11,6 +11,7 @@ categories:
   - Tips
 tags:
   - Vercel
+excerpt: "A plain-language guide to putting your website online with Vercel and getting a real link in under 60 seconds."
 ---
 
 # *Turn code sitting on your laptop into a fast, live website with a real link in under 60 seconds.*

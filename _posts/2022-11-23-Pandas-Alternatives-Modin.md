@@ -10,6 +10,7 @@ categories:
 tags:
   - tips
   - performance
+excerpt: "Modin as a drop-in way to speed up Pandas on large datasets that hit memory or speed limits."
 ---
 
 Pandas library has became the "one must installed" library for data manipulation in python and is widely used by data scientist and analyst. Pandas provide an easier way to do preprocessing and analysis on our data. However, there are times when the dataset is too large and `Pandas` may run into memory errors. The primary reason for the slowdown is pandas can’t run the program parallelly, and it only uses one CPU core for running the program. We have to shift to distributed computing platforms like Spark for working on large data.

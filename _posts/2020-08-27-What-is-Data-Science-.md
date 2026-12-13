@@ -13,6 +13,7 @@ tags:
   - journal
   - data science
   - fundamentals
+excerpt: "What data science is, why it became so popular, and where you already meet it in everyday life."
 ---
 
 So today i will start my journey with recollecting from the internet about what is Data Science ? So what is Data Science ? Why is Data Science so popular before (until trends shifted to Artificial Intelligence) ? Where do we see it ?

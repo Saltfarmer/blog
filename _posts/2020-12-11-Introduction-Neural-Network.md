@@ -12,6 +12,7 @@ header:
 tags:
   - deep learning
   - neural network
+excerpt: "What artificial neural networks are and how they learn: neurons, dense layers, the loss function and the optimizer."
 ---
 
 Artificial Neural Network (ANN) is a computational model that is inspired by the way biological neural networks in the human brain process information. Artificial Neural Networks have generated a lot of excitement in Machine Learning research and industry, thanks to many breakthrough results in speech recognition, computer vision and text processing. 

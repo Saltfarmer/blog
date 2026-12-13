@@ -10,6 +10,7 @@ header:
 tags:
   - python
   - eda
+excerpt: "Automated EDA with Pandas Profiling, and how it compares to exploring a dataset by hand."
 ---
 
 After I reviewed my knowledge of exploratory data analysis (EDA) [here](https://www.kaggle.com/pmarcelino/comprehensive-data-exploration-with-python), I am wondering if there is some way or a new way to understand your dataset more easily. Luckily, I stumbled on this [site](https://github.com/mstaniak/autoEDA-resources). 

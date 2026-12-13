@@ -13,6 +13,7 @@ tags:
   - pandas
   - python
   - exercise
+excerpt: "Pandas exercise 3: grouping and aggregating data."
 ---
 
 The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).

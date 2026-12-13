@@ -9,6 +9,7 @@ categories:
     - Journal
 tags:
   - journal
+excerpt: "A long journal catch-up of everything since Wednesday."
 ---
 Hello everyone, long time no see. This journal is going to be a little bit long considering there are a lot of gaps that I miss since wednesday. Please bear it with me and I hope I dont forget.
 

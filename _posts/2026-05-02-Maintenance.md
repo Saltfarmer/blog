@@ -11,6 +11,7 @@ header:
   teaser: /assets/images/teasers/maintenance.webp
 tags:
   - journal
+excerpt: "A short maintenance note about readjusting the blog's categories."
 ---
 I will be doing maintenance for my blog like readjusting the categories
 See ya!

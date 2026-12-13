@@ -13,6 +13,7 @@ tags:
   - tips
   - data science
   - fundamentals
+excerpt: "A tour of the tools used for data science and machine learning, and why good tools make applied ML faster and easier."
 ---
 
 After finding a reason and motivation to start learning about Data Science, lets we talk about the Tools to practicing Data Science. Machine learning tools make applied machine learning faster, easier and more fun.

@@ -11,6 +11,7 @@ tags:
   - clustering
   - unsupervised learning
   - dimensionality reduction
+excerpt: "Why too many input variables hurt a model, and how LDA, PCA and Kernel PCA reduce dimensions."
 ---
 
 The performance of machine learning algorithms can degrade with too many input variables. Having a large number of dimensions in the feature space can mean that the volume of that space is very large, and in turn, the points that we have in that space (rows of data) often represent a small and non-representative sample. This can dramatically impact the performance of machine learning algorithms fit on data with many input features, generally referred to as the **curse of dimensionality**. This reduces the number of dimensions of the feature space, hence the name **dimensionality reduction**.

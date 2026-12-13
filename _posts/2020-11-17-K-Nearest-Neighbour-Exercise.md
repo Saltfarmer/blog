@@ -12,6 +12,7 @@ tags:
   - classification
   - machine learning
   - knn
+excerpt: "My solutions to the K Nearest Neighbour exercise from the Python for Data Science bootcamp."
 ---
 
 Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).

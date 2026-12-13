@@ -13,6 +13,7 @@ tags:
   - journal
   - data science
   - fundamentals
+excerpt: "Part two of the types of machine learning, continuing with the remaining categories."
 ---
 
 ..... Continue from [last post](https://saltfarmer.github.io/blog/machine%20learning/Types-of-Machine-Learning/)

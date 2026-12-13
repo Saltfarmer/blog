@@ -13,6 +13,7 @@ tags:
   - pandas
   - python
   - exercise
+excerpt: "Bonus Pandas exercise 7: more visualization practice with Matplotlib."
 ---
 
 The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip). This one is interesting because it covers the basic exercise of visualization in Matplotlib.

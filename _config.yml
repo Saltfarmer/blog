@@ -86,9 +86,16 @@ og_image: "/assets/og-default.png" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type: # Person or Organization (defaults to Person)
-  name: # If the user or organization name differs from the site's name
+  type: Person # Person or Organization (defaults to Person)
+  name: Gama Candra Tri Kartika # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://github.com/Saltfarmer"
+    - "https://x.com/Candra_gctk"
+    - "https://www.instagram.com/saltfarmer_17/"
+    - "https://www.reddit.com/user/SaltFarmer17"
+    - "https://steamcommunity.com/id/Candragctk17/"
+    - "https://saltfarmer.github.io/"
+    - "https://saltfarmer.github.io/micro-salt/"
 
 # Analytics
 analytics:
@@ -103,7 +110,6 @@ author:
   avatar: "/assets/Gama Candra Tri Kartika.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio: "Fans of codes and dotes"
   location: "Jakarta, Indonesia"
-  email: "candragctk17@gmail.com"
   links:
     - label: "Micro Salt (short notes)"
       icon: "fas fa-fw fa-feather"

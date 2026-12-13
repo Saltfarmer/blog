@@ -15,6 +15,7 @@ tags:
   - python
   - feature engineering
   - categorical encoding
+excerpt: "Turning categorical values into numbers for ML models, with label and one-hot encoding in Python."
 ---
 
 Practically, in real dataset, the dataset contain categorical value. So what is the difference between casual string value and categorical value ? Well, sometimes categorical value contain numerical value. Also, categorical value is limited to some numbers, not continuous. Many machine learning algorithms can support categorical values without further manipulation but there are many more algorithms that do not. This means that categorical data must be encoded to numbers before we can use it to fit and evaluate a model. There are many ways to encode categorical variables for modeling, although the three most common are as follows:

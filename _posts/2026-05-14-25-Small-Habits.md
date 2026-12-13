@@ -10,6 +10,7 @@ categories:
 tags:
   - self improvement
   - habits
+excerpt: "25 small habits for a more focused and productive week, based on Aaron Ramirez's video."
 ---
 
 We all have weeks where we feel unfocused, tired, and completely unproductive. Often, we think the solution requires a massive overhaul of our lives. But what if the secret to a highly productive and fulfilling week lies in just a few tiny tweaks?

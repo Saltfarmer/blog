@@ -12,6 +12,7 @@ tags:
   - classification
   - machine learning
   - logistic regression
+excerpt: "How logistic regression classifies observations into discrete classes, with a Python example."
 ---
 
 Logistic regression is a classification algorithm used to assign observations to a discrete set of classes. It is a statistical machine learning algorithm that classifies the data by the outcome of variables on extreme ends and tries makes a logarithmic line that distinguishes between them. Logistic regression is named for the function used at the core of the method, **the logistic function** or **Sigmoid Function**.

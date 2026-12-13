@@ -14,6 +14,7 @@ tags:
   - python
   - matplotlib
   - seaborn
+excerpt: "Seaborn multi-plot grids: how to map plot types to rows and columns to compare features side by side."
 ---
 Multiplot grid are general types of plots that allow you to map plot types to rows and columns of a grid, this helps you create similar plots separated by features.
 

@@ -12,6 +12,7 @@ tags:
   - clustering
   - unsupervised learning
   - k-means
+excerpt: "My solutions to the K-Means exercise from the Python for Data Science bootcamp."
 ---
 
 Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).

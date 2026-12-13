@@ -8,6 +8,7 @@ categories:
 tags:
   - dota 2
   - esports
+excerpt: "How Dota 2 veteran MindControl, a former Team Liquid mainstay, moves from Europe's top tier to a new challenge in Southeast Asia."
 ---
 
 For nearly a decade, Ivan Borislavov Ivanov—better known to the Dota 2 world as Mind_Control (or MC) —was the structural pillar of Europe’s competitive dominance for Team Liquid. As an International 7 Champion and a legendary offlaner, his mechanical expertise and tactical stability defined elite-tier play.

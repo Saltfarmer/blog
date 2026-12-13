@@ -10,6 +10,7 @@ categories:
 tags:
   - journal
   - youtube
+excerpt: "Ulasan channel YouTube Kok Bisa?, kenapa konten edukasinya digemari dan apa yang bisa dipelajari dari cara mereka berbagi ilmu."
 ---
 <figure>
     <img src="https://kokbisa.id/img/logo/kokbisa-red.webp.png">

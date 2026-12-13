@@ -10,6 +10,7 @@ categories:
 tags:
   - toefl
   - english
+excerpt: "A template for TOEFL Speaking question 1, the independent 'personal choice' question, with the prep and speaking time you get."
 ---
 
 # TOEFL Speaking Question 1 (Opinion about something)

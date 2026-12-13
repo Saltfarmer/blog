@@ -11,6 +11,7 @@ categories:
 tags:
   - toefl
   - english
+excerpt: "The question styles of the TOEFL independent writing task, and a template for answering the most common agree/disagree one."
 ---
 
 Broadly speaking, you’ll get a TOEFL independent writing question based on one of the following styles:

@@ -8,6 +8,7 @@ categories:
 tags:
   - web scraping
   - python
+excerpt: "How to scrape a website with Python and BeautifulSoup4, using a practice bookstore as the example."
 ---
 The surge of available data we can find on the internet is insane. With this surge, data analytics has become a hugely important part of the way organizations are run. And while data has many sources, its biggest repository is on the internet. As the fields of big data analytics, artificial intelligence and machine learning grow, everyone needs data analysts who can scrape the web in the most eloquent ways.
 

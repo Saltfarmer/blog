@@ -13,6 +13,7 @@ tags:
   - regression
   - machine learning
   - eda
+excerpt: "Exploratory data analysis and regression on Kaggle insurance data, to see what drives medical charges."
 ---
 
 Today, i will try Exploratory Data Analysis and regression with insurance data from Kaggle. Let's take a look

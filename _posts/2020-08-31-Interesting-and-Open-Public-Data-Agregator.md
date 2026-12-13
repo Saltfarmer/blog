@@ -15,6 +15,7 @@ tags:
   - tips
   - data science
   - fundamentals
+excerpt: "Where to find open public datasets: a list of aggregators for when you need real data to practise on."
 ---
 There are hundreds of zettabytes of data available on internet, but most of them is not publicly accessed. Today, i will share where to find open public datasets.
 

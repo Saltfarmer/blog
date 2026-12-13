@@ -13,6 +13,7 @@ tags:
   - pandas
   - python
   - exercise
+excerpt: "Pandas exercise 4: using apply to transform data."
 ---
 
 The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).

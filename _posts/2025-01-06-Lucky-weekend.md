@@ -9,6 +9,7 @@ categories:
     - Journal
 tags:
   - journal
+excerpt: "A journal entry about a busy weekend and the travel between Jakarta and Depok."
 ---
 PLEASE DONT READ THIS !!!! ITS BORING
 

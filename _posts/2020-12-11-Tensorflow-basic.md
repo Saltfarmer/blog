@@ -10,6 +10,7 @@ header:
 tags:
   - deep learning
   - neural network
+excerpt: "Setting up the libraries for the neural network example, continuing from the introduction post."
 ---
 You can import the library:
 

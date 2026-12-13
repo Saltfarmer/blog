@@ -14,6 +14,7 @@ tags:
   - tips
   - bootcamp
   - algorit.ma
+excerpt: "Notes on the preclass session of the Algorit.ma data science bootcamp, written from my own perspective."
 ---
 
 Well this post (I hope I can make it as a series) will be my personal notes and documentation of data science bootcamp session from **Algorit.ma**. Please notes that it will be different than usual I write it with my personal flavor and focus on my perspective. In this post of preparation and preclass Bootcamp session, I will put it simple step by step from my perspective, so it wont be the same as the instructor.

@@ -9,6 +9,7 @@ categories:
     - Journal
 tags:
   - journal
+excerpt: "A tiring day of back-to-back meetings and a missed request."
 ---
 Good evening everyone. A bit tired today. A lot of meeting. Even back to back meeting since yesterday. Also some stuff happening before I leave from work. Another request that apparently that i missed because my mistake.
 

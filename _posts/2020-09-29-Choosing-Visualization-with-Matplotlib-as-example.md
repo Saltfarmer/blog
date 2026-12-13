@@ -14,6 +14,7 @@ tags:
   - python
   - matplotlib
   - seaborn
+excerpt: "How to choose the right chart for your data, with Matplotlib examples of line, histogram, pie, box, violin and scatter plots."
 ---
 When it comes to data visualization, the first and the most critical step is to select the correct visualization for the data that you want to present. With a wide range of visualization software that is available offering a large number of chart varieties, it’s often confusing to pick the right one, which explains the data and insights in the simplest possible manner.
 

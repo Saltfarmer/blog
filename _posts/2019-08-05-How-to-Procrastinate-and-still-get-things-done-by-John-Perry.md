@@ -10,6 +10,7 @@ categories:
 tags:
   - self improvement
   - productivity
+excerpt: "Terjemahan esai John Perry tentang 'structured procrastination': cara tetap produktif dengan menunda pekerjaan penting."
 ---
 • February 23, 1996
 • By John Perry

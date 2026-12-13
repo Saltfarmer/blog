@@ -11,6 +11,7 @@ header:
   teaser: /assets/images/teasers/correlation-vs-causation.webp
 tags:
   - journal
+excerpt: "Why two things happening together does not mean one causes the other, with headline-style examples."
 ---
 We’ve all seen the headlines:
 

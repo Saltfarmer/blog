@@ -14,6 +14,7 @@ tags:
   - pandas
   - python
   - data science
+excerpt: "An introduction to Pandas: Series, DataFrames and handling missing data."
 ---
 
 Next, let's discussing Pandas. Preparing the data and munging the same was the initial outcomes of  python before the introduction of Panda libraries. after the  introduction of panda libraries python began to flourish a lot in the  analytics sector. The major outcomes of panda are analysis of data, preparation of data, data manipulation, data modeling, and data analysis. 

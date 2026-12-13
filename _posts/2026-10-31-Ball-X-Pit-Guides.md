@@ -10,6 +10,7 @@ categories:
   - Gaming
 tags:
   - Guides
+excerpt: "A guide for Ball x Pit, a roguelike bullet hell for fans of Vampire Survivors and Brotato, with ball tiers and evolution recipes."
 ---
 
 Hello guys, long time no see. Today I wanted to share my excitement about the game called Ball x Pit. Basically the game is roguelike bullet hell. It's kinda fun if you wanted to have a new perspective and previously you love to play Vampire Survivors or Brotato. Enjoy the guide and don't forget to check out [Here](https://store.steampowered.com/app/2062430/BALL_x_PIT/)

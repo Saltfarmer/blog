@@ -8,6 +8,7 @@ categories:
 tags:
   - deep learning
   - neural network
+excerpt: "Building a multilayer perceptron with TensorFlow to classify handwritten digits from the MNIST dataset."
 ---
 In this postwe will build out a Multi Layer Perceptron model to try to classify hand written digits using TensorFlow (a very famous example).
 

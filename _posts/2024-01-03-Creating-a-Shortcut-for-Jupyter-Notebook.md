@@ -10,6 +10,7 @@ categories:
 tags:
   - tips
   - jupyter
+excerpt: "How to add a shortcut for Jupyter Notebook on Windows by putting your Conda scripts on the PATH."
 ---
 This is a quick post on how to create a shortcut for Jupyter Notebook. In this case, you need to connect your PATH of your Python Conda. Here's how:
 

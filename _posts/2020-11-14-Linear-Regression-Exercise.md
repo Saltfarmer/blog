@@ -11,6 +11,7 @@ tags:
   - regression
   - machine learning
   - linear regression
+excerpt: "My solutions to the Linear Regression exercise from the Python for Data Science bootcamp."
 ---
 
 This week I will dedicate my time to solve all exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).

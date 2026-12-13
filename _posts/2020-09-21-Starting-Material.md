@@ -12,6 +12,7 @@ categories:
 tags:
   - journal
   - data science
+excerpt: "After the theory, a start to the hands-on part of the Python for Data Science series."
 ---
 
 Ok, now after 1 day break and dilly dally learning theory about Machine Learning and Evaluation Metric (I'm kind of regret tell the theory first because it took a lot amount of research), we will start practicing together by little by little. 

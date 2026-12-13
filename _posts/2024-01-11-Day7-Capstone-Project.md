@@ -15,6 +15,7 @@ tags:
   - python
   - bootcamp
   - algorit.ma
+excerpt: "Day 7 of the Algorit.ma bootcamp: a capstone project predicting fraudulent bank transactions."
 ---
 # **Fraud Prediction**
 

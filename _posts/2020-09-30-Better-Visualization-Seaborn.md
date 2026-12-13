@@ -14,6 +14,7 @@ tags:
   - python
   - matplotlib
   - seaborn
+excerpt: "Better-looking statistical charts with Seaborn: relational, distribution, categorical and regression plots."
 ---
 After discussing basic visualization with Matplotlib, now let's try another but more attractive visualization library called Seaborn. Seaborn is a Python data visualization library based on matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
 

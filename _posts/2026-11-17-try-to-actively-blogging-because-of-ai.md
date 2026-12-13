@@ -9,6 +9,7 @@ categories:
   - Journal
 tags:
   - journal
+excerpt: "Why AI made me want to write more, and my plan to add reading reviews, starting with The Almanac of Naval Ravikant."
 ---
 
 Just wanted to share what I thought these recent day. So many stuff I wanted to learn and to read. Maybe there will be a new categories about reading reviews. To be fair I just finished reading about [The Almanac of Naval Ravikant](https://www.navalmanack.com/). Basically it was all about business, how did you approach the reality and taking the advantages by creating **LEVERAGE.**

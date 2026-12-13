@@ -14,6 +14,7 @@ tags:
   - python
   - feature engineering
   - categorical encoding
+excerpt: "A shared reference on label encoding in Python, from Great Learning."
 ---
 
 Another reference and shared post from https://www.mygreatlearning.com/blog/label-encoding-in-python/

@@ -15,6 +15,7 @@ tags:
   - python
   - feature engineering
   - feature selection
+excerpt: "Why fewer, better features give better models, and filter methods such as missing value ratio, variance threshold and correlation."
 ---
 
 Most data nowadays is huge and massive. Dataset often comes with many irrelevant features that do not contribute much to the accuracy of your predictive model. Imagine a music with too many instrument. Mostly, if the music is not planned properly, you wont enjoy listen to it right ? Just too noisy. Similarly, even the datasets encounter noise and its crucial to remove them for better model optimization. That’s where **feature selection** comes in action. Theoretically, **feature selection**

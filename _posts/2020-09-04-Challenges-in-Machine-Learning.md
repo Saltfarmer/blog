@@ -13,6 +13,7 @@ tags:
   - journal
   - data science
   - fundamentals
+excerpt: "The challenges of machine learning in practice: too little or non-representative data, poor data quality and irrelevant features."
 ---
 
 At a some level, running machine learning systems at scale is challenging for several reasons. The systems issues are often misunderstood. Although best practices are emerging quickly, they’re extremely decentralized. You need to research a lot of stuff from books, posts, conference talks, and github repositories. In this post, I would like to share into some challenges to running machine learning systems.

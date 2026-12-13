@@ -1,0 +1,1708 @@
+From d5a5453c85cf55defc3541cb2f060afc0a2a381d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 15:11:18 +0000
+Subject: [PATCH] Add excerpts to 128 posts, fill social links, drop public
+ email from author config
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01KxuAaa27ER3VpwpUDjRnFz
+---
+ _config.yml                                          | 12 +++++++++---
+ _posts/2017-10-20-Hello-World.md                     |  1 +
+ _posts/2017-10-22-Belajar-Machine-Learning-000.md    |  1 +
+ _posts/2017-10-23-Belajar-Machine-Learning-pandas.md |  1 +
+ ...2017-10-24-Belajar-Machine-Learning-Matplotlib.md |  1 +
+ _posts/2017-10-25-ASD-Pengenalan-Python.md           |  1 +
+ _posts/2019-05-22-Ulasan-channel-Kok-Bisa.md         |  1 +
+ _posts/2019-05-28-Ulasan-startup-Mamikos.md          |  1 +
+ ...tinate-and-still-get-things-done-by-John-Perry.md |  1 +
+ _posts/2020-08-26-Starting-new-journey.md            |  1 +
+ _posts/2020-08-27-What-is-Data-Science-.md           |  1 +
+ _posts/2020-08-28-Data-Science-Tools.md              |  1 +
+ .../2020-08-29-Structured-and-unstructured-data.md   |  1 +
+ _posts/2020-08-30-Data-Types.md                      |  1 +
+ ...-31-Interesting-and-Open-Public-Data-Agregator.md |  1 +
+ ...020-09-01-Libraries-In-Python-for-Data-Science.md |  1 +
+ _posts/2020-09-02-Types-of-Machine-Learning.md       |  1 +
+ _posts/2020-09-03-Types-of-Machine-Learning-2.md     |  1 +
+ _posts/2020-09-04-Challenges-in-Machine-Learning.md  |  1 +
+ _posts/2020-09-05-Testing-and-Validation.md          |  1 +
+ _posts/2020-09-07-TOEFL-Speaking.md                  |  1 +
+ _posts/2020-09-08-TOEFL-Writing.md                   |  1 +
+ ...09-14-Evaluation-Metrics-Binary-Classification.md |  1 +
+ _posts/2020-09-15-Evaluation-Metrics-Regression.md   |  1 +
+ _posts/2020-09-16-Evaluation-Metrics-Clustering.md   |  1 +
+ .../2020-09-17-Evaluation-Metrics-Special-ROCAUC.md  |  1 +
+ _posts/2020-09-21-Starting-Material.md               |  1 +
+ _posts/2020-09-22-Python-Basic.md                    |  1 +
+ _posts/2020-09-23-Python-Numpy.md                    |  1 +
+ _posts/2020-09-24-Python-Pandas.md                   |  1 +
+ _posts/2020-09-25-Python-Pandas-2.md                 |  1 +
+ _posts/2020-09-28-Python-Matplotlib.md               |  1 +
+ ...osing-Visualization-with-Matplotlib-as-example.md |  1 +
+ _posts/2020-09-30-Better-Visualization-Seaborn.md    |  1 +
+ _posts/2020-10-01-Better-Visualization-Seaborn-2.md  |  1 +
+ .../2020-10-02-Interactive-Visualization-Plotly.md   |  1 +
+ _posts/2020-10-05-Python-Crash-Course-Exercise.md    |  1 +
+ _posts/2020-10-06-Python-Crash-Course-Exercise-2.md  |  1 +
+ _posts/2020-10-07-Python-Crash-Course-Exercise-3.md  |  1 +
+ _posts/2020-10-08-Python-Crash-Course-Exercise-4.md  |  1 +
+ _posts/2020-10-09-Python-Crash-Course-Exercise-5.md  |  1 +
+ _posts/2020-10-10-Python-Crash-Course-Exercise-6.md  |  1 +
+ _posts/2020-10-11-Data-Capstone-Exercise.md          |  1 +
+ _posts/2020-10-12-Stocks-Finance-Exercise.md         |  1 +
+ _posts/2020-10-13-Handling-Missing-Value.md          |  1 +
+ _posts/2020-10-14-Feature-Scaling.md                 |  1 +
+ _posts/2020-10-15-Numerical-Transformer.md           |  1 +
+ _posts/2020-10-20-Word-Vector.md                     |  1 +
+ _posts/2020-10-26-Categorical-Encoding.md            |  1 +
+ _posts/2020-10-27-Feature-Selection.md               |  1 +
+ _posts/2020-11-14-Linear-Regression-Exercise.md      |  1 +
+ _posts/2020-11-14-Linear-Regression.md               |  1 +
+ _posts/2020-11-16-EDA-Regression-on-Insurance.md     |  1 +
+ _posts/2020-11-16-Logistic-Regression-Exercise.md    |  1 +
+ _posts/2020-11-16-Logistic-Regression.md             |  1 +
+ _posts/2020-11-17-K-Nearest-Neighbour-Exercise.md    |  1 +
+ _posts/2020-11-17-K-Nearest-Neighbour.md             |  1 +
+ _posts/2020-11-18-Categorical-Encoding-2.md          |  1 +
+ ...11-18-Decision-Tree-and-Random-Forest-Exercise.md |  1 +
+ _posts/2020-11-18-Decision-Tree.md                   |  1 +
+ _posts/2020-11-18-Random-Forest.md                   |  1 +
+ _posts/2020-11-19-Support-Vector-Machine-Exercise.md |  1 +
+ _posts/2020-11-19-Support-Vector-Machine.md          |  1 +
+ _posts/2020-11-20-K-Means-Exercise.md                |  1 +
+ _posts/2020-11-20-K-Means.md                         |  1 +
+ _posts/2020-11-21-Dimensionality-Reduction.md        |  1 +
+ .../2020-11-25-Movie-Recommender-System-Analysis.md  |  1 +
+ _posts/2020-11-27-NLP-Project.md                     |  1 +
+ ...20-11-27-Natural-Language-Processing-with-NLTK.md |  1 +
+ _posts/2020-12-09-Introduction-Spark.md              |  1 +
+ _posts/2020-12-11-Introduction-Neural-Network.md     |  1 +
+ .../2020-12-11-MNIST-with-Multi-Layer-Perceptron.md  |  1 +
+ _posts/2020-12-11-Tensorflow-basic.md                |  1 +
+ _posts/2021-03-01-Principal-Component-Analysis.md    |  1 +
+ .../2021-03-02-Automated-EDA-Library-For-Python.md   |  1 +
+ _posts/2021-03-03-Python-Data-Visualization-Guide.md |  1 +
+ _posts/2021-03-04-Handling-Imbalance-Data.md         |  1 +
+ _posts/2022-03-21-BBC-Recommendation-System.md       |  1 +
+ .../2022-10-28-Web-Scraping-With-BeautifulSoup4.md   |  1 +
+ _posts/2022-11-02-Python-311.md                      |  1 +
+ _posts/2022-11-05-LeTAD1.md                          |  1 +
+ _posts/2022-11-11-LeTAD2.md                          |  1 +
+ _posts/2022-11-16-Pandas-Exercise-1.md               |  1 +
+ _posts/2022-11-17-Pandas-Exercise-2.md               |  1 +
+ _posts/2022-11-17-Pandas-Exercise-3.md               |  1 +
+ _posts/2022-11-18-Pandas-Exercise-4.md               |  1 +
+ _posts/2022-11-18-Pandas-Exercise-5.md               |  1 +
+ _posts/2022-11-18-Pandas-Exercise-6.md               |  1 +
+ _posts/2022-11-19-LeTAD3.md                          |  1 +
+ _posts/2022-11-19-Pandas-Exercise-7.md               |  1 +
+ _posts/2022-11-23-Pandas-Alternatives-Modin.md       |  1 +
+ _posts/2022-11-23-Pandas-Exercise-7-bonus.md         |  1 +
+ ...2022-11-28-How-To-Get-Your-Personal-Dota2-Data.md |  1 +
+ _posts/2022-12-27-Chat-GPT.md                        |  1 +
+ _posts/2023-08-21-Farewell-Netherlands.md            |  1 +
+ _posts/2023-12-29-2nd-Year-Netherlands.md            |  1 +
+ _posts/2023-12-31-Last-year-challenge.md             |  1 +
+ _posts/2024-01-02-Preclass-Algoritma.md              |  1 +
+ ...01-03-Creating-a-Shortcut-for-Jupyter-Notebook.md |  1 +
+ _posts/2024-01-03-Day1-Python-for-Data-Analysis.md   |  1 +
+ ...24-01-04-Day2-Data-Wrangling-and-Visualization.md |  1 +
+ _posts/2024-01-05-Day3-Practical-Statistic.md        |  1 +
+ _posts/2024-01-08-Day4-Regression-Model.md           |  1 +
+ _posts/2024-01-09-Day5-Classification-Model.md       |  1 +
+ _posts/2024-01-10-Day6-Unsupervised-Learning.md      |  1 +
+ _posts/2024-01-11-Day7-Capstone-Project.md           |  1 +
+ _posts/2024-12-30-Random-writing.md                  |  1 +
+ _posts/2024-12-31-New-year-new-me.md                 |  1 +
+ _posts/2025-01-01-Happy-new-year.md                  |  1 +
+ _posts/2025-01-02-Seems-usual.md                     |  1 +
+ _posts/2025-01-03-Short-one.md                       |  1 +
+ _posts/2025-01-06-Lucky-weekend.md                   |  1 +
+ _posts/2025-01-07-Back-2-back-meeting.md             |  1 +
+ _posts/2025-01-12-Long-Updates.md                    |  1 +
+ _posts/2025-01-15-Busy-from-work.md                  |  1 +
+ _posts/2026-04-21-Quick-Update.md                    |  1 +
+ _posts/2026-05-02-Correlation-vs-Causation.md        |  1 +
+ _posts/2026-05-02-Maintenance.md                     |  1 +
+ _posts/2026-05-03-The-Power-of-Feeling-Stupid.md     |  1 +
+ _posts/2026-05-04-Using-Prophet-to-Predict-BBRI.md   |  1 +
+ _posts/2026-05-10-Trip-2-Bali.md                     |  1 +
+ _posts/2026-05-12-Rust1-Why-Rust-Data-Analysis.md    |  1 +
+ _posts/2026-05-14-25-Small-Habits.md                 |  1 +
+ _posts/2026-05-14-Rust2-Installing-Rust.md           |  1 +
+ ...026-06-14-Mind-Control-Rekonix-Coach-Interview.md |  1 +
+ _posts/2026-10-31-Ball-X-Pit-Guides.md               |  1 +
+ ...ydrogen-speed-efficiency-and-agentic-execution.md |  1 +
+ ...e-to-vercel-put-your-website-online-in-minutes.md |  1 +
+ ...6-11-17-try-to-actively-blogging-because-of-ai.md |  1 +
+ 129 files changed, 137 insertions(+), 3 deletions(-)
+
+diff --git a/_config.yml b/_config.yml
+index 56133b0..b2f08f2 100644
+--- a/_config.yml
++++ b/_config.yml
+@@ -86,9 +86,16 @@ og_image: "/assets/og-default.png" # Open Graph/Twitter default site image
+ # For specifying social profiles
+ # - https://developers.google.com/structured-data/customize/social-profiles
+ social:
+-  type: # Person or Organization (defaults to Person)
+-  name: # If the user or organization name differs from the site's name
++  type: Person # Person or Organization (defaults to Person)
++  name: Gama Candra Tri Kartika # If the user or organization name differs from the site's name
+   links: # An array of links to social media profiles
++    - "https://github.com/Saltfarmer"
++    - "https://x.com/Candra_gctk"
++    - "https://www.instagram.com/saltfarmer_17/"
++    - "https://www.reddit.com/user/SaltFarmer17"
++    - "https://steamcommunity.com/id/Candragctk17/"
++    - "https://saltfarmer.github.io/"
++    - "https://saltfarmer.github.io/micro-salt/"
+ 
+ # Analytics
+ analytics:
+@@ -103,7 +110,6 @@ author:
+   avatar: "/assets/Gama Candra Tri Kartika.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
+   bio: "Fans of codes and dotes"
+   location: "Jakarta, Indonesia"
+-  email: "candragctk17@gmail.com"
+   links:
+     - label: "Micro Salt (short notes)"
+       icon: "fas fa-fw fa-feather"
+diff --git a/_posts/2017-10-20-Hello-World.md b/_posts/2017-10-20-Hello-World.md
+index 00809e6..1dd8ed3 100644
+--- a/_posts/2017-10-20-Hello-World.md
++++ b/_posts/2017-10-20-Hello-World.md
+@@ -9,6 +9,7 @@ categories:
+   - Journal
+ tags:
+   - journal
++excerpt: "The theme's sample post: a test page for syntax highlighting, figures and footnotes, kept as the blog's first entry."
+ ---
+ Syntax highlighting is a feature that displays source code, in different colors and fonts according to the category of terms. This feature facilitates writing in a structured language such as a programming language or a markup language as both structures and syntax errors are visually distinct. Highlighting does not affect the meaning of the text itself; it is intended only for human readers.[^1]
+ 
+diff --git a/_posts/2017-10-22-Belajar-Machine-Learning-000.md b/_posts/2017-10-22-Belajar-Machine-Learning-000.md
+index eaffd49..93e964a 100644
+--- a/_posts/2017-10-22-Belajar-Machine-Learning-000.md
++++ b/_posts/2017-10-22-Belajar-Machine-Learning-000.md
+@@ -13,6 +13,7 @@ tags:
+   - python
+   - machine learning
+   - bahasa indonesia
++excerpt: "Pengenalan Machine Learning: apa itu ML, bedanya supervised dan unsupervised learning, serta cara memasang Python untuk mulai belajar."
+ ---
+ 
+ Machine Learning adalah studi tentang software yang menggunakan pengalaman masa lalu untuk membuat keputusan di masa depan. Tujuan dasar dari Machine Learning sendiri adalah untuk generalisasi, atau menciptakan aturan dari contoh aplikasi. Dalam masalah Supervised Learning, program memprediksi output dengan mempelajari pola dari variabel atau fitur dari input. Sedangkan untuk Unsupervised Learning program tidak belajar dari data. Namun, Unsupervised Learning mencoba menemukan pola dari suatu data. Contoh dalam kasus unsupervised learning adalah membagi data menjadi beberapa kelompok. Sebuah program dapat menghasilkan kelompok yang sesuai dengan pria dan wanita, atau anak-anak dan orang dewasa. 
+diff --git a/_posts/2017-10-23-Belajar-Machine-Learning-pandas.md b/_posts/2017-10-23-Belajar-Machine-Learning-pandas.md
+index e682a1c..72cddd9 100644
+--- a/_posts/2017-10-23-Belajar-Machine-Learning-pandas.md
++++ b/_posts/2017-10-23-Belajar-Machine-Learning-pandas.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - machine learning
+   - bahasa indonesia
++excerpt: "Pengenalan Pandas, library Python untuk membuat tabel, mengecek dan mengolah data, dengan contoh fungsi yang paling sering dipakai."
+ ---
+ 
+ Midnight post nih gan mumpung lagi gabut. Pikir-pikir enaknya lanjut bahas ML kayak kemaren ( ͡° ͜ʖ ͡°). **Pandas** adalah semacam library dari Python yang biasanya digunakan untuk manipulasi data. Pandas secara umumnya digunakan seperti membuat tabel, mengubah dimensi data, mengecek data, dan semacamnya. Python sudah dikenal sebelumnya dalam modifkasi data, tapi kurang baik untuk analisis dan modelling. Pandas membantu memperbaiki ini memungkinkan anda mengerjakan alur kerja dalam analisis data. Dalam post ini akan menyebutkan beberapa macam function yang sering digunakan. Pertama-tama kita harus mengimport terlebih dahulu pandas ke dalam python
+diff --git a/_posts/2017-10-24-Belajar-Machine-Learning-Matplotlib.md b/_posts/2017-10-24-Belajar-Machine-Learning-Matplotlib.md
+index b04070b..7dfad47 100644
+--- a/_posts/2017-10-24-Belajar-Machine-Learning-Matplotlib.md
++++ b/_posts/2017-10-24-Belajar-Machine-Learning-Matplotlib.md
+@@ -15,6 +15,7 @@ tags:
+   - machine learning
+   - bahasa indonesia
+   - matplotlib
++excerpt: "Contoh visualisasi data dengan Matplotlib di Python: garis sederhana, scatter plot dan histogram."
+ ---
+ 
+ Midnight post lagi -_-. Enaknya bahas apaan ya ??? Karena bakal nggak asik kalo ML tanpa illustrasi ( ͡° ͜ʖ ͡°), mendingan bahas tentang illustrasi yang bisa dilakukan di python. Library yang akan digunakan pada hari ini yaitu **matplotlib**. Jadi berikut akan saya berikan contoh contoh penggunaan matplotlib. Untuk postingan akan membahas sedikit tentang penggunaan numpy juga. Untuk seaborn hanya digunakan sebagaia background dari grafik yang digambarkan. Silahkan dinikmati :v
+diff --git a/_posts/2017-10-25-ASD-Pengenalan-Python.md b/_posts/2017-10-25-ASD-Pengenalan-Python.md
+index 6b2a9dc..46fda20 100644
+--- a/_posts/2017-10-25-ASD-Pengenalan-Python.md
++++ b/_posts/2017-10-25-ASD-Pengenalan-Python.md
+@@ -9,6 +9,7 @@ categories:
+   - Python
+ tags:
+   - python
++excerpt: "Seri algoritma dan struktur data dengan Python 3: kenapa Python, cara memasangnya, dan pengenalan sintaks dasarnya."
+ ---
+ Pagi gan, semoga udah pada bangun. Jadi untuk mengisi kegabutan saya di kampus, pada hari ini saya akan mulai posting tentang algoritma dan struktur data. Karena sudah kebanyakan orang *ngoding* di bahasa c++, pada postingan ini dan seterusnya saya akan menjelaskannya dalam bahasa Python3. Kenapa Python ??? karena Python sangat mudah bagi para nubie seperti saya (ya, saya masih noob :v) untuk membaca alur programnya. Lalu kelebihan selanjutnya adalah komunitasnya. Alasannya adalah karena Python adalah basa paling populer di dunia.
+ 
+diff --git a/_posts/2019-05-22-Ulasan-channel-Kok-Bisa.md b/_posts/2019-05-22-Ulasan-channel-Kok-Bisa.md
+index a04ae66..c051175 100644
+--- a/_posts/2019-05-22-Ulasan-channel-Kok-Bisa.md
++++ b/_posts/2019-05-22-Ulasan-channel-Kok-Bisa.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - journal
+   - youtube
++excerpt: "Ulasan channel YouTube Kok Bisa?, kenapa konten edukasinya digemari dan apa yang bisa dipelajari dari cara mereka berbagi ilmu."
+ ---
+ <figure>
+     <img src="https://kokbisa.id/img/logo/kokbisa-red.webp.png">
+diff --git a/_posts/2019-05-28-Ulasan-startup-Mamikos.md b/_posts/2019-05-28-Ulasan-startup-Mamikos.md
+index b302c57..07a4e78 100644
+--- a/_posts/2019-05-28-Ulasan-startup-Mamikos.md
++++ b/_posts/2019-05-28-Ulasan-startup-Mamikos.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - journal
+   - startup
++excerpt: "Ulasan startup Mamikos: bagaimana ia membantu anak rantau mencari kos dan apa yang membuat modelnya menarik."
+ ---
+ Mencari info kost adalah sesuatu yang wajib dilakukan oleh anak rantau. Melanjutkan pendidikan di luar kota atau bekerja di luar kota tentunya sudah bukan hal yang aneh lagi saat ini. Mereka yang memutuskan untuk merantau haruslah hidup di luar kota asalnya dan tinggal di hunian sementara seperti di kamar kost. Mencari kamar kost yang sesuai dengan keinginan dan budget bukanlah hal yang sepele. Di kota-kota yang banyak didatangi oleh perantau seperti Jogjakarta, Bandung, Surabaya, dan lain sebagainya, pasti tersedia ratusan rumah kost yang tersebar di daerah-daerah strategis seperti di dekat-dekat kampus hingga di daerah pelosok. Untuk dapat menyewa kost yang sesuai dengan keinginan, dibutuhkan waktu cari info dan waktu survey yang tidak sebentar.
+ 
+diff --git a/_posts/2019-08-05-How-to-Procrastinate-and-still-get-things-done-by-John-Perry.md b/_posts/2019-08-05-How-to-Procrastinate-and-still-get-things-done-by-John-Perry.md
+index 7d46ea0..0e50143 100644
+--- a/_posts/2019-08-05-How-to-Procrastinate-and-still-get-things-done-by-John-Perry.md
++++ b/_posts/2019-08-05-How-to-Procrastinate-and-still-get-things-done-by-John-Perry.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - self improvement
+   - productivity
++excerpt: "Terjemahan esai John Perry tentang 'structured procrastination': cara tetap produktif dengan menunda pekerjaan penting."
+ ---
+ • February 23, 1996
+ • By John Perry
+diff --git a/_posts/2020-08-26-Starting-new-journey.md b/_posts/2020-08-26-Starting-new-journey.md
+index 9e61707..3adfa39 100644
+--- a/_posts/2020-08-26-Starting-new-journey.md
++++ b/_posts/2020-08-26-Starting-new-journey.md
+@@ -9,5 +9,6 @@ header:
+   teaser: /assets/images/teasers/starting-new-journey.webp
+ tags:
+   - journal
++excerpt: "The first post of this blog: why I want to write about study notes, gaming and anything interesting I find."
+ ---
+ Short blog post. I hope in the future i can try to be productive. Recently, i feel bored with the Covid-19 situation. So i hope in the next few days i can make a blog post about anything. Kind of like study, random interesting topics, gaming, and basically anything i have found interesting. You may notice that my post mostly written on Bahasa Indonesia. But to challenge myself while practicing my English, i will write on English. I want to revive my blog again basically.
+diff --git a/_posts/2020-08-27-What-is-Data-Science-.md b/_posts/2020-08-27-What-is-Data-Science-.md
+index 9778d3d..6fd8e75 100644
+--- a/_posts/2020-08-27-What-is-Data-Science-.md
++++ b/_posts/2020-08-27-What-is-Data-Science-.md
+@@ -13,6 +13,7 @@ tags:
+   - journal
+   - data science
+   - fundamentals
++excerpt: "What data science is, why it became so popular, and where you already meet it in everyday life."
+ ---
+ 
+ So today i will start my journey with recollecting from the internet about what is Data Science ? So what is Data Science ? Why is Data Science so popular before (until trends shifted to Artificial Intelligence) ? Where do we see it ?
+diff --git a/_posts/2020-08-28-Data-Science-Tools.md b/_posts/2020-08-28-Data-Science-Tools.md
+index f9c71bc..0ccae94 100644
+--- a/_posts/2020-08-28-Data-Science-Tools.md
++++ b/_posts/2020-08-28-Data-Science-Tools.md
+@@ -13,6 +13,7 @@ tags:
+   - tips
+   - data science
+   - fundamentals
++excerpt: "A tour of the tools used for data science and machine learning, and why good tools make applied ML faster and easier."
+ ---
+ 
+ After finding a reason and motivation to start learning about Data Science, lets we talk about the Tools to practicing Data Science. Machine learning tools make applied machine learning faster, easier and more fun.
+diff --git a/_posts/2020-08-29-Structured-and-unstructured-data.md b/_posts/2020-08-29-Structured-and-unstructured-data.md
+index 5f89d1e..3696a3d 100644
+--- a/_posts/2020-08-29-Structured-and-unstructured-data.md
++++ b/_posts/2020-08-29-Structured-and-unstructured-data.md
+@@ -15,6 +15,7 @@ tags:
+   - python
+   - data science
+   - fundamentals
++excerpt: "How structured and unstructured data differ, how each is collected and analysed, and the challenges of unstructured data."
+ ---
+ 
+ One of the simple ways to think about data is wether it is structured or not. Well, the first thing not all data is created equal or the same. Some data is structured, but most of them is unstructured. The way it is collected are different. From how it is collected, processed, and analyzed. In this post, i want to distinguished the difference between structured and unstructured data.
+diff --git a/_posts/2020-08-30-Data-Types.md b/_posts/2020-08-30-Data-Types.md
+index 7664cb9..c82742c 100644
+--- a/_posts/2020-08-30-Data-Types.md
++++ b/_posts/2020-08-30-Data-Types.md
+@@ -15,6 +15,7 @@ tags:
+   - python
+   - data science
+   - fundamentals
++excerpt: "The common data types in data science, with Python Pandas examples, and why choosing the right type avoids errors."
+ ---
+ 
+ There are many different kind of data types. In this blog, i will explain these data types based on most common understanding in Data Science. Specifically in Python Pandas. When doing data analysis, it is important to make sure you are using the correct data types; otherwise you may get unexpected results or errors. 
+diff --git a/_posts/2020-08-31-Interesting-and-Open-Public-Data-Agregator.md b/_posts/2020-08-31-Interesting-and-Open-Public-Data-Agregator.md
+index 70e9cae..07541a7 100644
+--- a/_posts/2020-08-31-Interesting-and-Open-Public-Data-Agregator.md
++++ b/_posts/2020-08-31-Interesting-and-Open-Public-Data-Agregator.md
+@@ -15,6 +15,7 @@ tags:
+   - tips
+   - data science
+   - fundamentals
++excerpt: "Where to find open public datasets: a list of aggregators for when you need real data to practise on."
+ ---
+ There are hundreds of zettabytes of data available on internet, but most of them is not publicly accessed. Today, i will share where to find open public datasets.
+ 
+diff --git a/_posts/2020-09-01-Libraries-In-Python-for-Data-Science.md b/_posts/2020-09-01-Libraries-In-Python-for-Data-Science.md
+index 81513b4..7c40515 100644
+--- a/_posts/2020-09-01-Libraries-In-Python-for-Data-Science.md
++++ b/_posts/2020-09-01-Libraries-In-Python-for-Data-Science.md
+@@ -14,6 +14,7 @@ tags:
+   - tips
+   - data science
+   - fundamentals
++excerpt: "Why Python is the preferred language for data science, and an overview of the libraries you will use most."
+ ---
+ First of all, why using Python for Data Science ? According to recent surveys by [KDNugget](https://www.kdnuggets.com/2018/05/poll-tools-analytics-data-science-machine-learning-results.html), Python is the preferred programming language for data scientists. Python has long been known as a easiest programming language to learn, from a syntax point of view, anyway. Python also has an active community with a vast selection of libraries and resources. As i mention befire, huge success of Python in Data Science is its extensive library support for data science and analytics. There are many Python libraries that contain a host of functions, tools, and methods to manage and analyze data. Each of these libraries has a particular focus with some libraries managing image and textual data, data mining, neural networks, data visualization, and so on. In this post, i will tell you about the libraries in Python you must have.
+ 
+diff --git a/_posts/2020-09-02-Types-of-Machine-Learning.md b/_posts/2020-09-02-Types-of-Machine-Learning.md
+index 26cefd9..d46bfd7 100644
+--- a/_posts/2020-09-02-Types-of-Machine-Learning.md
++++ b/_posts/2020-09-02-Types-of-Machine-Learning.md
+@@ -13,6 +13,7 @@ tags:
+   - journal
+   - data science
+   - fundamentals
++excerpt: "An overview of machine learning system types, from supervised to unsupervised learning."
+ ---
+ 
+ There are many different types of machine learning system. At a high-level, machine learning is simply the study of teaching a computer program or algorithm how to progressively improve upon a set task that it is given. On the research-side of things, machine learning can be viewed through the lens of theoretical and mathematical modeling of how this process works. However, more practically it is the study of how to build applications that exhibit this iterative improvement. It is useful to classify these broad categories based on 
+diff --git a/_posts/2020-09-03-Types-of-Machine-Learning-2.md b/_posts/2020-09-03-Types-of-Machine-Learning-2.md
+index 115f624..c669115 100644
+--- a/_posts/2020-09-03-Types-of-Machine-Learning-2.md
++++ b/_posts/2020-09-03-Types-of-Machine-Learning-2.md
+@@ -13,6 +13,7 @@ tags:
+   - journal
+   - data science
+   - fundamentals
++excerpt: "Part two of the types of machine learning, continuing with the remaining categories."
+ ---
+ 
+ ..... Continue from [last post](https://saltfarmer.github.io/blog/machine%20learning/Types-of-Machine-Learning/)
+diff --git a/_posts/2020-09-04-Challenges-in-Machine-Learning.md b/_posts/2020-09-04-Challenges-in-Machine-Learning.md
+index 3ed5317..5e32261 100644
+--- a/_posts/2020-09-04-Challenges-in-Machine-Learning.md
++++ b/_posts/2020-09-04-Challenges-in-Machine-Learning.md
+@@ -13,6 +13,7 @@ tags:
+   - journal
+   - data science
+   - fundamentals
++excerpt: "The challenges of machine learning in practice: too little or non-representative data, poor data quality and irrelevant features."
+ ---
+ 
+ At a some level, running machine learning systems at scale is challenging for several reasons. The systems issues are often misunderstood. Although best practices are emerging quickly, they’re extremely decentralized. You need to research a lot of stuff from books, posts, conference talks, and github repositories. In this post, I would like to share into some challenges to running machine learning systems.
+diff --git a/_posts/2020-09-05-Testing-and-Validation.md b/_posts/2020-09-05-Testing-and-Validation.md
+index bd33cec..e61be2e 100644
+--- a/_posts/2020-09-05-Testing-and-Validation.md
++++ b/_posts/2020-09-05-Testing-and-Validation.md
+@@ -14,6 +14,7 @@ tags:
+   - machine learning
+   - data science
+   - fundamentals
++excerpt: "Why you split data into a training set and a test set, and how to validate a model before it reaches production."
+ ---
+ 
+ To know how good your model is to actually try it on new cases or different cases. But if your model not doing good as it expected, surely you will hesitate to apply that model to production environment. A better option is to split your data into two sets: the **training set** and the **test set**. 
+diff --git a/_posts/2020-09-07-TOEFL-Speaking.md b/_posts/2020-09-07-TOEFL-Speaking.md
+index 7ccad89..cbaeaca 100644
+--- a/_posts/2020-09-07-TOEFL-Speaking.md
++++ b/_posts/2020-09-07-TOEFL-Speaking.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - toefl
+   - english
++excerpt: "A template for TOEFL Speaking question 1, the independent 'personal choice' question, with the prep and speaking time you get."
+ ---
+ 
+ # TOEFL Speaking Question 1 (Opinion about something)
+diff --git a/_posts/2020-09-08-TOEFL-Writing.md b/_posts/2020-09-08-TOEFL-Writing.md
+index fa7731f..dad58bd 100644
+--- a/_posts/2020-09-08-TOEFL-Writing.md
++++ b/_posts/2020-09-08-TOEFL-Writing.md
+@@ -11,6 +11,7 @@ categories:
+ tags:
+   - toefl
+   - english
++excerpt: "The question styles of the TOEFL independent writing task, and a template for answering the most common agree/disagree one."
+ ---
+ 
+ Broadly speaking, you’ll get a TOEFL independent writing question based on one of the following styles:
+diff --git a/_posts/2020-09-14-Evaluation-Metrics-Binary-Classification.md b/_posts/2020-09-14-Evaluation-Metrics-Binary-Classification.md
+index bf5ab09..1ccbf57 100644
+--- a/_posts/2020-09-14-Evaluation-Metrics-Binary-Classification.md
++++ b/_posts/2020-09-14-Evaluation-Metrics-Binary-Classification.md
+@@ -13,6 +13,7 @@ categories:
+ tags:
+   - model evaluation
+   - machine learning
++excerpt: "How to evaluate a binary classifier: accuracy and its limits, recall, specificity, false alarm rate and the other confusion matrix metrics."
+ ---
+ 
+ Classifier performance depends greatly on the characteristics of the data to be classified. There is no single classifier that works best on all given problems. After testing and validation from last post, we need to know what is the correct metrics for testing. The most common metric like accuracy is really well known for a lot of people. But did you know there are still a lot of evaluation metrics outside accuracy ?
+diff --git a/_posts/2020-09-15-Evaluation-Metrics-Regression.md b/_posts/2020-09-15-Evaluation-Metrics-Regression.md
+index 5cc5a1b..abf13f7 100644
+--- a/_posts/2020-09-15-Evaluation-Metrics-Regression.md
++++ b/_posts/2020-09-15-Evaluation-Metrics-Regression.md
+@@ -15,6 +15,7 @@ header:
+ tags:
+   - model evaluation
+   - machine learning
++excerpt: "The standard regression metrics explained: MSE, RMSE, MAE and R-squared, including why R-squared can be negative."
+ ---
+ 
+ Regression task is the prediction of the state of an outcome variable at a particular timepoint with the help of other correlated independent variables. The regression task, unlike the classification task, outputs **continuous** value within a given range. Regression is the task of predicting continuous values by learning from various independent features. The various metrics used to evaluate the results of the prediction are.
+diff --git a/_posts/2020-09-16-Evaluation-Metrics-Clustering.md b/_posts/2020-09-16-Evaluation-Metrics-Clustering.md
+index a981e7b..2c2420e 100644
+--- a/_posts/2020-09-16-Evaluation-Metrics-Clustering.md
++++ b/_posts/2020-09-16-Evaluation-Metrics-Clustering.md
+@@ -12,6 +12,7 @@ categories:
+ tags:
+   - model evaluation
+   - machine learning
++excerpt: "How to score a clustering result: Adjusted Rand Index, Adjusted Mutual Information and V-measure, with their pros and cons."
+ ---
+ 
+ Clustering is an important part of the machine learning pipeline for business or scientific enterprises utilizing data science. As the name suggests, it helps to identify congregations of closely related (by some measurement) data points in a blob of data, which, otherwise, would be difficult to make sense of. 
+diff --git a/_posts/2020-09-17-Evaluation-Metrics-Special-ROCAUC.md b/_posts/2020-09-17-Evaluation-Metrics-Special-ROCAUC.md
+index 838bac6..b3a5b28 100644
+--- a/_posts/2020-09-17-Evaluation-Metrics-Special-ROCAUC.md
++++ b/_posts/2020-09-17-Evaluation-Metrics-Special-ROCAUC.md
+@@ -15,6 +15,7 @@ tags:
+   - model evaluation
+   - machine learning
+   - roc auc
++excerpt: "What the ROC curve and AUC show about a binary classifier, built from the true and false positive rates."
+ ---
+ 
+ A receiver operating characteristic curve, or ROC curve, is a graphical plot that illustrates the diagnostic ability of a binary classifier system as its discrimination threshold is varied. Remember True Positive Rate and False Positive Rate ? The ROC curve is created by plotting the true positive rate (TPR) against the false positive rate (FPR) at various threshold settings.
+diff --git a/_posts/2020-09-21-Starting-Material.md b/_posts/2020-09-21-Starting-Material.md
+index 4cf537d..109131f 100644
+--- a/_posts/2020-09-21-Starting-Material.md
++++ b/_posts/2020-09-21-Starting-Material.md
+@@ -12,6 +12,7 @@ categories:
+ tags:
+   - journal
+   - data science
++excerpt: "After the theory, a start to the hands-on part of the Python for Data Science series."
+ ---
+ 
+ Ok, now after 1 day break and dilly dally learning theory about Machine Learning and Evaluation Metric (I'm kind of regret tell the theory first because it took a lot amount of research), we will start practicing together by little by little. 
+diff --git a/_posts/2020-09-22-Python-Basic.md b/_posts/2020-09-22-Python-Basic.md
+index f2206c6..64190bb 100644
+--- a/_posts/2020-09-22-Python-Basic.md
++++ b/_posts/2020-09-22-Python-Basic.md
+@@ -13,6 +13,7 @@ categories:
+ tags:
+   - python
+   - data science
++excerpt: "A refresher on Python basics, starting with operators, before moving on to NumPy, Pandas and Matplotlib."
+ ---
+ 
+ Before we dive into Pandas, Numpy and Matplotlib, let's try remind us the basic of the python first. I wont cover all Python stuff because it took too much time. In this post, I will add some interesting stuff which might useful later. Let start with Python Operator.
+diff --git a/_posts/2020-09-23-Python-Numpy.md b/_posts/2020-09-23-Python-Numpy.md
+index 4e6ac31..16aa0bc 100644
+--- a/_posts/2020-09-23-Python-Numpy.md
++++ b/_posts/2020-09-23-Python-Numpy.md
+@@ -15,6 +15,7 @@ tags:
+   - numpy
+   - python
+   - data science
++excerpt: "An introduction to NumPy: fast arrays, linear algebra functions and why arrays beat plain Python lists."
+ ---
+ 
+ Let's continue with Numpy. NumPy is a python library used for working with arrays. It also has functions for working in domain of linear algebra and matrices. In Python we have lists that serve the purpose of arrays, but they are slow to process. NumPy aims to provide an array object that is up to 50x faster that  traditional Python lists. The array object in NumPy is called `ndarray`, it provides a lot of supporting functions that make working with  `ndarray` very easy. 
+diff --git a/_posts/2020-09-24-Python-Pandas.md b/_posts/2020-09-24-Python-Pandas.md
+index 585167d..c3445fc 100644
+--- a/_posts/2020-09-24-Python-Pandas.md
++++ b/_posts/2020-09-24-Python-Pandas.md
+@@ -14,6 +14,7 @@ tags:
+   - pandas
+   - python
+   - data science
++excerpt: "An introduction to Pandas: Series, DataFrames and handling missing data."
+ ---
+ 
+ Next, let's discussing Pandas. Preparing the data and munging the same was the initial outcomes of  python before the introduction of Panda libraries. after the  introduction of panda libraries python began to flourish a lot in the  analytics sector. The major outcomes of panda are analysis of data, preparation of data, data manipulation, data modeling, and data analysis. 
+diff --git a/_posts/2020-09-25-Python-Pandas-2.md b/_posts/2020-09-25-Python-Pandas-2.md
+index 064f286..ac6ff25 100644
+--- a/_posts/2020-09-25-Python-Pandas-2.md
++++ b/_posts/2020-09-25-Python-Pandas-2.md
+@@ -14,6 +14,7 @@ tags:
+   - pandas
+   - python
+   - data science
++excerpt: "More Pandas features, continuing from the previous post."
+ ---
+ 
+ Continue from last post, lets continue about the features in pandas.
+diff --git a/_posts/2020-09-28-Python-Matplotlib.md b/_posts/2020-09-28-Python-Matplotlib.md
+index 1dad91c..9a6870d 100644
+--- a/_posts/2020-09-28-Python-Matplotlib.md
++++ b/_posts/2020-09-28-Python-Matplotlib.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - matplotlib
+   - seaborn
++excerpt: "The basics of Matplotlib, the most fundamental Python plotting library, with examples of common chart types."
+ ---
+ 
+ Matplotlib is the most basic library of data visualization with Python. It created to try to replicate MatLab's (another programming language) plotting capabilities in Python. So if you happen to be familiar with matlab, matplotlib will feel natural to you.
+diff --git a/_posts/2020-09-29-Choosing-Visualization-with-Matplotlib-as-example.md b/_posts/2020-09-29-Choosing-Visualization-with-Matplotlib-as-example.md
+index 4ce9760..39637bf 100644
+--- a/_posts/2020-09-29-Choosing-Visualization-with-Matplotlib-as-example.md
++++ b/_posts/2020-09-29-Choosing-Visualization-with-Matplotlib-as-example.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - matplotlib
+   - seaborn
++excerpt: "How to choose the right chart for your data, with Matplotlib examples of line, histogram, pie, box, violin and scatter plots."
+ ---
+ When it comes to data visualization, the first and the most critical step is to select the correct visualization for the data that you want to present. With a wide range of visualization software that is available offering a large number of chart varieties, it’s often confusing to pick the right one, which explains the data and insights in the simplest possible manner.
+ 
+diff --git a/_posts/2020-09-30-Better-Visualization-Seaborn.md b/_posts/2020-09-30-Better-Visualization-Seaborn.md
+index 00c8c36..4e373af 100644
+--- a/_posts/2020-09-30-Better-Visualization-Seaborn.md
++++ b/_posts/2020-09-30-Better-Visualization-Seaborn.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - matplotlib
+   - seaborn
++excerpt: "Better-looking statistical charts with Seaborn: relational, distribution, categorical and regression plots."
+ ---
+ After discussing basic visualization with Matplotlib, now let's try another but more attractive visualization library called Seaborn. Seaborn is a Python data visualization library based on matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
+ 
+diff --git a/_posts/2020-10-01-Better-Visualization-Seaborn-2.md b/_posts/2020-10-01-Better-Visualization-Seaborn-2.md
+index 08b3627..b4d11d3 100644
+--- a/_posts/2020-10-01-Better-Visualization-Seaborn-2.md
++++ b/_posts/2020-10-01-Better-Visualization-Seaborn-2.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - matplotlib
+   - seaborn
++excerpt: "Seaborn multi-plot grids: how to map plot types to rows and columns to compare features side by side."
+ ---
+ Multiplot grid are general types of plots that allow you to map plot types to rows and columns of a grid, this helps you create similar plots separated by features.
+ 
+diff --git a/_posts/2020-10-02-Interactive-Visualization-Plotly.md b/_posts/2020-10-02-Interactive-Visualization-Plotly.md
+index 403234c..cdd0208 100644
+--- a/_posts/2020-10-02-Interactive-Visualization-Plotly.md
++++ b/_posts/2020-10-02-Interactive-Visualization-Plotly.md
+@@ -15,6 +15,7 @@ tags:
+   - matplotlib
+   - seaborn
+   - plotly
++excerpt: "Interactive charts in Python with Plotly: what it supports and how to build your first interactive visualization."
+ ---
+ The plotly Python library is an interactive, open-source plotting library that supports over 40 unique chart types covering a wide range of statistical, financial, geographic, scientific, and 3-dimensional use-cases. Built on top of the Plotly JavaScript library (plotly.js), plotly enables Python users to create beautiful interactive web-based visualizations that can be displayed in Jupyter notebooks, saved to standalone HTML files, or served as part of pure Python-built web applications using Dash. However, Cufflinks connects Plotly with pandas to produce the interactive data visualizations.
+ 
+diff --git a/_posts/2020-10-05-Python-Crash-Course-Exercise.md b/_posts/2020-10-05-Python-Crash-Course-Exercise.md
+index 680962b..6c660ab 100644
+--- a/_posts/2020-10-05-Python-Crash-Course-Exercise.md
++++ b/_posts/2020-10-05-Python-Crash-Course-Exercise.md
+@@ -12,6 +12,7 @@ categories:
+ tags:
+   - python
+   - exercise
++excerpt: "My solutions to the first set of exercises from Jose Portilla's Python for Data Science bootcamp, from Python basics to the finance project."
+ ---
+ 
+ This week I will dedicate my time to solve all exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/). Today i will completing some exercise from Python Basic until Finance Project. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/1nkbR1Q2XYwigiQ0n8jUMi7NJlmmvB0CH/view?usp=sharing)
+diff --git a/_posts/2020-10-06-Python-Crash-Course-Exercise-2.md b/_posts/2020-10-06-Python-Crash-Course-Exercise-2.md
+index 13b1506..503d7e7 100644
+--- a/_posts/2020-10-06-Python-Crash-Course-Exercise-2.md
++++ b/_posts/2020-10-06-Python-Crash-Course-Exercise-2.md
+@@ -13,6 +13,7 @@ tags:
+   - numpy
+   - python
+   - exercise
++excerpt: "My solutions to the NumPy exercises from the Python for Data Science bootcamp."
+ ---
+ 
+ Today i will completing Numpy Exercise. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/12fAKS5q6pLe8wRtg5DyyWRW41Y6TEmD4/view?usp=sharing)
+diff --git a/_posts/2020-10-07-Python-Crash-Course-Exercise-3.md b/_posts/2020-10-07-Python-Crash-Course-Exercise-3.md
+index 7e27a55..3e33f90 100644
+--- a/_posts/2020-10-07-Python-Crash-Course-Exercise-3.md
++++ b/_posts/2020-10-07-Python-Crash-Course-Exercise-3.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "My solutions to the Pandas exercises on the Ecommerce Purchases dataset."
+ ---
+ 
+ Today i will completing Pandas Exercise using Ecommerce Purchase. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/1ehpuK3y8FTyCmqwgJ7jIv7zsT5vMCOj7/view?usp=sharing) and dataset [here](https://drive.google.com/file/d/1tBDm1wSiVvuS9H_rjtK4HpI5CWerCiaD/view?usp=sharing)
+diff --git a/_posts/2020-10-08-Python-Crash-Course-Exercise-4.md b/_posts/2020-10-08-Python-Crash-Course-Exercise-4.md
+index fd5f1cb..9570903 100644
+--- a/_posts/2020-10-08-Python-Crash-Course-Exercise-4.md
++++ b/_posts/2020-10-08-Python-Crash-Course-Exercise-4.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "My solutions to the Pandas exercises on the SF Salaries dataset."
+ ---
+ 
+ Today i will completing Pandas Exercise using SF Salaries. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/1NYKbH7Lo6sV21jbXn2Qs5ZQlqy2v3fha/view?usp=sharing) and dataset [here](https://drive.google.com/file/d/1LtynC1iXncAfuPLUCLDoZXoc_Js3rlqq/view?usp=sharing)
+diff --git a/_posts/2020-10-09-Python-Crash-Course-Exercise-5.md b/_posts/2020-10-09-Python-Crash-Course-Exercise-5.md
+index 1eac784..5f24ad6 100644
+--- a/_posts/2020-10-09-Python-Crash-Course-Exercise-5.md
++++ b/_posts/2020-10-09-Python-Crash-Course-Exercise-5.md
+@@ -13,6 +13,7 @@ tags:
+   - data visualization
+   - python
+   - exercise
++excerpt: "My solutions to the Matplotlib exercises from the Python for Data Science bootcamp."
+ ---
+ 
+ This day i will completing Matplotlib Exercise. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/1LJAoRsI-F1UbY1gjjnQo5jATBMjua_qO/view?usp=sharing)
+diff --git a/_posts/2020-10-10-Python-Crash-Course-Exercise-6.md b/_posts/2020-10-10-Python-Crash-Course-Exercise-6.md
+index 2edc541..5efe97f 100644
+--- a/_posts/2020-10-10-Python-Crash-Course-Exercise-6.md
++++ b/_posts/2020-10-10-Python-Crash-Course-Exercise-6.md
+@@ -13,6 +13,7 @@ tags:
+   - data visualization
+   - python
+   - exercise
++excerpt: "My solutions to the exercises on data visualization with Pandas."
+ ---
+ 
+ This day i will completing data visualization with Pandas Exercise. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/1C49lGuzr32JxnsSBQUihlesHekJt04vm/view?usp=sharing) and sample data [here](https://drive.google.com/file/d/1Mv0KmDBzzSA7xhxUL8kmBkF9wO12eJeZ/view?usp=sharing)
+diff --git a/_posts/2020-10-11-Data-Capstone-Exercise.md b/_posts/2020-10-11-Data-Capstone-Exercise.md
+index b88ff21..095b90e 100644
+--- a/_posts/2020-10-11-Data-Capstone-Exercise.md
++++ b/_posts/2020-10-11-Data-Capstone-Exercise.md
+@@ -11,6 +11,7 @@ categories:
+ tags:
+   - data science project
+   - python
++excerpt: "A capstone exercise analysing 911 call data from Kaggle with Pandas, Seaborn and Matplotlib."
+ ---
+ 
+ For this capstone project we will be analyzing some 911 call data from [Kaggle](https://www.kaggle.com/mchirico/montcoalert). The data contains the following fields:
+diff --git a/_posts/2020-10-12-Stocks-Finance-Exercise.md b/_posts/2020-10-12-Stocks-Finance-Exercise.md
+index 26b3694..719605b 100644
+--- a/_posts/2020-10-12-Stocks-Finance-Exercise.md
++++ b/_posts/2020-10-12-Stocks-Finance-Exercise.md
+@@ -12,6 +12,7 @@ tags:
+   - forecasting
+   - time series
+   - stock forecasting
++excerpt: "An exploratory analysis of stock prices as a practice project for Pandas and visualization skills, not financial advice."
+ ---
+ 
+ In this data project we will focus on exploratory data analysis of stock prices. Keep in mind, this project is just meant to practice your visualization and pandas skills, it is not meant to be a robust financial analysis or be taken as financial advice.
+diff --git a/_posts/2020-10-13-Handling-Missing-Value.md b/_posts/2020-10-13-Handling-Missing-Value.md
+index 13d93c7..b612b63 100644
+--- a/_posts/2020-10-13-Handling-Missing-Value.md
++++ b/_posts/2020-10-13-Handling-Missing-Value.md
+@@ -15,6 +15,7 @@ tags:
+   - python
+   - feature engineering
+   - missing values
++excerpt: "How to handle missing values: the types of missingness, when to impute or remove, and imputing with KNN or random forests."
+ ---
+ 
+ Missing value in your data is pretty common in real life. In fact, the chance that at least one data point is missing increases as the data set size increases. Missing data can occur any number of ways, some of which include the following.
+diff --git a/_posts/2020-10-14-Feature-Scaling.md b/_posts/2020-10-14-Feature-Scaling.md
+index f09ab2e..8bf7bd1 100644
+--- a/_posts/2020-10-14-Feature-Scaling.md
++++ b/_posts/2020-10-14-Feature-Scaling.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - feature engineering
+   - feature scaling
++excerpt: "Why features need scaling, and how the Min-Max, Standard, MaxAbs and Robust scalers compare."
+ ---
+ Numerical data is already digestible by machine learning or mathematical formula. But it doesn't mean that is no longer need feature engineering or preprocessing. If there is a vast difference in the range say few ranging in thousands and few ranging in the tens, and it makes the underlying assumption that higher ranging numbers have superiority of some sort. So these more significant number starts playing a more decisive role while training the model. The machine learning algorithm works on numbers and does not know what that number represents. A weight of 10 grams and a price of 10 dollars represents completely two different things, which doesn't make any sense for human.
+ 
+diff --git a/_posts/2020-10-15-Numerical-Transformer.md b/_posts/2020-10-15-Numerical-Transformer.md
+index 269f059..020f86e 100644
+--- a/_posts/2020-10-15-Numerical-Transformer.md
++++ b/_posts/2020-10-15-Numerical-Transformer.md
+@@ -13,6 +13,7 @@ tags:
+   - data preprocessing
+   - python
+   - feature engineering
++excerpt: "Transforming the distribution of your data with power, quantile and custom functions in NumPy."
+ ---
+ 
+ After rescaling or normalize the data, there is another way to change the distribution of the data by transformation. There are 3 different ways to transform the data by using Power function, Quartile function, and custom function with Numpy.
+diff --git a/_posts/2020-10-20-Word-Vector.md b/_posts/2020-10-20-Word-Vector.md
+index 6952348..f088096 100644
+--- a/_posts/2020-10-20-Word-Vector.md
++++ b/_posts/2020-10-20-Word-Vector.md
+@@ -11,6 +11,7 @@ tags:
+   - data preprocessing
+   - python
+   - word embeddings
++excerpt: "How to turn text into numbers for machine learning: bag of words, n-grams and TF-IDF, and the limits of each."
+ ---
+ 
+ Machine learning can't process non-numeric value. Then how to process image or text data ? Before you train your image or text data, you need to transform the data into numeric value first. This is called feature extraction or feature encoding. In this post, i will focus it on text data first. One way to digitize data is what most machine learning enthusiast called **Bag of words**. The bag-of-words model is a way of representing text data when modeling text with machine learning algorithms. The bag-of-words model is simple to understand and implement and has seen great success in problems such as language modeling and document classification.
+diff --git a/_posts/2020-10-26-Categorical-Encoding.md b/_posts/2020-10-26-Categorical-Encoding.md
+index a81f055..6165c5f 100644
+--- a/_posts/2020-10-26-Categorical-Encoding.md
++++ b/_posts/2020-10-26-Categorical-Encoding.md
+@@ -15,6 +15,7 @@ tags:
+   - python
+   - feature engineering
+   - categorical encoding
++excerpt: "Turning categorical values into numbers for ML models, with label and one-hot encoding in Python."
+ ---
+ 
+ Practically, in real dataset, the dataset contain categorical value. So what is the difference between casual string value and categorical value ? Well, sometimes categorical value contain numerical value. Also, categorical value is limited to some numbers, not continuous. Many machine learning algorithms can support categorical values without further manipulation but there are many more algorithms that do not. This means that categorical data must be encoded to numbers before we can use it to fit and evaluate a model. There are many ways to encode categorical variables for modeling, although the three most common are as follows:
+diff --git a/_posts/2020-10-27-Feature-Selection.md b/_posts/2020-10-27-Feature-Selection.md
+index 92c707f..2f33963 100644
+--- a/_posts/2020-10-27-Feature-Selection.md
++++ b/_posts/2020-10-27-Feature-Selection.md
+@@ -15,6 +15,7 @@ tags:
+   - python
+   - feature engineering
+   - feature selection
++excerpt: "Why fewer, better features give better models, and filter methods such as missing value ratio, variance threshold and correlation."
+ ---
+ 
+ Most data nowadays is huge and massive. Dataset often comes with many irrelevant features that do not contribute much to the accuracy of your predictive model. Imagine a music with too many instrument. Mostly, if the music is not planned properly, you wont enjoy listen to it right ? Just too noisy. Similarly, even the datasets encounter noise and its crucial to remove them for better model optimization. That’s where **feature selection** comes in action. Theoretically, **feature selection**
+diff --git a/_posts/2020-11-14-Linear-Regression-Exercise.md b/_posts/2020-11-14-Linear-Regression-Exercise.md
+index d976673..16301bf 100644
+--- a/_posts/2020-11-14-Linear-Regression-Exercise.md
++++ b/_posts/2020-11-14-Linear-Regression-Exercise.md
+@@ -11,6 +11,7 @@ tags:
+   - regression
+   - machine learning
+   - linear regression
++excerpt: "My solutions to the Linear Regression exercise from the Python for Data Science bootcamp."
+ ---
+ 
+ This week I will dedicate my time to solve all exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).
+diff --git a/_posts/2020-11-14-Linear-Regression.md b/_posts/2020-11-14-Linear-Regression.md
+index 402bd28..c4e1cae 100644
+--- a/_posts/2020-11-14-Linear-Regression.md
++++ b/_posts/2020-11-14-Linear-Regression.md
+@@ -11,6 +11,7 @@ tags:
+   - regression
+   - machine learning
+   - linear regression
++excerpt: "A simple explanation of linear regression and how it models the link between input variables and a continuous output."
+ ---
+ 
+ Linear regression is useful for finding relationship between two continuous variables. Linear regression is a **linear model**, a model that creates a linear relationship between the input variables $x$ and the single output variable $y$. More specifically, that y can be calculated from a linear combination of the input variables $x$. Different techniques can be used to prepare or train the linear regression equation from data, the most common of which is called **Ordinary Least Squares**. 
+diff --git a/_posts/2020-11-16-EDA-Regression-on-Insurance.md b/_posts/2020-11-16-EDA-Regression-on-Insurance.md
+index 34fa4a9..9085ed6 100644
+--- a/_posts/2020-11-16-EDA-Regression-on-Insurance.md
++++ b/_posts/2020-11-16-EDA-Regression-on-Insurance.md
+@@ -13,6 +13,7 @@ tags:
+   - regression
+   - machine learning
+   - eda
++excerpt: "Exploratory data analysis and regression on Kaggle insurance data, to see what drives medical charges."
+ ---
+ 
+ Today, i will try Exploratory Data Analysis and regression with insurance data from Kaggle. Let's take a look
+diff --git a/_posts/2020-11-16-Logistic-Regression-Exercise.md b/_posts/2020-11-16-Logistic-Regression-Exercise.md
+index 61a3f8b..acdf2b5 100644
+--- a/_posts/2020-11-16-Logistic-Regression-Exercise.md
++++ b/_posts/2020-11-16-Logistic-Regression-Exercise.md
+@@ -13,6 +13,7 @@ tags:
+   - classification
+   - machine learning
+   - logistic regression
++excerpt: "My solutions to the Logistic Regression exercise from the Python for Data Science bootcamp."
+ ---
+ 
+ Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).
+diff --git a/_posts/2020-11-16-Logistic-Regression.md b/_posts/2020-11-16-Logistic-Regression.md
+index e946909..3c03085 100644
+--- a/_posts/2020-11-16-Logistic-Regression.md
++++ b/_posts/2020-11-16-Logistic-Regression.md
+@@ -12,6 +12,7 @@ tags:
+   - classification
+   - machine learning
+   - logistic regression
++excerpt: "How logistic regression classifies observations into discrete classes, with a Python example."
+ ---
+ 
+ Logistic regression is a classification algorithm used to assign observations to a discrete set of classes. It is a statistical machine learning algorithm that classifies the data by the outcome of variables on extreme ends and tries makes a logarithmic line that distinguishes between them. Logistic regression is named for the function used at the core of the method, **the logistic function** or **Sigmoid Function**.
+diff --git a/_posts/2020-11-17-K-Nearest-Neighbour-Exercise.md b/_posts/2020-11-17-K-Nearest-Neighbour-Exercise.md
+index 4d7ca95..544c0d5 100644
+--- a/_posts/2020-11-17-K-Nearest-Neighbour-Exercise.md
++++ b/_posts/2020-11-17-K-Nearest-Neighbour-Exercise.md
+@@ -12,6 +12,7 @@ tags:
+   - classification
+   - machine learning
+   - knn
++excerpt: "My solutions to the K Nearest Neighbour exercise from the Python for Data Science bootcamp."
+ ---
+ 
+ Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).
+diff --git a/_posts/2020-11-17-K-Nearest-Neighbour.md b/_posts/2020-11-17-K-Nearest-Neighbour.md
+index c0e6c12..3be8b44 100644
+--- a/_posts/2020-11-17-K-Nearest-Neighbour.md
++++ b/_posts/2020-11-17-K-Nearest-Neighbour.md
+@@ -12,6 +12,7 @@ tags:
+   - classification
+   - machine learning
+   - knn
++excerpt: "How K Nearest Neighbour predicts by looking at the k closest training examples, and how to choose k."
+ ---
+ 
+ K Nearest Neighbour (KNN) works by choosing the best $k$ of neighbour. Neighbour by definition is a person living near or next door to the speaker or person referred to. In this context, the neighbour is the data. Predictions in KNN are made with a new instance $x$ by searching through the entire training set for the $k$ most similar instances (the neighbors) and summarizing the output variable for those $k$ instances. For regression this might be the **mean** output variable, in classification this might be the **mode** (or most common) class value.
+diff --git a/_posts/2020-11-18-Categorical-Encoding-2.md b/_posts/2020-11-18-Categorical-Encoding-2.md
+index bc674fb..763bdb1 100644
+--- a/_posts/2020-11-18-Categorical-Encoding-2.md
++++ b/_posts/2020-11-18-Categorical-Encoding-2.md
+@@ -14,6 +14,7 @@ tags:
+   - python
+   - feature engineering
+   - categorical encoding
++excerpt: "A shared reference on label encoding in Python, from Great Learning."
+ ---
+ 
+ Another reference and shared post from https://www.mygreatlearning.com/blog/label-encoding-in-python/
+diff --git a/_posts/2020-11-18-Decision-Tree-and-Random-Forest-Exercise.md b/_posts/2020-11-18-Decision-Tree-and-Random-Forest-Exercise.md
+index 86129a1..555f3eb 100644
+--- a/_posts/2020-11-18-Decision-Tree-and-Random-Forest-Exercise.md
++++ b/_posts/2020-11-18-Decision-Tree-and-Random-Forest-Exercise.md
+@@ -12,6 +12,7 @@ tags:
+   - classification
+   - machine learning
+   - tree models
++excerpt: "My solutions to the Decision Tree and Random Forest exercise from the Python for Data Science bootcamp."
+ ---
+ 
+ Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).
+diff --git a/_posts/2020-11-18-Decision-Tree.md b/_posts/2020-11-18-Decision-Tree.md
+index 0b7b3f7..04a277a 100644
+--- a/_posts/2020-11-18-Decision-Tree.md
++++ b/_posts/2020-11-18-Decision-Tree.md
+@@ -12,6 +12,7 @@ tags:
+   - classification
+   - machine learning
+   - tree models
++excerpt: "How decision trees work, why they are easy to interpret, and how to train one in Python."
+ ---
+ 
+ Decision trees are very popular machine learning algorithm. They are popular because a variety of reasons, being their interpretability probably their most important advantage. They can be trained very fast and are easy to understand, which opens their possibilities to frontiers far beyond scientific walls. Nowadays, Decision Tree are very popular in business environments and their usage is also expanding to civil areas, where some applications are raising big concerns.
+diff --git a/_posts/2020-11-18-Random-Forest.md b/_posts/2020-11-18-Random-Forest.md
+index 26dc0c8..a3bba2d 100644
+--- a/_posts/2020-11-18-Random-Forest.md
++++ b/_posts/2020-11-18-Random-Forest.md
+@@ -11,6 +11,7 @@ tags:
+   - classification
+   - machine learning
+   - tree models
++excerpt: "How random forests build on bagging by combining many decision trees on random subsets of the data and features."
+ ---
+ 
+ Bagging is an ensemble algorithm that fits multiple models on different subsets of a training dataset, then combines the predictions from all models. Random forest is an extension of bagging that also randomly selects subsets of features used in each data sample. Both bagging and random forests have proven effective on a wide range of different predictive modeling problems.
+diff --git a/_posts/2020-11-19-Support-Vector-Machine-Exercise.md b/_posts/2020-11-19-Support-Vector-Machine-Exercise.md
+index 929f269..571a5cb 100644
+--- a/_posts/2020-11-19-Support-Vector-Machine-Exercise.md
++++ b/_posts/2020-11-19-Support-Vector-Machine-Exercise.md
+@@ -12,6 +12,7 @@ tags:
+   - classification
+   - machine learning
+   - svm
++excerpt: "My solutions to the Support Vector Machine exercise from the Python for Data Science bootcamp."
+ ---
+ 
+ Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).
+diff --git a/_posts/2020-11-19-Support-Vector-Machine.md b/_posts/2020-11-19-Support-Vector-Machine.md
+index 8f2f557..5a3478c 100644
+--- a/_posts/2020-11-19-Support-Vector-Machine.md
++++ b/_posts/2020-11-19-Support-Vector-Machine.md
+@@ -11,6 +11,7 @@ tags:
+   - classification
+   - machine learning
+   - svm
++excerpt: "How support vector machines separate classes with a margin, and how kernels handle non-linear boundaries."
+ ---
+ 
+ The support vector machine is a generalization of a classifier called **maximal margin classifier**. The maximal margin classifier is simple, but it cannot be applied to the majority of datasets, since the classes must be separated by a linear boundary. That is why the **support vector classifier** was introduced as an extension of the maximal margin classifier, which can be applied in a broader range of cases. Finally, **support vector machine** is simply a further extension of the support vector classifier to accommodate non-linear class boundaries.
+diff --git a/_posts/2020-11-20-K-Means-Exercise.md b/_posts/2020-11-20-K-Means-Exercise.md
+index 35d88a3..ecac2b9 100644
+--- a/_posts/2020-11-20-K-Means-Exercise.md
++++ b/_posts/2020-11-20-K-Means-Exercise.md
+@@ -12,6 +12,7 @@ tags:
+   - clustering
+   - unsupervised learning
+   - k-means
++excerpt: "My solutions to the K-Means exercise from the Python for Data Science bootcamp."
+ ---
+ 
+ Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).
+diff --git a/_posts/2020-11-20-K-Means.md b/_posts/2020-11-20-K-Means.md
+index 1660454..73b4299 100644
+--- a/_posts/2020-11-20-K-Means.md
++++ b/_posts/2020-11-20-K-Means.md
+@@ -11,6 +11,7 @@ tags:
+   - clustering
+   - unsupervised learning
+   - k-means
++excerpt: "How K-Means groups similar observations into clusters without labels, with a Python example."
+ ---
+ 
+ **Clustering** is a technique widely used to find groups of observations (**clusters**) that share similar characteristics. This process is not driven by a specific purpose, which means you don’t have to specifically tell your algorithm how to group those observations since it does it on its own. The result is that observations or data points in the same group are more similar between them than other observations in another group. The goal is to obtain data points in the same group as similar as possible, and data points in different groups as dissimilar as possible.
+diff --git a/_posts/2020-11-21-Dimensionality-Reduction.md b/_posts/2020-11-21-Dimensionality-Reduction.md
+index d9f4326..862e217 100644
+--- a/_posts/2020-11-21-Dimensionality-Reduction.md
++++ b/_posts/2020-11-21-Dimensionality-Reduction.md
+@@ -11,6 +11,7 @@ tags:
+   - clustering
+   - unsupervised learning
+   - dimensionality reduction
++excerpt: "Why too many input variables hurt a model, and how LDA, PCA and Kernel PCA reduce dimensions."
+ ---
+ 
+ The performance of machine learning algorithms can degrade with too many input variables. Having a large number of dimensions in the feature space can mean that the volume of that space is very large, and in turn, the points that we have in that space (rows of data) often represent a small and non-representative sample. This can dramatically impact the performance of machine learning algorithms fit on data with many input features, generally referred to as the **curse of dimensionality**. This reduces the number of dimensions of the feature space, hence the name **dimensionality reduction**.
+diff --git a/_posts/2020-11-25-Movie-Recommender-System-Analysis.md b/_posts/2020-11-25-Movie-Recommender-System-Analysis.md
+index 75afc0b..04ace10 100644
+--- a/_posts/2020-11-25-Movie-Recommender-System-Analysis.md
++++ b/_posts/2020-11-25-Movie-Recommender-System-Analysis.md
+@@ -11,6 +11,7 @@ tags:
+   - data science project
+   - python
+   - recommender system
++excerpt: "Building a basic movie recommender system with Python and Pandas."
+ ---
+ 
+ Welcome to the code notebook for Recommender Systems with Python. In this lecture we will develop basic recommendation systems using Python and pandas. There is another notebook: *Advanced Recommender Systems with Python*. That notebook goes into more detail with the same data set.
+diff --git a/_posts/2020-11-27-NLP-Project.md b/_posts/2020-11-27-NLP-Project.md
+index 55f7b24..2c6e647 100644
+--- a/_posts/2020-11-27-NLP-Project.md
++++ b/_posts/2020-11-27-NLP-Project.md
+@@ -11,6 +11,7 @@ categories:
+ tags:
+   - nlp
+   - python
++excerpt: "An NLP project that classifies Yelp reviews as 1 or 5 stars from their text, using scikit-learn pipelines."
+ ---
+ 
+ Welcome to the NLP Project for this section of the course. In this NLP project you will be attempting to classify Yelp Reviews into 1 star or 5 star categories based off the text content in the reviews. This will be a simpler procedure than the lecture, since we will utilize the pipeline methods for more complex tasks.
+diff --git a/_posts/2020-11-27-Natural-Language-Processing-with-NLTK.md b/_posts/2020-11-27-Natural-Language-Processing-with-NLTK.md
+index 442a896..84b1962 100644
+--- a/_posts/2020-11-27-Natural-Language-Processing-with-NLTK.md
++++ b/_posts/2020-11-27-Natural-Language-Processing-with-NLTK.md
+@@ -11,6 +11,7 @@ categories:
+ tags:
+   - nlp
+   - python
++excerpt: "A first look at natural language processing with NLTK, from messy text to text classification."
+ ---
+ 
+ **Natural Language Processing** (NLP)  is broadly defined as the automatic manipulation of natural language, like speech and text. Natural language is primarily hard because it is messy. Yet human can easily understand each other most of the time. Document/Text classification is one of the important and typical task in supervised machine learning. Assigning categories to documents, which can be a anything which based from text data.
+diff --git a/_posts/2020-12-09-Introduction-Spark.md b/_posts/2020-12-09-Introduction-Spark.md
+index 1a759bf..d68e1c0 100644
+--- a/_posts/2020-12-09-Introduction-Spark.md
++++ b/_posts/2020-12-09-Introduction-Spark.md
+@@ -12,6 +12,7 @@ header:
+ tags:
+   - data engineering
+   - apache spark
++excerpt: "An introduction to Spark with PySpark: RDDs, DataFrames and reference code for the big data section of the course."
+ ---
+ Let's learn how to use Spark with Python by using the pyspark library! Make sure to view the video lecture explaining Spark and RDDs before continuing on with this code.
+ 
+diff --git a/_posts/2020-12-11-Introduction-Neural-Network.md b/_posts/2020-12-11-Introduction-Neural-Network.md
+index feb3f9f..40d8983 100644
+--- a/_posts/2020-12-11-Introduction-Neural-Network.md
++++ b/_posts/2020-12-11-Introduction-Neural-Network.md
+@@ -12,6 +12,7 @@ header:
+ tags:
+   - deep learning
+   - neural network
++excerpt: "What artificial neural networks are and how they learn: neurons, dense layers, the loss function and the optimizer."
+ ---
+ 
+ Artificial Neural Network (ANN) is a computational model that is inspired by the way biological neural networks in the human brain process information. Artificial Neural Networks have generated a lot of excitement in Machine Learning research and industry, thanks to many breakthrough results in speech recognition, computer vision and text processing. 
+diff --git a/_posts/2020-12-11-MNIST-with-Multi-Layer-Perceptron.md b/_posts/2020-12-11-MNIST-with-Multi-Layer-Perceptron.md
+index fa5bd61..7106a76 100644
+--- a/_posts/2020-12-11-MNIST-with-Multi-Layer-Perceptron.md
++++ b/_posts/2020-12-11-MNIST-with-Multi-Layer-Perceptron.md
+@@ -8,6 +8,7 @@ categories:
+ tags:
+   - deep learning
+   - neural network
++excerpt: "Building a multilayer perceptron with TensorFlow to classify handwritten digits from the MNIST dataset."
+ ---
+ In this postwe will build out a Multi Layer Perceptron model to try to classify hand written digits using TensorFlow (a very famous example).
+ 
+diff --git a/_posts/2020-12-11-Tensorflow-basic.md b/_posts/2020-12-11-Tensorflow-basic.md
+index d0c048d..539246e 100644
+--- a/_posts/2020-12-11-Tensorflow-basic.md
++++ b/_posts/2020-12-11-Tensorflow-basic.md
+@@ -10,6 +10,7 @@ header:
+ tags:
+   - deep learning
+   - neural network
++excerpt: "Setting up the libraries for the neural network example, continuing from the introduction post."
+ ---
+ You can import the library:
+ 
+diff --git a/_posts/2021-03-01-Principal-Component-Analysis.md b/_posts/2021-03-01-Principal-Component-Analysis.md
+index 4f8a325..b96f23d 100644
+--- a/_posts/2021-03-01-Principal-Component-Analysis.md
++++ b/_posts/2021-03-01-Principal-Component-Analysis.md
+@@ -9,6 +9,7 @@ tags:
+   - unsupervised learning
+   - machine learning
+   - dimensionality reduction
++excerpt: "A refresher on Principal Component Analysis: what principal components are and how PCA changes the basis of your data."
+ ---
+ 
+ Hello guys, it's been 3 months since my last post in Machine Learning. I'll admit that I am a little bit rusty nowadays. Because of my interviews in some company last week, I am trying to dig up again a lot of things about Principal Component Analysis (PCA). So what is PCA? PCA is the process of computing the principal components (Which is mostly Data Features) and using them to perform a change in the basis of the data (or you can say the dimension of the data). 
+diff --git a/_posts/2021-03-02-Automated-EDA-Library-For-Python.md b/_posts/2021-03-02-Automated-EDA-Library-For-Python.md
+index 3f07f42..4395058 100644
+--- a/_posts/2021-03-02-Automated-EDA-Library-For-Python.md
++++ b/_posts/2021-03-02-Automated-EDA-Library-For-Python.md
+@@ -10,6 +10,7 @@ header:
+ tags:
+   - python
+   - eda
++excerpt: "Automated EDA with Pandas Profiling, and how it compares to exploring a dataset by hand."
+ ---
+ 
+ After I reviewed my knowledge of exploratory data analysis (EDA) [here](https://www.kaggle.com/pmarcelino/comprehensive-data-exploration-with-python), I am wondering if there is some way or a new way to understand your dataset more easily. Luckily, I stumbled on this [site](https://github.com/mstaniak/autoEDA-resources). 
+diff --git a/_posts/2021-03-03-Python-Data-Visualization-Guide.md b/_posts/2021-03-03-Python-Data-Visualization-Guide.md
+index a0cf49e..26e2a40 100644
+--- a/_posts/2021-03-03-Python-Data-Visualization-Guide.md
++++ b/_posts/2021-03-03-Python-Data-Visualization-Guide.md
+@@ -12,6 +12,7 @@ header:
+ tags:
+   - data visualization
+   - python
++excerpt: "How to make charts that communicate: time series, category comparisons, trends in qualitative data and highlighting one point."
+ ---
+ Creating a visualization may not as easier as it looks. Some of the visualizations may look cool but not interpret what they mean. Imagine after a hard and long time working on some projects. Next days, you need to present your project to your executives or your boss. You thought "Ah it's fine, my visualization is cool and eye-catching".  On judgement day, all your optimism while naive thought was wrong. Your boss doesn't get any point and don't understand what you are presenting.  Then you are thinking, what should i do to make them understand what i am presenting.
+ 
+diff --git a/_posts/2021-03-04-Handling-Imbalance-Data.md b/_posts/2021-03-04-Handling-Imbalance-Data.md
+index c6df4bf..9a44a3a 100644
+--- a/_posts/2021-03-04-Handling-Imbalance-Data.md
++++ b/_posts/2021-03-04-Handling-Imbalance-Data.md
+@@ -12,6 +12,7 @@ header:
+ tags:
+   - tips
+   - imbalanced data
++excerpt: "What to do when one class dominates your dataset: better metrics, resampling, cross-validation and ensembling."
+ ---
+ 
+ Data imbalance usually reflects an unequal distribution of classes within a dataset. In class imbalance, one trains on a dataset that contains a large number of instances of one type, for example, malicious files, and only a few instances of other types, for example, clean files. The most common example, in a credit card fraud detection dataset, most of the credit card transactions are not fraud and very few classes are fraud transactions. This leaves us with something like a 99:1 ratio between the fraud and non-fraud classes. 
+diff --git a/_posts/2022-03-21-BBC-Recommendation-System.md b/_posts/2022-03-21-BBC-Recommendation-System.md
+index 696f4a4..541bf77 100644
+--- a/_posts/2022-03-21-BBC-Recommendation-System.md
++++ b/_posts/2022-03-21-BBC-Recommendation-System.md
+@@ -11,6 +11,7 @@ tags:
+   - data science project
+   - python
+   - recommender system
++excerpt: "A prototype content-based recommender for BBC articles, using text features to suggest similar stories."
+ ---
+ ## Introduction
+ 
+diff --git a/_posts/2022-10-28-Web-Scraping-With-BeautifulSoup4.md b/_posts/2022-10-28-Web-Scraping-With-BeautifulSoup4.md
+index 04203c3..a61fdea 100644
+--- a/_posts/2022-10-28-Web-Scraping-With-BeautifulSoup4.md
++++ b/_posts/2022-10-28-Web-Scraping-With-BeautifulSoup4.md
+@@ -8,6 +8,7 @@ categories:
+ tags:
+   - web scraping
+   - python
++excerpt: "How to scrape a website with Python and BeautifulSoup4, using a practice bookstore as the example."
+ ---
+ The surge of available data we can find on the internet is insane. With this surge, data analytics has become a hugely important part of the way organizations are run. And while data has many sources, its biggest repository is on the internet. As the fields of big data analytics, artificial intelligence and machine learning grow, everyone needs data analysts who can scrape the web in the most eloquent ways.
+ 
+diff --git a/_posts/2022-11-02-Python-311.md b/_posts/2022-11-02-Python-311.md
+index b4fe86b..5b46875 100644
+--- a/_posts/2022-11-02-Python-311.md
++++ b/_posts/2022-11-02-Python-311.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - python
+   - python 3.11
++excerpt: "What is new in Python 3.11, released 24 October 2022: speed, clearer error messages and CPython optimizations."
+ ---
+ 
+ The latest version of Python has been released on 24th October 2022 last week. The [3.11 changelog](https://docs.python.org/3.11/whatsnew/changelog.html#changelog) consist of a lot of bug fixes, improvements, and additional features. In summary, these are the changes.
+diff --git a/_posts/2022-11-05-LeTAD1.md b/_posts/2022-11-05-LeTAD1.md
+index 85a609f..bd27e90 100644
+--- a/_posts/2022-11-05-LeTAD1.md
++++ b/_posts/2022-11-05-LeTAD1.md
+@@ -11,6 +11,7 @@ tags:
+   - dota 2
+   - letad
+   - gaming
++excerpt: "LeTAD #1: the story of how I started playing Dota 2 and why I want to write about it."
+ ---
+ 
+ It's been a long time since I wanted to make content about Dota. I like to do random analyses about Dota sometimes. I hope in this series of posts I can share anything that I found interesting about this game. I am going to name this series "Let's talk about Dota" (LeTAD). In this first post, I wanted to share about my journey with me and this game.
+diff --git a/_posts/2022-11-11-LeTAD2.md b/_posts/2022-11-11-LeTAD2.md
+index 53fcb87..bee534c 100644
+--- a/_posts/2022-11-11-LeTAD2.md
++++ b/_posts/2022-11-11-LeTAD2.md
+@@ -11,6 +11,7 @@ tags:
+   - dota 2
+   - letad
+   - gaming
++excerpt: "LeTAD #2: my personal Dota 2 settings and the reasons behind them."
+ ---
+ 
+ So for the second post, I am going to show you what is the configuration of my personal Dota2 settings. It is going to be a little bit of a long explanation because I personally still set this up until now. In this post, I might skip some details about the reason why I choose some specific settings.
+diff --git a/_posts/2022-11-16-Pandas-Exercise-1.md b/_posts/2022-11-16-Pandas-Exercise-1.md
+index a65c239..6fe153d 100644
+--- a/_posts/2022-11-16-Pandas-Exercise-1.md
++++ b/_posts/2022-11-16-Pandas-Exercise-1.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 1: loading a dataset and getting to know your data."
+ ---
+ 
+ So in this exercise is we are going to use dataset from the internet to make it easier. You could download the exercise from [here](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip). I just bored and keep trying to grind myself at least the basic. My suggestion is that you learn a topic in a tutorial, video or documentation and then do the first exercises. Learn one more topic and do more exercises. Never ever you try to check the solutions at all. Suggestions and collaborations are more than welcome. In this case I only show the answer and the result. For the last part I will only show the question because it might be more challenging.
+diff --git a/_posts/2022-11-17-Pandas-Exercise-2.md b/_posts/2022-11-17-Pandas-Exercise-2.md
+index 413cfba..cbb2fb6 100644
+--- a/_posts/2022-11-17-Pandas-Exercise-2.md
++++ b/_posts/2022-11-17-Pandas-Exercise-2.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 2: filtering and sorting data."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).
+diff --git a/_posts/2022-11-17-Pandas-Exercise-3.md b/_posts/2022-11-17-Pandas-Exercise-3.md
+index b893c98..fa5e871 100644
+--- a/_posts/2022-11-17-Pandas-Exercise-3.md
++++ b/_posts/2022-11-17-Pandas-Exercise-3.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 3: grouping and aggregating data."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).
+diff --git a/_posts/2022-11-18-Pandas-Exercise-4.md b/_posts/2022-11-18-Pandas-Exercise-4.md
+index 1e530f6..76dc577 100644
+--- a/_posts/2022-11-18-Pandas-Exercise-4.md
++++ b/_posts/2022-11-18-Pandas-Exercise-4.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 4: using apply to transform data."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).
+diff --git a/_posts/2022-11-18-Pandas-Exercise-5.md b/_posts/2022-11-18-Pandas-Exercise-5.md
+index 46f1dd9..c1aebdb 100644
+--- a/_posts/2022-11-18-Pandas-Exercise-5.md
++++ b/_posts/2022-11-18-Pandas-Exercise-5.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 5: merging and joining DataFrames."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).
+diff --git a/_posts/2022-11-18-Pandas-Exercise-6.md b/_posts/2022-11-18-Pandas-Exercise-6.md
+index 0378fd1..d485b68 100644
+--- a/_posts/2022-11-18-Pandas-Exercise-6.md
++++ b/_posts/2022-11-18-Pandas-Exercise-6.md
+@@ -12,6 +12,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 6: descriptive statistics."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).
+diff --git a/_posts/2022-11-19-LeTAD3.md b/_posts/2022-11-19-LeTAD3.md
+index 2db1892..3311ec8 100644
+--- a/_posts/2022-11-19-LeTAD3.md
++++ b/_posts/2022-11-19-LeTAD3.md
+@@ -11,6 +11,7 @@ tags:
+   - dota 2
+   - letad
+   - gaming
++excerpt: "LeTAD #3: congratulations to Tundra Esports on winning The International 11, and what to expect from the next DPC season."
+ ---
+ 
+ Well now let's talk about the next season DPC and the drama all around it. Of course, a lot of things happening so to start with congratulations to Tundra Esports after winning The International 11 very convincingly. I hope they are not kicked AUI_2000. Now after The International, let's talk about the next season and what is the rumour around DPC.
+diff --git a/_posts/2022-11-19-Pandas-Exercise-7.md b/_posts/2022-11-19-Pandas-Exercise-7.md
+index 1dd102f..6634058 100644
+--- a/_posts/2022-11-19-Pandas-Exercise-7.md
++++ b/_posts/2022-11-19-Pandas-Exercise-7.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Pandas exercise 7: basic visualization with Matplotlib."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip). This one is interesting because it covers the basic exercise of visualization in Matplotlib.
+diff --git a/_posts/2022-11-23-Pandas-Alternatives-Modin.md b/_posts/2022-11-23-Pandas-Alternatives-Modin.md
+index 93e44ec..7749ecf 100644
+--- a/_posts/2022-11-23-Pandas-Alternatives-Modin.md
++++ b/_posts/2022-11-23-Pandas-Alternatives-Modin.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - tips
+   - performance
++excerpt: "Modin as a drop-in way to speed up Pandas on large datasets that hit memory or speed limits."
+ ---
+ 
+ Pandas library has became the "one must installed" library for data manipulation in python and is widely used by data scientist and analyst. Pandas provide an easier way to do preprocessing and analysis on our data. However, there are times when the dataset is too large and `Pandas` may run into memory errors. The primary reason for the slowdown is pandas can’t run the program parallelly, and it only uses one CPU core for running the program. We have to shift to distributed computing platforms like Spark for working on large data.
+diff --git a/_posts/2022-11-23-Pandas-Exercise-7-bonus.md b/_posts/2022-11-23-Pandas-Exercise-7-bonus.md
+index c153829..4a6cafc 100644
+--- a/_posts/2022-11-23-Pandas-Exercise-7-bonus.md
++++ b/_posts/2022-11-23-Pandas-Exercise-7-bonus.md
+@@ -13,6 +13,7 @@ tags:
+   - pandas
+   - python
+   - exercise
++excerpt: "Bonus Pandas exercise 7: more visualization practice with Matplotlib."
+ ---
+ 
+ The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip). This one is interesting because it covers the basic exercise of visualization in Matplotlib.
+diff --git a/_posts/2022-11-28-How-To-Get-Your-Personal-Dota2-Data.md b/_posts/2022-11-28-How-To-Get-Your-Personal-Dota2-Data.md
+index 66987c0..ea44dc9 100644
+--- a/_posts/2022-11-28-How-To-Get-Your-Personal-Dota2-Data.md
++++ b/_posts/2022-11-28-How-To-Get-Your-Personal-Dota2-Data.md
+@@ -9,6 +9,7 @@ categories:
+ tags:
+   - dota 2
+   - dota api
++excerpt: "How to pull your own Dota 2 match data with the free OpenDota API, as a start for analysing your games."
+ ---
+ 
+ This is going to be a short post. This is really interesting for me personally. As a Data Scientist and avid Dota 2 player, what could be better than doing data analysis on Dota 2 matches? In this post, I used the API from [opendota.com](https://www.opendota.com/api-keys). This API is free to use at least for your personal Dota 2 data which I assume is not that much and not exceeding the free tier limits. For the data cleaning and data collection, I will use `Pandas` and `requests`.
+diff --git a/_posts/2022-12-27-Chat-GPT.md b/_posts/2022-12-27-Chat-GPT.md
+index 88318fc..602e71e 100644
+--- a/_posts/2022-12-27-Chat-GPT.md
++++ b/_posts/2022-12-27-Chat-GPT.md
+@@ -8,6 +8,7 @@ categories:
+ tags:
+   - ai
+   - llm
++excerpt: "A plain explanation of GPT, OpenAI's language model, what it can do and where it came from."
+ ---
+ GPT (Generative Pre-training Transformer) is a type of artificial intelligence model developed by OpenAI that can be used for tasks such as language translation, summarization, and text generation. It is a general-purpose model that can be fine-tuned for specific tasks using large amounts of labeled data.
+ 
+diff --git a/_posts/2023-08-21-Farewell-Netherlands.md b/_posts/2023-08-21-Farewell-Netherlands.md
+index e8c8cce..b76b843 100644
+--- a/_posts/2023-08-21-Farewell-Netherlands.md
++++ b/_posts/2023-08-21-Farewell-Netherlands.md
+@@ -8,6 +8,7 @@ categories:
+ tags:
+   - journal
+   - life abroad
++excerpt: "A farewell to the Netherlands as my permit ends, looking back on the time I spent there."
+ ---
+ It's been a while I created a blog post. Apparently my last post was almost 8 months ago. But now I created a farewell post to The Netherlands because I am going to leave (or already leave when this post is published) because my permit has been expired (or soon enough). As I stand at the crossroads of departure, my heart swells with a mixture of gratitude, nostalgia, and a touch of melancholy. I'll try to summarize my journey as much as detailed possible because it started 2 years ago so please pardon I am missing some details.
+ 
+diff --git a/_posts/2023-12-29-2nd-Year-Netherlands.md b/_posts/2023-12-29-2nd-Year-Netherlands.md
+index b3906dd..4a238e8 100644
+--- a/_posts/2023-12-29-2nd-Year-Netherlands.md
++++ b/_posts/2023-12-29-2nd-Year-Netherlands.md
+@@ -8,6 +8,7 @@ categories:
+ tags:
+   - journal
+   - life abroad
++excerpt: "My second year in the Netherlands: final theses, the job hunt and a new job that left little time for blogging."
+ ---
+ A long break between the previous post. I've been busy with my new job (more like training) recently so yeah I might update this blog a little bit next year but more on a personal level. So in this post, I will continue my experience in my 2nd year in the Netherlands.
+ 
+diff --git a/_posts/2023-12-31-Last-year-challenge.md b/_posts/2023-12-31-Last-year-challenge.md
+index ea7f007..6e6d87a 100644
+--- a/_posts/2023-12-31-Last-year-challenge.md
++++ b/_posts/2023-12-31-Last-year-challenge.md
+@@ -7,6 +7,7 @@ categories:
+   - Journal
+ tags:
+   - journal
++excerpt: "My last year in the Netherlands: the winter break, moving to a new place and not extending my permit."
+ ---
+ Well, this post going to be my finaly year in the Netherlands. A bit of drama here and there but let;s see what happens.
+ 
+diff --git a/_posts/2024-01-02-Preclass-Algoritma.md b/_posts/2024-01-02-Preclass-Algoritma.md
+index eae3e31..5ccd1c4 100644
+--- a/_posts/2024-01-02-Preclass-Algoritma.md
++++ b/_posts/2024-01-02-Preclass-Algoritma.md
+@@ -14,6 +14,7 @@ tags:
+   - tips
+   - bootcamp
+   - algorit.ma
++excerpt: "Notes on the preclass session of the Algorit.ma data science bootcamp, written from my own perspective."
+ ---
+ 
+ Well this post (I hope I can make it as a series) will be my personal notes and documentation of data science bootcamp session from **Algorit.ma**. Please notes that it will be different than usual I write it with my personal flavor and focus on my perspective. In this post of preparation and preclass Bootcamp session, I will put it simple step by step from my perspective, so it wont be the same as the instructor.
+diff --git a/_posts/2024-01-03-Creating-a-Shortcut-for-Jupyter-Notebook.md b/_posts/2024-01-03-Creating-a-Shortcut-for-Jupyter-Notebook.md
+index 0c21d3a..e8e9934 100644
+--- a/_posts/2024-01-03-Creating-a-Shortcut-for-Jupyter-Notebook.md
++++ b/_posts/2024-01-03-Creating-a-Shortcut-for-Jupyter-Notebook.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - tips
+   - jupyter
++excerpt: "How to add a shortcut for Jupyter Notebook on Windows by putting your Conda scripts on the PATH."
+ ---
+ This is a quick post on how to create a shortcut for Jupyter Notebook. In this case, you need to connect your PATH of your Python Conda. Here's how:
+ 
+diff --git a/_posts/2024-01-03-Day1-Python-for-Data-Analysis.md b/_posts/2024-01-03-Day1-Python-for-Data-Analysis.md
+index 93e17a0..80193cb 100644
+--- a/_posts/2024-01-03-Day1-Python-for-Data-Analysis.md
++++ b/_posts/2024-01-03-Day1-Python-for-Data-Analysis.md
+@@ -16,6 +16,7 @@ tags:
+   - python
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 1 of the Algorit.ma bootcamp: my notes on Python for data analysis."
+ ---
+ 
+ Day 1, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
+diff --git a/_posts/2024-01-04-Day2-Data-Wrangling-and-Visualization.md b/_posts/2024-01-04-Day2-Data-Wrangling-and-Visualization.md
+index 93d9ed9..df749e7 100644
+--- a/_posts/2024-01-04-Day2-Data-Wrangling-and-Visualization.md
++++ b/_posts/2024-01-04-Day2-Data-Wrangling-and-Visualization.md
+@@ -16,6 +16,7 @@ tags:
+   - python
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 2 of the Algorit.ma bootcamp: my notes on data wrangling and visualization."
+ ---
+ 
+ Day 2, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
+diff --git a/_posts/2024-01-05-Day3-Practical-Statistic.md b/_posts/2024-01-05-Day3-Practical-Statistic.md
+index cf8ecc0..31ecce7 100644
+--- a/_posts/2024-01-05-Day3-Practical-Statistic.md
++++ b/_posts/2024-01-05-Day3-Practical-Statistic.md
+@@ -15,6 +15,7 @@ tags:
+   - statistics
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 3 of the Algorit.ma bootcamp: my notes on practical statistics."
+ ---
+ 
+ Day 3, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
+diff --git a/_posts/2024-01-08-Day4-Regression-Model.md b/_posts/2024-01-08-Day4-Regression-Model.md
+index fbf7af1..c784302 100644
+--- a/_posts/2024-01-08-Day4-Regression-Model.md
++++ b/_posts/2024-01-08-Day4-Regression-Model.md
+@@ -16,6 +16,7 @@ tags:
+   - machine learning
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 4 of the Algorit.ma bootcamp: my notes on regression models."
+ ---
+ 
+ Day 4, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
+diff --git a/_posts/2024-01-09-Day5-Classification-Model.md b/_posts/2024-01-09-Day5-Classification-Model.md
+index d173b97..f62b76f 100644
+--- a/_posts/2024-01-09-Day5-Classification-Model.md
++++ b/_posts/2024-01-09-Day5-Classification-Model.md
+@@ -15,6 +15,7 @@ tags:
+   - machine learning
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 5 of the Algorit.ma bootcamp: my notes on classification models."
+ ---
+ Day 5, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
+ 
+diff --git a/_posts/2024-01-10-Day6-Unsupervised-Learning.md b/_posts/2024-01-10-Day6-Unsupervised-Learning.md
+index 7ff14af..4096716 100644
+--- a/_posts/2024-01-10-Day6-Unsupervised-Learning.md
++++ b/_posts/2024-01-10-Day6-Unsupervised-Learning.md
+@@ -15,6 +15,7 @@ tags:
+   - unsupervised learning
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 6 of the Algorit.ma bootcamp: my notes on unsupervised learning."
+ ---
+ Day 6, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
+ 
+diff --git a/_posts/2024-01-11-Day7-Capstone-Project.md b/_posts/2024-01-11-Day7-Capstone-Project.md
+index 20d0327..385e66d 100644
+--- a/_posts/2024-01-11-Day7-Capstone-Project.md
++++ b/_posts/2024-01-11-Day7-Capstone-Project.md
+@@ -15,6 +15,7 @@ tags:
+   - python
+   - bootcamp
+   - algorit.ma
++excerpt: "Day 7 of the Algorit.ma bootcamp: a capstone project predicting fraudulent bank transactions."
+ ---
+ # **Fraud Prediction**
+ 
+diff --git a/_posts/2024-12-30-Random-writing.md b/_posts/2024-12-30-Random-writing.md
+index a0242cc..5dd0324 100644
+--- a/_posts/2024-12-30-Random-writing.md
++++ b/_posts/2024-12-30-Random-writing.md
+@@ -9,6 +9,7 @@ categories:
+     - Journal
+ tags:
+   - journal
++excerpt: "Restarting a writing habit: my goals for 2025 and the small daily habits I want to keep."
+ ---
+ ## Introduction
+ 
+diff --git a/_posts/2024-12-31-New-year-new-me.md b/_posts/2024-12-31-New-year-new-me.md
+index 23b0215..e52c333 100644
+--- a/_posts/2024-12-31-New-year-new-me.md
++++ b/_posts/2024-12-31-New-year-new-me.md
+@@ -11,6 +11,7 @@ header:
+   teaser: /assets/images/teasers/new-year-new-me.webp
+ tags:
+   - journal
++excerpt: "Two days into my new habits, and the list of habits I am trying to build."
+ ---
+ # Back on Track: 2 Days of Good Habits and Counting!
+ 
+diff --git a/_posts/2025-01-01-Happy-new-year.md b/_posts/2025-01-01-Happy-new-year.md
+index d4b9524..17d5ca4 100644
+--- a/_posts/2025-01-01-Happy-new-year.md
++++ b/_posts/2025-01-01-Happy-new-year.md
+@@ -9,6 +9,7 @@ header:
+   teaser: "https://i.ibb.co.com/9YpD3vg/2025-01-01-19-38-34-Whats-App.png"
+ tags:
+   - journal
++excerpt: "A quiet New Year's Eve in my bedroom, and why it was my best one yet."
+ ---
+ # Happy New Year from My Bedroom!
+ 
+diff --git a/_posts/2025-01-02-Seems-usual.md b/_posts/2025-01-02-Seems-usual.md
+index cfaf101..3957f56 100644
+--- a/_posts/2025-01-02-Seems-usual.md
++++ b/_posts/2025-01-02-Seems-usual.md
+@@ -9,6 +9,7 @@ header:
+   teaser: /assets/images/teasers/seems-usual.webp
+ tags:
+   - journal
++excerpt: "A journal entry on writing for the sake of building a habit, and wanting one reader to keep me accountable."
+ ---
+ Good evening, Another day, another chance to write for the sake of building habits. It’s starting to feel fun, not gonna lie. The thing is, I need a single reader—just one—to hold me accountable for writing regularly. But I’m unsure where to share my writing without feeling judged. Recently, I’ve been wanting to write about my daily life.
+ 
+diff --git a/_posts/2025-01-03-Short-one.md b/_posts/2025-01-03-Short-one.md
+index f6672ce..2793956 100644
+--- a/_posts/2025-01-03-Short-one.md
++++ b/_posts/2025-01-03-Short-one.md
+@@ -9,5 +9,6 @@ header:
+   teaser: /assets/images/teasers/short-one.webp
+ tags:
+   - journal
++excerpt: "A short journal entry: no big topic today, but I kept writing for the sake of the habit."
+ ---
+ Good evening, sorry there will be no post today. I felt like I am lacking of what Im going to talk about today. But for the sake of my habits, I keep writing. See you tomorrow.
+diff --git a/_posts/2025-01-06-Lucky-weekend.md b/_posts/2025-01-06-Lucky-weekend.md
+index 3a8da94..23b5c36 100644
+--- a/_posts/2025-01-06-Lucky-weekend.md
++++ b/_posts/2025-01-06-Lucky-weekend.md
+@@ -9,6 +9,7 @@ categories:
+     - Journal
+ tags:
+   - journal
++excerpt: "A journal entry about a busy weekend and the travel between Jakarta and Depok."
+ ---
+ PLEASE DONT READ THIS !!!! ITS BORING
+ 
+diff --git a/_posts/2025-01-07-Back-2-back-meeting.md b/_posts/2025-01-07-Back-2-back-meeting.md
+index 1c186c4..b1c0b5b 100644
+--- a/_posts/2025-01-07-Back-2-back-meeting.md
++++ b/_posts/2025-01-07-Back-2-back-meeting.md
+@@ -9,6 +9,7 @@ categories:
+     - Journal
+ tags:
+   - journal
++excerpt: "A tiring day of back-to-back meetings and a missed request."
+ ---
+ Good evening everyone. A bit tired today. A lot of meeting. Even back to back meeting since yesterday. Also some stuff happening before I leave from work. Another request that apparently that i missed because my mistake.
+ 
+diff --git a/_posts/2025-01-12-Long-Updates.md b/_posts/2025-01-12-Long-Updates.md
+index 2d68eb6..8d9f13d 100644
+--- a/_posts/2025-01-12-Long-Updates.md
++++ b/_posts/2025-01-12-Long-Updates.md
+@@ -9,6 +9,7 @@ categories:
+     - Journal
+ tags:
+   - journal
++excerpt: "A long journal catch-up of everything since Wednesday."
+ ---
+ Hello everyone, long time no see. This journal is going to be a little bit long considering there are a lot of gaps that I miss since wednesday. Please bear it with me and I hope I dont forget.
+ 
+diff --git a/_posts/2025-01-15-Busy-from-work.md b/_posts/2025-01-15-Busy-from-work.md
+index 7951f81..0a976ec 100644
+--- a/_posts/2025-01-15-Busy-from-work.md
++++ b/_posts/2025-01-15-Busy-from-work.md
+@@ -9,6 +9,7 @@ categories:
+     - Journal
+ tags:
+   - journal
++excerpt: "A catch-up after a few busy days at work, written down so I can remember it."
+ ---
+ 
+ Hello everyone, long time no writing. The past few days have been quite busy for me. Honestly, I've been feeling a bit too lazy to write, but the main reason I’m posting today is that I need to record a lot of stuff so I can remember it properly.
+diff --git a/_posts/2026-04-21-Quick-Update.md b/_posts/2026-04-21-Quick-Update.md
+index 15a720f..7d48bdb 100644
+--- a/_posts/2026-04-21-Quick-Update.md
++++ b/_posts/2026-04-21-Quick-Update.md
+@@ -13,6 +13,7 @@ header:
+   teaser: /assets/images/teasers/quick-update.webp
+ tags:
+   - journal
++excerpt: "A long overdue update on life and work since my last post."
+ ---
+ Hello everyone! I’m not sure if anyone is reading this, but if you are, please leave a comment—I’d love to hear from you.
+ 
+diff --git a/_posts/2026-05-02-Correlation-vs-Causation.md b/_posts/2026-05-02-Correlation-vs-Causation.md
+index 5f156e6..6475fbe 100644
+--- a/_posts/2026-05-02-Correlation-vs-Causation.md
++++ b/_posts/2026-05-02-Correlation-vs-Causation.md
+@@ -11,6 +11,7 @@ header:
+   teaser: /assets/images/teasers/correlation-vs-causation.webp
+ tags:
+   - journal
++excerpt: "Why two things happening together does not mean one causes the other, with headline-style examples."
+ ---
+ We’ve all seen the headlines:
+ 
+diff --git a/_posts/2026-05-02-Maintenance.md b/_posts/2026-05-02-Maintenance.md
+index 00ef311..c3fd020 100644
+--- a/_posts/2026-05-02-Maintenance.md
++++ b/_posts/2026-05-02-Maintenance.md
+@@ -11,6 +11,7 @@ header:
+   teaser: /assets/images/teasers/maintenance.webp
+ tags:
+   - journal
++excerpt: "A short maintenance note about readjusting the blog's categories."
+ ---
+ I will be doing maintenance for my blog like readjusting the categories
+ See ya!
+diff --git a/_posts/2026-05-03-The-Power-of-Feeling-Stupid.md b/_posts/2026-05-03-The-Power-of-Feeling-Stupid.md
+index 195e88e..0f67100 100644
+--- a/_posts/2026-05-03-The-Power-of-Feeling-Stupid.md
++++ b/_posts/2026-05-03-The-Power-of-Feeling-Stupid.md
+@@ -11,6 +11,7 @@ header:
+   teaser: /assets/images/teasers/the-power-of-feeling-stupid.webp
+ tags:
+   - self improvement
++excerpt: "Why feeling stupid is part of doing science, based on Martin Schwartz's essay on the importance of stupidity."
+ ---
+ Let’s be honest: nobody likes feeling stupid or dumb. Maybe to some people it is fun to be ignorant. We spend our whole lives learning new stuffs in this modern data. But according to **Martin A. Schwartz** in his brilliant essay, "The importance of stupidity in scientific research," if you want to be a great scientist, you need to get really comfortable with feeling absolutely, entirely dumb.
+ 
+diff --git a/_posts/2026-05-04-Using-Prophet-to-Predict-BBRI.md b/_posts/2026-05-04-Using-Prophet-to-Predict-BBRI.md
+index 5429e23..5b5fce5 100644
+--- a/_posts/2026-05-04-Using-Prophet-to-Predict-BBRI.md
++++ b/_posts/2026-05-04-Using-Prophet-to-Predict-BBRI.md
+@@ -14,6 +14,7 @@ tags:
+   - forecasting
+   - time series
+   - stock forecasting
++excerpt: "Forecasting the BBRI stock price with Meta's Prophet, from the basics of time series forecasting to a one-year prediction."
+ ---
+ The IHSG so shit recently not gonna lie/ Have you ever wondered how businesses predict future sales, how weather apps forecast the temperature, or how data scientists try to anticipate stock market trends? The magic behind these predictions often lies in Time Series Forecasting.
+ 
+diff --git a/_posts/2026-05-10-Trip-2-Bali.md b/_posts/2026-05-10-Trip-2-Bali.md
+index de0b440..c2b9754 100644
+--- a/_posts/2026-05-10-Trip-2-Bali.md
++++ b/_posts/2026-05-10-Trip-2-Bali.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - journal
+   - life abroad
++excerpt: "A photo gallery from my trip to Bali."
+ ---
+ Hi guys. I just got back from Bali. Not a lot of stuff to tells. Basicallly works. But here is the gallery of the images I took.
+ 
+diff --git a/_posts/2026-05-12-Rust1-Why-Rust-Data-Analysis.md b/_posts/2026-05-12-Rust1-Why-Rust-Data-Analysis.md
+index 3624d34..d461f6d 100644
+--- a/_posts/2026-05-12-Rust1-Why-Rust-Data-Analysis.md
++++ b/_posts/2026-05-12-Rust1-Why-Rust-Data-Analysis.md
+@@ -13,6 +13,7 @@ categories:
+ tags:
+   - rust
+   - data analysis
++excerpt: "Why I am learning Rust for data analysis: speed, type safety and memory safety, and what feels hard coming from Python, SQL and C++."
+ ---
+ 
+ Hey guys. It's maybe the opportunity to take a challenge on myself to try this one. I found it difficult really to understand Rust as a programming language. The syntax itself seems difference compared to Python, SQL, or C++. Compared to Go, it seems similar they say. I wanted to create a series while I am also learning Rust, I'd like to compare it on how we usually do it in Python. So I can learn a new thing while keep reviewing again my Python skills.
+diff --git a/_posts/2026-05-14-25-Small-Habits.md b/_posts/2026-05-14-25-Small-Habits.md
+index bbafd24..bb1ba69 100644
+--- a/_posts/2026-05-14-25-Small-Habits.md
++++ b/_posts/2026-05-14-25-Small-Habits.md
+@@ -10,6 +10,7 @@ categories:
+ tags:
+   - self improvement
+   - habits
++excerpt: "25 small habits for a more focused and productive week, based on Aaron Ramirez's video."
+ ---
+ 
+ We all have weeks where we feel unfocused, tired, and completely unproductive. Often, we think the solution requires a massive overhaul of our lives. But what if the secret to a highly productive and fulfilling week lies in just a few tiny tweaks?
+diff --git a/_posts/2026-05-14-Rust2-Installing-Rust.md b/_posts/2026-05-14-Rust2-Installing-Rust.md
+index 76dce48..087d45e 100644
+--- a/_posts/2026-05-14-Rust2-Installing-Rust.md
++++ b/_posts/2026-05-14-Rust2-Installing-Rust.md
+@@ -13,6 +13,7 @@ categories:
+ tags:
+   - rust
+   - data analysis
++excerpt: "Setting up Rust for data analysis and statistics, compared with a Python and Jupyter workflow."
+ ---
+ 
+ Alright here we go again. Now it's time to install rust and every library (not sure what it called in Rust) and focus it on data analytic, statistic, and data science environment only. If you are coming from Python, your daily workflow probably looks like this: fire up a Jupyter Notebook inside VS Code, pip install a few packages, import pandas as pd, and start exploring. The feedback loop is instant, the table rendering is pretty, and inline plots appear with a single `plt.show()`.
+diff --git a/_posts/2026-06-14-Mind-Control-Rekonix-Coach-Interview.md b/_posts/2026-06-14-Mind-Control-Rekonix-Coach-Interview.md
+index 037dde4..9265713 100644
+--- a/_posts/2026-06-14-Mind-Control-Rekonix-Coach-Interview.md
++++ b/_posts/2026-06-14-Mind-Control-Rekonix-Coach-Interview.md
+@@ -8,6 +8,7 @@ categories:
+ tags:
+   - dota 2
+   - esports
++excerpt: "How Dota 2 veteran MindControl, a former Team Liquid mainstay, moves from Europe's top tier to a new challenge in Southeast Asia."
+ ---
+ 
+ For nearly a decade, Ivan Borislavov Ivanov—better known to the Dota 2 world as Mind_Control (or MC) —was the structural pillar of Europe’s competitive dominance for Team Liquid. As an International 7 Champion and a legendary offlaner, his mechanical expertise and tactical stability defined elite-tier play.
+diff --git a/_posts/2026-10-31-Ball-X-Pit-Guides.md b/_posts/2026-10-31-Ball-X-Pit-Guides.md
+index e5d7681..c7ecd0b 100644
+--- a/_posts/2026-10-31-Ball-X-Pit-Guides.md
++++ b/_posts/2026-10-31-Ball-X-Pit-Guides.md
+@@ -10,6 +10,7 @@ categories:
+   - Gaming
+ tags:
+   - Guides
++excerpt: "A guide for Ball x Pit, a roguelike bullet hell for fans of Vampire Survivors and Brotato, with ball tiers and evolution recipes."
+ ---
+ 
+ Hello guys, long time no see. Today I wanted to share my excitement about the game called Ball x Pit. Basically the game is roguelike bullet hell. It's kinda fun if you wanted to have a new perspective and previously you love to play Vampire Survivors or Brotato. Enjoy the guide and don't forget to check out [Here](https://store.steampowered.com/app/2062430/BALL_x_PIT/)
+diff --git a/_posts/2026-11-14-gemini-4-hydrogen-speed-efficiency-and-agentic-execution.md b/_posts/2026-11-14-gemini-4-hydrogen-speed-efficiency-and-agentic-execution.md
+index cec38e0..2449622 100644
+--- a/_posts/2026-11-14-gemini-4-hydrogen-speed-efficiency-and-agentic-execution.md
++++ b/_posts/2026-11-14-gemini-4-hydrogen-speed-efficiency-and-agentic-execution.md
+@@ -12,6 +12,7 @@ categories:
+ tags:
+   - ai news
+   - llm
++excerpt: "Gemini 4 Hydrogen, Google DeepMind's fast, low-cost model for software engineering, multimodal work and AI agents."
+ ---
+ 
+ Released by Google DeepMind on November 12, 2026, **Gemini 4 Hydrogen** (`gemini-4-hydrogen`) is Google's high-speed, cost-efficient execution model built for everyday software engineering, multimodal knowledge work, and multi-step AI agents.
+diff --git a/_posts/2026-11-15-the-complete-beginners-guide-to-vercel-put-your-website-online-in-minutes.md b/_posts/2026-11-15-the-complete-beginners-guide-to-vercel-put-your-website-online-in-minutes.md
+index 8b3207a..24411f8 100644
+--- a/_posts/2026-11-15-the-complete-beginners-guide-to-vercel-put-your-website-online-in-minutes.md
++++ b/_posts/2026-11-15-the-complete-beginners-guide-to-vercel-put-your-website-online-in-minutes.md
+@@ -11,6 +11,7 @@ categories:
+   - Tips
+ tags:
+   - Vercel
++excerpt: "A plain-language guide to putting your website online with Vercel and getting a real link in under 60 seconds."
+ ---
+ 
+ # *Turn code sitting on your laptop into a fast, live website with a real link in under 60 seconds.*
+diff --git a/_posts/2026-11-17-try-to-actively-blogging-because-of-ai.md b/_posts/2026-11-17-try-to-actively-blogging-because-of-ai.md
+index 13c5339..a1ae02a 100644
+--- a/_posts/2026-11-17-try-to-actively-blogging-because-of-ai.md
++++ b/_posts/2026-11-17-try-to-actively-blogging-because-of-ai.md
+@@ -9,6 +9,7 @@ categories:
+   - Journal
+ tags:
+   - journal
++excerpt: "Why AI made me want to write more, and my plan to add reading reviews, starting with The Almanac of Naval Ravikant."
+ ---
+ 
+ Just wanted to share what I thought these recent day. So many stuff I wanted to learn and to read. Maybe there will be a new categories about reading reviews. To be fair I just finished reading about [The Almanac of Naval Ravikant](https://www.navalmanack.com/). Basically it was all about business, how did you approach the reality and taking the advantages by creating **LEVERAGE.**
+-- 
+2.43.0
+

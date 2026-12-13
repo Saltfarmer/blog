@@ -13,6 +13,7 @@ categories:
 tags:
   - model evaluation
   - machine learning
+excerpt: "How to evaluate a binary classifier: accuracy and its limits, recall, specificity, false alarm rate and the other confusion matrix metrics."
 ---
 
 Classifier performance depends greatly on the characteristics of the data to be classified. There is no single classifier that works best on all given problems. After testing and validation from last post, we need to know what is the correct metrics for testing. The most common metric like accuracy is really well known for a lot of people. But did you know there are still a lot of evaluation metrics outside accuracy ?

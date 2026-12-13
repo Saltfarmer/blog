@@ -14,6 +14,7 @@ tags:
   - forecasting
   - time series
   - stock forecasting
+excerpt: "Forecasting the BBRI stock price with Meta's Prophet, from the basics of time series forecasting to a one-year prediction."
 ---
 The IHSG so shit recently not gonna lie/ Have you ever wondered how businesses predict future sales, how weather apps forecast the temperature, or how data scientists try to anticipate stock market trends? The magic behind these predictions often lies in Time Series Forecasting.
 

@@ -15,6 +15,7 @@ tags:
   - python
   - data science
   - fundamentals
+excerpt: "How structured and unstructured data differ, how each is collected and analysed, and the challenges of unstructured data."
 ---
 
 One of the simple ways to think about data is wether it is structured or not. Well, the first thing not all data is created equal or the same. Some data is structured, but most of them is unstructured. The way it is collected are different. From how it is collected, processed, and analyzed. In this post, i want to distinguished the difference between structured and unstructured data.

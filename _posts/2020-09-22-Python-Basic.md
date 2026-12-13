@@ -13,6 +13,7 @@ categories:
 tags:
   - python
   - data science
+excerpt: "A refresher on Python basics, starting with operators, before moving on to NumPy, Pandas and Matplotlib."
 ---
 
 Before we dive into Pandas, Numpy and Matplotlib, let's try remind us the basic of the python first. I wont cover all Python stuff because it took too much time. In this post, I will add some interesting stuff which might useful later. Let start with Python Operator.

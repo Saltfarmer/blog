@@ -11,6 +11,7 @@ tags:
   - data science project
   - python
   - recommender system
+excerpt: "A prototype content-based recommender for BBC articles, using text features to suggest similar stories."
 ---
 ## Introduction
 

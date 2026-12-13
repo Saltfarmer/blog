@@ -12,6 +12,7 @@ header:
 tags:
   - data engineering
   - apache spark
+excerpt: "An introduction to Spark with PySpark: RDDs, DataFrames and reference code for the big data section of the course."
 ---
 Let's learn how to use Spark with Python by using the pyspark library! Make sure to view the video lecture explaining Spark and RDDs before continuing on with this code.
 

@@ -14,6 +14,7 @@ tags:
   - python
   - matplotlib
   - seaborn
+excerpt: "The basics of Matplotlib, the most fundamental Python plotting library, with examples of common chart types."
 ---
 
 Matplotlib is the most basic library of data visualization with Python. It created to try to replicate MatLab's (another programming language) plotting capabilities in Python. So if you happen to be familiar with matlab, matplotlib will feel natural to you.

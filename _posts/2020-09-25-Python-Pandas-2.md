@@ -14,6 +14,7 @@ tags:
   - pandas
   - python
   - data science
+excerpt: "More Pandas features, continuing from the previous post."
 ---
 
 Continue from last post, lets continue about the features in pandas.

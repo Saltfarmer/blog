@@ -11,6 +11,7 @@ tags:
   - regression
   - machine learning
   - linear regression
+excerpt: "A simple explanation of linear regression and how it models the link between input variables and a continuous output."
 ---
 
 Linear regression is useful for finding relationship between two continuous variables. Linear regression is a **linear model**, a model that creates a linear relationship between the input variables $x$ and the single output variable $y$. More specifically, that y can be calculated from a linear combination of the input variables $x$. Different techniques can be used to prepare or train the linear regression equation from data, the most common of which is called **Ordinary Least Squares**. 

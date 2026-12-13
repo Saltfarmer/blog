@@ -12,6 +12,7 @@ tags:
   - pandas
   - python
   - exercise
+excerpt: "Pandas exercise 6: descriptive statistics."
 ---
 
 The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).

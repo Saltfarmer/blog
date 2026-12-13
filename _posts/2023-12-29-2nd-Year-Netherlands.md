@@ -8,6 +8,7 @@ categories:
 tags:
   - journal
   - life abroad
+excerpt: "My second year in the Netherlands: final theses, the job hunt and a new job that left little time for blogging."
 ---
 A long break between the previous post. I've been busy with my new job (more like training) recently so yeah I might update this blog a little bit next year but more on a personal level. So in this post, I will continue my experience in my 2nd year in the Netherlands.
 

@@ -13,6 +13,7 @@ tags:
   - pandas
   - python
   - exercise
+excerpt: "Pandas exercise 2: filtering and sorting data."
 ---
 
 The continuity of my practice on Pandas exercise from [guisapmora](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip).

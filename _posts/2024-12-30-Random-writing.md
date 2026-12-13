@@ -9,6 +9,7 @@ categories:
     - Journal
 tags:
   - journal
+excerpt: "Restarting a writing habit: my goals for 2025 and the small daily habits I want to keep."
 ---
 ## Introduction
 

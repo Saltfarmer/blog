@@ -13,6 +13,7 @@ header:
   teaser: /assets/images/teasers/quick-update.webp
 tags:
   - journal
+excerpt: "A long overdue update on life and work since my last post."
 ---
 Hello everyone! I’m not sure if anyone is reading this, but if you are, please leave a comment—I’d love to hear from you.
 

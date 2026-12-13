@@ -15,6 +15,7 @@ tags:
   - python
   - feature engineering
   - missing values
+excerpt: "How to handle missing values: the types of missingness, when to impute or remove, and imputing with KNN or random forests."
 ---
 
 Missing value in your data is pretty common in real life. In fact, the chance that at least one data point is missing increases as the data set size increases. Missing data can occur any number of ways, some of which include the following.

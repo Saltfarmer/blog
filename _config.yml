@@ -89,6 +89,7 @@ social:
   type: Person # Person or Organization (defaults to Person)
   name: Gama Candra Tri Kartika # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://www.linkedin.com/in/gama-candra-tri-kartika-18b735106/"
     - "https://github.com/Saltfarmer"
     - "https://x.com/Candra_gctk"
     - "https://www.instagram.com/saltfarmer_17/"
@@ -110,6 +111,7 @@ author:
   avatar: "/assets/Gama Candra Tri Kartika.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio: "Fans of codes and dotes"
   location: "Jakarta, Indonesia"
+  email: "candragctk17@gmail.com"
   links:
     - label: "Micro Salt (short notes)"
       icon: "fas fa-fw fa-feather"

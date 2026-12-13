@@ -8,6 +8,10 @@ share : true
 categories:
   - Clustering
 
+tags:
+  - clustering
+  - unsupervised learning
+  - k-means
 ---
 
 Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).

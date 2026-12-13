@@ -9,6 +9,10 @@ categories:
   - Regression
  
 
+tags:
+  - regression
+  - machine learning
+  - eda
 ---
 
 Today, i will try Exploratory Data Analysis and regression with insurance data from Kaggle. Let's take a look

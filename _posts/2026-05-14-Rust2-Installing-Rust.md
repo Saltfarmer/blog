@@ -10,6 +10,9 @@ comments : true
 share : true
 categories:
   - Rust
+tags:
+  - rust
+  - data analysis
 ---
 
 Alright here we go again. Now it's time to install rust and every library (not sure what it called in Rust) and focus it on data analytic, statistic, and data science environment only. If you are coming from Python, your daily workflow probably looks like this: fire up a Jupyter Notebook inside VS Code, pip install a few packages, import pandas as pd, and start exploring. The feedback loop is instant, the table rendering is pretty, and inline plots appear with a single `plt.show()`.

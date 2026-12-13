@@ -8,6 +8,9 @@ share : true
 categories:
   - Natural Language Processing
 
+tags:
+  - nlp
+  - python
 ---
 
 **Natural Language Processing** (NLP)  is broadly defined as the automatic manipulation of natural language, like speech and text. Natural language is primarily hard because it is messy. Yet human can easily understand each other most of the time. Document/Text classification is one of the important and typical task in supervised machine learning. Assigning categories to documents, which can be a anything which based from text data.

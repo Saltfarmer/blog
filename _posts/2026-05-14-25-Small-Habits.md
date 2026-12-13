@@ -7,6 +7,9 @@ comments : true
 share : true  
 categories:
     - Self Improvement
+tags:
+  - self improvement
+  - habits
 ---
 
 We all have weeks where we feel unfocused, tired, and completely unproductive. Often, we think the solution requires a massive overhaul of our lives. But what if the secret to a highly productive and fulfilling week lies in just a few tiny tweaks?

@@ -8,6 +8,10 @@ share : true
 categories:
   - Classification
 
+tags:
+  - classification
+  - machine learning
+  - tree models
 ---
 
 Decision trees are very popular machine learning algorithm. They are popular because a variety of reasons, being their interpretability probably their most important advantage. They can be trained very fast and are easy to understand, which opens their possibilities to frontiers far beyond scientific walls. Nowadays, Decision Tree are very popular in business environments and their usage is also expanding to civil areas, where some applications are raising big concerns.

@@ -7,6 +7,9 @@ comments : true
 share : true
 categories:
   - TOEFL
+tags:
+  - toefl
+  - english
 ---
 
 # TOEFL Speaking Question 1 (Opinion about something)

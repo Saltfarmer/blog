@@ -9,6 +9,11 @@ comments : true
 share : true
 categories:
   - Data Wrangling
+tags:
+  - data preprocessing
+  - python
+  - feature engineering
+  - categorical encoding
 ---
 
 Another reference and shared post from https://www.mygreatlearning.com/blog/label-encoding-in-python/

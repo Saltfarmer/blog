@@ -7,6 +7,9 @@ comments : true
 share : true
 categories:
   - Journal
+tags:
+  - journal
+  - youtube
 ---
 <figure>
     <img src="https://kokbisa.id/img/logo/kokbisa-red.webp.png">

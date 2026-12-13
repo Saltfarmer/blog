@@ -11,6 +11,11 @@ share : true
 categories:
   - Pandas
 
+tags:
+  - pandas
+  - python
+  - bootcamp
+  - algorit.ma
 ---
 
 Day 1, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main

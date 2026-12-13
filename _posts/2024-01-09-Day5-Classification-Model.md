@@ -10,6 +10,11 @@ comments : true
 share : true
 categories:
   - Classification
+tags:
+  - classification
+  - machine learning
+  - bootcamp
+  - algorit.ma
 ---
 Day 5, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
 
@@ -50,7 +55,6 @@ Logistic Regression merupakan salah satu metode klasifikasi yang konsepnya hampi
 - Linier regresion: y (numerik) -> **-inf, + inf**
 - Logistic regression: y (peluang) -> **0, 1**
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/data-science-programming-contrast-linear-logistic-regression.jpg)
 
 📝 Hasil dari regresi logistik dapat digunakan untuk:
 
@@ -65,7 +69,6 @@ Suatu regresi yang dapat menghasilkan nilai (-inf sd. +inf), lalu dikonversikan 
 - nilai dapat dikonversikan antara **log of odds** - **odds** - **peluang**:
 
 <div>
-<img src="https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/linear_vs_logistic_regression.png" width="700"/>
 </div>
 
 ## Basic Intuition: Probability
@@ -182,7 +185,6 @@ expit(log_odds_fraud)
 
     0.10000000000000002
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/prob_to_logofodds_sigmoid.png)
 
 ## Logistic Regression Modeling Workflow
 
@@ -891,7 +893,6 @@ sns.heatmap(fraud_clean.select_dtypes(include=['int64', 'float64']).corr(), # ni
             cmap='Blues'); # warna heatmap
 ```
 
-![png]([output_41_0.png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/output_41_0.png))
 
 ### Data Pre-Processing
 
@@ -1103,7 +1104,6 @@ fraud_enc
 
 Lantas, bagaimana cara mengetahui apakah model yang kita buat telah baik dalam memprediksi data baru? Di sinilah mengapa kita melakukan Train-test splitting. Kita membagi data kita menjadi 2 kelompok, yaitu data `train` dan `test`.
 
-<img src="https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/test-train.png" width="600"/>
 
 - Data `train`: Data yang model gunakan untuk training.
 - Data `test`: Data untuk evaluasi model (Untuk melihat seberapa baik model memprediksi terhadap data yang tidak digunakan untuk training)
@@ -1437,7 +1437,6 @@ Setelah dilakukan prediksi menggunakan model, masih ada saja prediksi yang salah
   * FP (False Positive) = Ketika kita memprediksi kelas `positive`, namun data aktualnya `negative`
   * FN (False Negative) = Ketika kita memprediksi kelas `negative`, namun data aktualnya `positive`
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/tnfp.PNG)
 
 ```python
 # confusion matrix sederhana (perbandingan antara pred label dengan data test)
@@ -1521,7 +1520,6 @@ Dalam bisnis/real-case, tak selamanya kita hanya mementingkan metric accuracy. S
 
 Seberapa banyak yang **benar diprediksi positif** dari yang **re**alitynya (aktualnya) positif.
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/recall.png)
 
 $$
 Recall = \frac{TP}{TP + FN}
@@ -1538,7 +1536,6 @@ metrics.recall_score(y_test, pred_label)
 
 Seberapa banyak yang **benar diprediksi positif** dari yang di**pre**diksi positif.
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/precision.png)
 
 $$
 Precision = \frac{TP}{TP + FP}
@@ -2059,7 +2056,6 @@ print(f'Precision score: {precision_score(y_test, knn_pred)}')
 
 # Logistic Regression & k-NN Comparation
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/5.%20Classification%20Model/assets/Karakter.png)
 
 # Glossary & Additional Information
 

@@ -7,6 +7,9 @@ comments : true
 share : true
 categories:
   - Self Improvement
+tags:
+  - self improvement
+  - productivity
 ---
 • February 23, 1996
 • By John Perry

@@ -7,6 +7,8 @@ comments : true
 share : true
 categories:
     - Journal
+tags:
+  - journal
 ---
 PLEASE DONT READ THIS !!!! ITS BORING
 

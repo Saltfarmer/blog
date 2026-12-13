@@ -7,6 +7,8 @@ comments : true
 share : true
 categories:
     - Journal
+tags:
+  - journal
 ---
 Good evening everyone. A bit tired today. A lot of meeting. Even back to back meeting since yesterday. Also some stuff happening before I leave from work. Another request that apparently that i missed because my mistake.
 

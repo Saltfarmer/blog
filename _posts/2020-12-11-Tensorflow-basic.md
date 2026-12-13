@@ -7,6 +7,9 @@ categories:
   - Deep Learning
 header:
   teaser: /assets/images/teasers/tensorflow-basic.webp
+tags:
+  - deep learning
+  - neural network
 ---
 You can import the library:
 

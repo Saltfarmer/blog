@@ -9,6 +9,9 @@ comments : true
 share : true
 categories:
   - Scoring
+tags:
+  - model evaluation
+  - machine learning
 ---
 
 Clustering is an important part of the machine learning pipeline for business or scientific enterprises utilizing data science. As the name suggests, it helps to identify congregations of closely related (by some measurement) data points in a blob of data, which, otherwise, would be difficult to make sense of. 

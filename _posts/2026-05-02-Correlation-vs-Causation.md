@@ -9,6 +9,8 @@ categories:
     - Journal
 header:
   teaser: /assets/images/teasers/correlation-vs-causation.webp
+tags:
+  - journal
 ---
 We’ve all seen the headlines:
 

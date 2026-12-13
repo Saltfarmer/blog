@@ -9,6 +9,9 @@ categories:
   - Data Engineering
 header:
   teaser: /assets/images/teasers/introduction-spark.webp
+tags:
+  - data engineering
+  - apache spark
 ---
 Let's learn how to use Spark with Python by using the pyspark library! Make sure to view the video lecture explaining Spark and RDDs before continuing on with this code.
 

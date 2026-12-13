@@ -9,6 +9,10 @@ comments : true
 share : true
 categories:
   - Python
+tags:
+  - python
+  - machine learning
+  - bahasa indonesia
 ---
 
 Machine Learning adalah studi tentang software yang menggunakan pengalaman masa lalu untuk membuat keputusan di masa depan. Tujuan dasar dari Machine Learning sendiri adalah untuk generalisasi, atau menciptakan aturan dari contoh aplikasi. Dalam masalah Supervised Learning, program memprediksi output dengan mempelajari pola dari variabel atau fitur dari input. Sedangkan untuk Unsupervised Learning program tidak belajar dari data. Namun, Unsupervised Learning mencoba menemukan pola dari suatu data. Contoh dalam kasus unsupervised learning adalah membagi data menjadi beberapa kelompok. Sebuah program dapat menghasilkan kelompok yang sesuai dengan pria dan wanita, atau anak-anak dan orang dewasa. 

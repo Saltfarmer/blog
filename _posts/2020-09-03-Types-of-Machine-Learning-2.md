@@ -9,6 +9,10 @@ comments : true
 share : true
 categories:
   - Journal
+tags:
+  - journal
+  - data science
+  - fundamentals
 ---
 
 ..... Continue from [last post](https://saltfarmer.github.io/blog/machine%20learning/Types-of-Machine-Learning/)

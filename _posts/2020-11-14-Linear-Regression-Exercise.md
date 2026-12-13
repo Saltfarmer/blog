@@ -7,6 +7,10 @@ comments : true
 share : true
 categories:
   - Regression
+tags:
+  - regression
+  - machine learning
+  - linear regression
 ---
 
 This week I will dedicate my time to solve all exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).

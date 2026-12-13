@@ -8,6 +8,9 @@ share : true
 categories:
   - TOEFL
 
+tags:
+  - toefl
+  - english
 ---
 
 Broadly speaking, you’ll get a TOEFL independent writing question based on one of the following styles:

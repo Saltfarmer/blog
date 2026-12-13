@@ -11,6 +11,11 @@ share : true
 categories:
   - Regression
 
+tags:
+  - regression
+  - machine learning
+  - bootcamp
+  - algorit.ma
 ---
 
 Day 4, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
@@ -35,7 +40,6 @@ from helper import linearity_test
 
 Machine learning bertujuan untuk membuat mesin yang belajar berdasarkan data. Machine learning terbagi dua:
 
-<img src="https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/assets/supervised_unsupervised.png" width="900">
 
 
 **Supervised Learning**: 
@@ -1050,7 +1054,6 @@ Dalam analisis korelasi ini, output yang dihasilkan hanya dalam rentang **-1 sam
 - Bila korelasi dua variabel numerik **mendekati 1** artinya **korelasi positif kuat**
 - Bila korelasi dua variabel numerik **mendekati 0** artinya **tidak berkorelasi**
 
-![korelasi](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/assets/correlation-coef.jpg)
 
 - Menggunakan nilai korelasi
 
@@ -1123,7 +1126,6 @@ plt.show()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_32_0.png)
     
 
 
@@ -1192,7 +1194,6 @@ plt.show()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_35_0.png)
     
 
 
@@ -1225,7 +1226,6 @@ properti.boxplot(column = 'L..Bangunan')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_39_1.png)
     
 
 
@@ -1419,7 +1419,6 @@ plt.show()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_52_0.png)
     
 
 
@@ -1548,7 +1547,6 @@ properti.boxplot('L..Bangunan')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_60_1.png)
     
 
 
@@ -1834,7 +1832,6 @@ plt.show()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_65_0.png)
     
 
 
@@ -1887,7 +1884,6 @@ Sebelum melakukan fitting model, kita harus mengubah **prediktor kategorik menja
 - **One hot encoding** = mengubah kolom kategorik menjadi kolom-kolom baru dari setiap kategori yang berisi nilai 0 dan 1 
 - **Dummy variable** =  mengubah kolom kategorik menjadi kolom-kolom baru yang terdiri dari **k-1 kategori**, berisi nilai 0 dan 1. Kategori yang tidak menjadi kolom, akan menjadi kondisi basis. Untuk membuat dummy variable, tambahkan parameter `drop_first=True`
 
-![](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/assets/one_hot-dummy.png)
 
 📌 Dalam kasus regresi wajib memakai dummy variabel. 
 
@@ -2896,7 +2892,6 @@ linearity_test(lm_multiple)
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_99_0.png)
     
 
 
@@ -3002,7 +2997,6 @@ lm_multiple.resid.hist()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_104_1.png)
     
 
 
@@ -3058,7 +3052,6 @@ plt.axhline(y = 0, color = 'r')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/4_rm-main/output_111_1.png)
     
 
 

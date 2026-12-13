@@ -8,6 +8,10 @@ share : true
 categories:
   - Classification
 
+tags:
+  - classification
+  - machine learning
+  - knn
 ---
 
 K Nearest Neighbour (KNN) works by choosing the best $k$ of neighbour. Neighbour by definition is a person living near or next door to the speaker or person referred to. In this context, the neighbour is the data. Predictions in KNN are made with a new instance $x$ by searching through the entire training set for the $k$ most similar instances (the neighbors) and summarizing the output variable for those $k$ instances. For regression this might be the **mean** output variable, in classification this might be the **mode** (or most common) class value.

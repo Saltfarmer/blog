@@ -9,6 +9,10 @@ header :
 categories:
   - Pandas
 
+tags:
+  - pandas
+  - python
+  - exercise
 ---
 
 So in this exercise is we are going to use dataset from the internet to make it easier. You could download the exercise from [here](https://github.com/guipsamora/pandas_exercises/archive/refs/heads/master.zip). I just bored and keep trying to grind myself at least the basic. My suggestion is that you learn a topic in a tutorial, video or documentation and then do the first exercises. Learn one more topic and do more exercises. Never ever you try to check the solutions at all. Suggestions and collaborations are more than welcome. In this case I only show the answer and the result. For the last part I will only show the question because it might be more challenging.

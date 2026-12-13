@@ -9,6 +9,10 @@ comments : true
 share : true
 categories:
   - Journal
+tags:
+  - journal
+  - data science
+  - fundamentals
 ---
 
 So today i will start my journey with recollecting from the internet about what is Data Science ? So what is Data Science ? Why is Data Science so popular before (until trends shifted to Artificial Intelligence) ? Where do we see it ?

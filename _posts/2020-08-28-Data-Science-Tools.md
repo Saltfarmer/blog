@@ -9,6 +9,10 @@ comments : true
 share : true
 categories:
   - Tips
+tags:
+  - tips
+  - data science
+  - fundamentals
 ---
 
 After finding a reason and motivation to start learning about Data Science, lets we talk about the Tools to practicing Data Science. Machine learning tools make applied machine learning faster, easier and more fun.

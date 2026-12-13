@@ -11,6 +11,10 @@ share : true
 categories:
   - Tips
 
+tags:
+  - tips
+  - data science
+  - fundamentals
 ---
 There are hundreds of zettabytes of data available on internet, but most of them is not publicly accessed. Today, i will share where to find open public datasets.
 

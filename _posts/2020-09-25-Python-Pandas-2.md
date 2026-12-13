@@ -10,6 +10,10 @@ share : true
 categories:
   - Pandas
 
+tags:
+  - pandas
+  - python
+  - data science
 ---
 
 Continue from last post, lets continue about the features in pandas.

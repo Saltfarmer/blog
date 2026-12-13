@@ -9,6 +9,11 @@ comments : true
 share : true
 categories:
   - Visualization
+tags:
+  - data visualization
+  - python
+  - matplotlib
+  - seaborn
 ---
 Multiplot grid are general types of plots that allow you to map plot types to rows and columns of a grid, this helps you create similar plots separated by features.
 

@@ -9,6 +9,11 @@ comments : true
 share : true
 categories:
   - Pandas
+tags:
+  - pandas
+  - python
+  - machine learning
+  - bahasa indonesia
 ---
 
 Midnight post nih gan mumpung lagi gabut. Pikir-pikir enaknya lanjut bahas ML kayak kemaren ( ͡° ͜ʖ ͡°). **Pandas** adalah semacam library dari Python yang biasanya digunakan untuk manipulasi data. Pandas secara umumnya digunakan seperti membuat tabel, mengubah dimensi data, mengecek data, dan semacamnya. Python sudah dikenal sebelumnya dalam modifkasi data, tapi kurang baik untuk analisis dan modelling. Pandas membantu memperbaiki ini memungkinkan anda mengerjakan alur kerja dalam analisis data. Dalam post ini akan menyebutkan beberapa macam function yang sering digunakan. Pertama-tama kita harus mengimport terlebih dahulu pandas ke dalam python

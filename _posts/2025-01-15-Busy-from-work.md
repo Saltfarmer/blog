@@ -7,6 +7,8 @@ comments : true
 share : true
 categories:
     - Journal
+tags:
+  - journal
 ---
 
 Hello everyone, long time no writing. The past few days have been quite busy for me. Honestly, I've been feeling a bit too lazy to write, but the main reason I’m posting today is that I need to record a lot of stuff so I can remember it properly.

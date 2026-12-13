@@ -9,6 +9,10 @@ comments : true
 share : true
 categories:
   - Numpy
+tags:
+  - numpy
+  - python
+  - exercise
 ---
 
 Today i will completing Numpy Exercise. If you want to solve it all by yourself, you can download notebooks file [here](https://drive.google.com/file/d/12fAKS5q6pLe8wRtg5DyyWRW41Y6TEmD4/view?usp=sharing)

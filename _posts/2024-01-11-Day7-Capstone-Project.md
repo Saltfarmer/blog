@@ -10,6 +10,11 @@ comments : true
 share : true
 categories:
   - Data Science Project
+tags:
+  - data science project
+  - python
+  - bootcamp
+  - algorit.ma
 ---
 # **Fraud Prediction**
 
@@ -2002,7 +2007,6 @@ sns.heatmap(fraud_clean.select_dtypes(include=['int64', 'float64']).corr(), # ni
             cmap='Blues'); # warna heatmap
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_37_0.png)
 
 Terlihat insight menarik bahwa korelasi antar prediktor `nilai_transaksi`, `rata_rata_nilai_transaksi`, dan `maksimum_nilai_transaksi` cukup tinggi. Ini akan cukup mempengaruhi model karena redundansi yang tinggi. Mari kita lihat distribusi ketiga variabel tersebut
 
@@ -2014,7 +2018,6 @@ sns.histplot(data=fraud_clean, x='nilai_transaksi', log_scale=True, kde=True, hu
 
     <Axes: xlabel='nilai_transaksi', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_40_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='nilai_transaksi', log_scale=True, hue='flag_transaksi_fraud')
@@ -2022,7 +2025,6 @@ sns.boxplot(data=fraud_clean, x='nilai_transaksi', log_scale=True, hue='flag_tra
 
     <Axes: xlabel='nilai_transaksi'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_41_1.png)
 
 ### Distribusi `rata_rata_nilai_transaksi` terhadap `flag_transaksi_fraud`
 
@@ -2032,7 +2034,6 @@ sns.histplot(data=fraud_clean, x='rata_rata_nilai_transaksi', log_scale=True, kd
 
     <Axes: xlabel='rata_rata_nilai_transaksi', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_43_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='rata_rata_nilai_transaksi', log_scale=True, hue='flag_transaksi_fraud')
@@ -2040,7 +2041,6 @@ sns.boxplot(data=fraud_clean, x='rata_rata_nilai_transaksi', log_scale=True, hue
 
     <Axes: xlabel='rata_rata_nilai_transaksi'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_44_1.png)
 
 ### Distribusi `maksimum_nilai_transaksi` terhadap `flag_transaksi_fraud`
 
@@ -2050,7 +2050,6 @@ sns.histplot(data=fraud_clean, x='maksimum_nilai_transaksi', log_scale=True, kde
 
     <Axes: xlabel='maksimum_nilai_transaksi', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_46_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='maksimum_nilai_transaksi', log_scale=True, hue='flag_transaksi_fraud')
@@ -2058,7 +2057,6 @@ sns.boxplot(data=fraud_clean, x='maksimum_nilai_transaksi', log_scale=True, hue=
 
     <Axes: xlabel='maksimum_nilai_transaksi'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_47_1.png)
 
 ### Distribusi `minimum_nilai_transaksi` terhadap `flag_transaksi_fraud`
 
@@ -2068,7 +2066,6 @@ sns.histplot(data=fraud_clean, x='minimum_nilai_transaksi', log_scale=True, kde=
 
     <Axes: xlabel='minimum_nilai_transaksi', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_49_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='minimum_nilai_transaksi', log_scale=True, hue='flag_transaksi_fraud')
@@ -2076,7 +2073,6 @@ sns.boxplot(data=fraud_clean, x='minimum_nilai_transaksi', log_scale=True, hue='
 
     <Axes: xlabel='minimum_nilai_transaksi'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_50_1.png)
 
 ### Distribusi `rata_rata_jumlah_transaksi` terhadap `flag_transaksi_fraud`
 
@@ -2086,7 +2082,6 @@ sns.histplot(data=fraud_clean, x='rata_rata_jumlah_transaksi', log_scale=True, k
 
     <Axes: xlabel='rata_rata_jumlah_transaksi', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_52_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='rata_rata_jumlah_transaksi', log_scale=True, hue='flag_transaksi_fraud')
@@ -2094,7 +2089,6 @@ sns.boxplot(data=fraud_clean, x='rata_rata_jumlah_transaksi', log_scale=True, hu
 
     <Axes: xlabel='rata_rata_jumlah_transaksi'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_53_1.png)
 
 ### Kesimpulan yang didapat pada data kontinu
 
@@ -2112,7 +2106,6 @@ sns.histplot(data=fraud_clean, x='tanggal_transaksi_awal', hue='flag_transaksi_f
 
     <Axes: xlabel='tanggal_transaksi_awal', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_56_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='tanggal_transaksi_awal', hue='flag_transaksi_fraud')
@@ -2120,7 +2113,6 @@ sns.boxplot(data=fraud_clean, x='tanggal_transaksi_awal', hue='flag_transaksi_fr
 
     <Axes: xlabel='tanggal_transaksi_awal'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_57_1.png)
 
 Kesimpulan dari sini fraud lebih banyak terjadi waktu di waktu yang lebih sore/malam
 
@@ -2130,7 +2122,6 @@ sns.histplot(data=fraud_clean, x='waktu_transaksi', hue='flag_transaksi_fraud')
 
     <Axes: xlabel='waktu_transaksi', ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_59_1.png)
 
 ```python
 sns.boxplot(data=fraud_clean, x='waktu_transaksi', hue='flag_transaksi_fraud')
@@ -2138,7 +2129,6 @@ sns.boxplot(data=fraud_clean, x='waktu_transaksi', hue='flag_transaksi_fraud')
 
     <Axes: xlabel='waktu_transaksi'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_60_1.png)
 
 ### Analysis kategorikal data dengan target
 
@@ -2154,7 +2144,6 @@ sns.barplot(data=fraud_clean, x='kuartal_transaksi', y='flag_transaksi_fraud' )
 
     <Axes: xlabel='kuartal_transaksi', ylabel='flag_transaksi_fraud'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_63_1.png)
 
 Dapat dilihat bahwa transaksi fraud lebih condong ke awal awal kuartal transaksi
 
@@ -2164,7 +2153,6 @@ sns.barplot(data=fraud_clean, x='kepemilikan_kartu', y='flag_transaksi_fraud' )
 
     <Axes: xlabel='kepemilikan_kartu', ylabel='flag_transaksi_fraud'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_65_1.png)
 
 Lalu untuk `kepemilikan_kartu` = 1 lebih condong melakukan fraud
 
@@ -2174,7 +2162,6 @@ sns.barplot(data=fraud_clean, x='nama_channel', y='flag_transaksi_fraud' )
 
     <Axes: xlabel='nama_channel', ylabel='flag_transaksi_fraud'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_67_1.png)
 
 Lalu untuk `nama_channel` 3 dan 5 lebih condong fraud dibanding yang lain
 
@@ -2184,7 +2171,6 @@ sns.barplot(data=fraud_clean, x='id_channel', y='flag_transaksi_fraud' )
 
     <Axes: xlabel='id_channel', ylabel='flag_transaksi_fraud'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/7.%20Capstone%20Project/output_69_1.png)
 
 Lalu untuk `id_channel` 8 lebih condong fraud dibanding yang lain
 

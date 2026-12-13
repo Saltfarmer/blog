@@ -9,6 +9,11 @@ comments : true
 share : true
 categories:
   - Visualization
+tags:
+  - data visualization
+  - python
+  - matplotlib
+  - seaborn
 ---
 
 Matplotlib is the most basic library of data visualization with Python. It created to try to replicate MatLab's (another programming language) plotting capabilities in Python. So if you happen to be familiar with matlab, matplotlib will feel natural to you.

@@ -9,6 +9,11 @@ comments : true
 share : true
 categories:
   - Scoring
+tags:
+  - model evaluation
+  - machine learning
+  - data science
+  - fundamentals
 ---
 
 To know how good your model is to actually try it on new cases or different cases. But if your model not doing good as it expected, surely you will hesitate to apply that model to production environment. A better option is to split your data into two sets: the **training set** and the **test set**. 

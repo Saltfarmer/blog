@@ -9,6 +9,10 @@ categories:
  - Classification
  
 
+tags:
+  - classification
+  - machine learning
+  - logistic regression
 ---
 
 Exercise from [Jose Portilla Python for Data Science Bootcamp](https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/).

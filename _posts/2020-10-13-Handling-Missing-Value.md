@@ -10,6 +10,11 @@ comments : true
 share : true
 categories:
   - Data Wrangling
+tags:
+  - data preprocessing
+  - python
+  - feature engineering
+  - missing values
 ---
 
 Missing value in your data is pretty common in real life. In fact, the chance that at least one data point is missing increases as the data set size increases. Missing data can occur any number of ways, some of which include the following.

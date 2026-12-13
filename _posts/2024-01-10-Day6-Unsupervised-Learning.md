@@ -10,6 +10,11 @@ comments : true
 share : true
 categories:
   - Clustering
+tags:
+  - clustering
+  - unsupervised learning
+  - bootcamp
+  - algorit.ma
 ---
 Day 6, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
 
@@ -113,7 +118,6 @@ Pada data gambar, setiap kotak pixel akan menjadi 1 kolom. Foto berukuran 40x40 
 
 Image compression adalah salah satu contoh nyata dimensionality reduction menggunakan data gambar yang  dan tetap menghasilkan gambar yang serupa (informasi inti tidak hilang), sehingga data gambar lebih mudah diproses. Salah satu algoritma yang dapat digunakan untuk dimensionality reduction adalah **Principal Component Analysis (PCA)**.
 
-<img src="assets/cat_pca.png" width="700">
 
 <a href="https://www.tandfonline.com/doi/pdf/10.1080/09500340.2016.1270881" style="margin:auto; display:block;" class="button large hpbottom">alternatives on lenna image</a>
 
@@ -134,7 +138,6 @@ Apakah nilai dari variansi dipengaruhi oleh skala dari nilai itu sendiri? jelask
 
 Ide dasar dari PCA adalah untuk membuat sumbu (axis) baru yang dapat menangkap informasi sebesar mungkin. Sumbu baru ini adalah yang dinamakan sebagai Principal Component (PC). Untuk melakukan dimensionality reduction, kita akan memilih beberapa PC untuk dapat merangkum informasi yang dibutuhkan
 
-<img src="assets/ul10.JPG" width="700">
 
 **Figure A (Sebelum PCA):**
 
@@ -158,7 +161,6 @@ Ide dasar dari PCA adalah untuk membuat sumbu (axis) baru yang dapat menangkap i
 
 **✅ Knowledge Check:**
 
-`<img src="assets/knowledge check.png" width="500">`
 
 1. Dari Gambar diatas mana data yang cocok dilakukan PCA?
 
@@ -2397,7 +2399,6 @@ sns.kdeplot(data=fraud_scaled.iloc[:,2:7], legend=None)
 plt.ylabel("StandardScaler");
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_42_0.png)
 
 #### Principal Component Analysis menggunakan library [sklearn](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
 
@@ -3921,7 +3922,6 @@ sns.heatmap(fraud_num.cov().round(2), vmin=-1, vmax=1, annot=True, cmap='YlGnBu'
             annot_kws={"size": 5, "color":'white', "alpha":0.7, "ha": 'center', "va": 'center'});
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_66_0.png)
 
 ```python
 plt.figure(figsize=(8, 6), dpi=100)
@@ -3929,7 +3929,6 @@ sns.heatmap(fraud_scaled.cov().round(2), vmin=-1, vmax=1, annot=True, cmap='YlGn
             annot_kws={"size": 5, "color":'white', "alpha":0.7, "ha": 'center', "va": 'center'});
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_67_0.png)
 
 ```python
 plt.figure(figsize=(8, 6), dpi=100)
@@ -3937,7 +3936,6 @@ sns.heatmap(fraud_pca90.cov().round(2), vmin=-1, vmax=1, annot=True, cmap='YlGnB
             annot_kws={"size": 5, "color":'white', "alpha":0.7, "ha": 'center', "va": 'center'});
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_68_0.png)
 
 ## Visualizing PCA
 
@@ -3959,7 +3957,6 @@ Kita akan menggunakan fungsi custom dari helper yaitu `biplot_pca`.
 biplot_pca(fraud_scaled.head(50))
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_71_0.png)
 
 Keterangan:
 
@@ -4264,7 +4261,6 @@ LOF dapat menjadi pilihan yang baik untuk deteksi fraud dalam menentukan anomali
 
 Secara sederhana, LOF akan menghitung jarak antar data dan data yang secara kumpulan lokal terisolasi akan didefinisikan sebagai outlier oleh LOF. Berikut adalah ilustrasi sederhana dari kumpulan data dalam ruang 2 dimensi secara lokal.
 
-![LOF2](assets/lof2.jpg)
 
 Pada ilustrasi di atas, C1 dan C2 merupakan kumpulan data lokal. Titik yang diperhatikan adalah O1, O2, O3, dan O4.
 
@@ -4712,7 +4708,6 @@ sns.histplot(lof_scores)
 
     <Axes: ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_93_1.png)
 
 ```python
 sns.histplot(lof_scores2)
@@ -4720,7 +4715,6 @@ sns.histplot(lof_scores2)
 
     <Axes: ylabel='Count'>
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_94_1.png)
 
 ```python
 sns.boxplot(lof_scores, orient='h',)
@@ -4728,7 +4722,6 @@ sns.boxplot(lof_scores, orient='h',)
 
     <Axes: >
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_95_1.png)
 
 ```python
 sns.boxplot(lof_scores2, orient='h',)
@@ -4736,7 +4729,6 @@ sns.boxplot(lof_scores2, orient='h',)
 
     <Axes: >
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_96_1.png)
 
 Sementara untuk label, kita dapat dengan mudah menghitung masing-masing hasil label menggunakan `value_counts()`.
 
@@ -4819,7 +4811,6 @@ plt.xlabel(f'PC 1 ({pca.explained_variance_ratio_[0]*100:.2f}%)')
 plt.ylabel(f'PC 2 ({pca.explained_variance_ratio_[1]*100:.2f}%)');
 ```
 
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/6.%20Unsupervised%20Learning/output_106_0.png)
 
 Atau untuk lebih jelasnya, kita dapat menggunakan fungsi scatter dari `plotly.express` untuk mengatur posisi legend yang ingin kita lihat.
 

@@ -9,6 +9,9 @@ comments: true
 share: true
 categories:
   - News
+tags:
+  - ai news
+  - llm
 ---
 
 Released by Google DeepMind on November 12, 2026, **Gemini 4 Hydrogen** (`gemini-4-hydrogen`) is Google's high-speed, cost-efficient execution model built for everyday software engineering, multimodal knowledge work, and multi-step AI agents.

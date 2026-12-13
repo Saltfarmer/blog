@@ -9,6 +9,8 @@ categories:
     - Journal
 header:
   teaser: /assets/images/teasers/maintenance.webp
+tags:
+  - journal
 ---
 I will be doing maintenance for my blog like readjusting the categories
 See ya!

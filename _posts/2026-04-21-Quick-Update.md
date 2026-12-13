@@ -11,6 +11,8 @@ redirect_from:
   - /journal/Quick-Update-copy/
 header:
   teaser: /assets/images/teasers/quick-update.webp
+tags:
+  - journal
 ---
 Hello everyone! I’m not sure if anyone is reading this, but if you are, please leave a comment—I’d love to hear from you.
 

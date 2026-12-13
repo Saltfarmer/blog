@@ -8,6 +8,9 @@ share : true
 categories:
   - Data Science Project
 
+tags:
+  - data science project
+  - python
 ---
 
 For this capstone project we will be analyzing some 911 call data from [Kaggle](https://www.kaggle.com/mchirico/montcoalert). The data contains the following fields:
@@ -377,7 +380,6 @@ sns.countplot(df["Month"], hue=df["Reason"])
 
 
 
-![png](C:/Users/Saltfarmer/Downloads/output_38_1.png)
 
 
 

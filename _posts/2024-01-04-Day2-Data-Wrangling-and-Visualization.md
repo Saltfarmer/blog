@@ -11,6 +11,11 @@ share : true
 categories:
   - Data Wrangling
 
+tags:
+  - data preprocessing
+  - python
+  - bootcamp
+  - algorit.ma
 ---
 
 Day 2, here I will share my notes of Inclass notebook. For further example you can check out on https://github.com/Saltfarmer/Algoritma-BFLP-DS-Audit/tree/main
@@ -695,7 +700,6 @@ stock.head(2)
 
 Multi-Index Dataframe adalah bentuk dataframe yang memiliki level indexing lebih dari 1 baik pada baris, kolom, ataupun keduanya. Hal yang perlu diperhatikan dalam MultiIndex Dataframe adalah bentuk dataframe ini terkadang tidak bisa langsung kita gunakan untuk menganalisis data, sehingga akan ada beberapa perlakuan untuk kita mengiris atau mengubah bentuknya ke dataframe yang lebih sederhana. Berikut contoh bentuk multi-index dataframe:
 
-<img src="assets/multiindex dataframe.png" width = 600>
 
 Perhatikan bahwa data `stock` adalah Multi-Index DataFrame, di mana level dari columnnya terdiri dari:
 - `Attributes` = level 0
@@ -2565,7 +2569,6 @@ stock['Close'].plot()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_36_1.png)
     
 
 
@@ -2577,7 +2580,6 @@ stock['Close'].plot()
 `
 > Syntax: `Dataframe.melt()`
 
-<img src="assets/reshaping_melt.png" width="600"/>
 
 ❓ Dari dataframe `bris` hasil metode cross section (`xs`) sebelumnya, aplikasikan method `melt()`!
 
@@ -3499,7 +3501,6 @@ stock['Volume'][-50:].plot()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_53_1.png)
     
 
 
@@ -3544,7 +3545,6 @@ stock['Volume'].tail(50).plot()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_58_1.png)
     
 
 
@@ -3665,7 +3665,6 @@ bris_sept.plot()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_61_1.png)
     
 
 
@@ -3688,7 +3687,6 @@ bris_sept.drop(columns='Volume').plot(style='.-')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_63_1.png)
     
 
 
@@ -3761,7 +3759,6 @@ coef_of_var
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_69_1.png)
     
 
 
@@ -3780,7 +3777,6 @@ coef_of_var.plot(kind='bar')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_70_1.png)
     
 
 
@@ -3810,7 +3806,6 @@ plt.show()
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_72_0.png)
     
 
 
@@ -3829,7 +3824,6 @@ coef_of_var.sort_values(ascending = False).plot(kind='bar')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_73_1.png)
     
 
 
@@ -3853,7 +3847,6 @@ bbri.hist().xaxis.set_major_formatter('{x:1.0f}')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_76_0.png)
     
 
 
@@ -4126,7 +4119,6 @@ avg_close.plot(kind = 'bar')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_83_1.png)
     
 
 
@@ -4322,7 +4314,6 @@ close_mean.plot(kind = 'bar')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_92_1.png)
     
 
 
@@ -4345,7 +4336,6 @@ close_mean.loc[months,].plot(kind='bar')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_94_1.png)
     
 
 
@@ -4935,4 +4925,3 @@ summary_stock.plot(kind = 'bar')
 
 
     
-![png](https://raw.githubusercontent.com/Saltfarmer/Algoritma-BFLP-DS-Audit/main/3_dwv-dev/output_102_1.png)

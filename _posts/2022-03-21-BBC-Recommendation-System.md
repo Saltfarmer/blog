@@ -7,6 +7,10 @@ comments : true
 share : true
 categories:
   - Data Science Project
+tags:
+  - data science project
+  - python
+  - recommender system
 ---
 ## Introduction
 
